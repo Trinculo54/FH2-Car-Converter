@@ -36,3 +36,9 @@ Double-click **Convert FH6 Cars.cmd**: pick a Forza Horizon 6 car, check its bas
 
 - `packs/clone-mustang`: the 2015 Mustang GT as a new car, "Mustang GT Clone", with a green
   thumbnail.
+
+## Licence
+
+MIT: see [LICENSE](LICENSE). [NOTICE](NOTICE) names the third-party code the tools follow and its licence. The
+licence covers these tools only: the cars, pictures and sounds they read stay their games' own, and each player
+converts from their own copy.

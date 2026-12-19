@@ -21,7 +21,8 @@ database and files; nothing is written to the game folder.
 
 ## Converting an FH6 car
 
-Double-click **Convert FH6 Cars.cmd**: pick a Forza Horizon 6 car, check its base car, convert, install. See
+First set it up with your own copies of the games: [docs/own-copy.md](docs/own-copy.md). Then double-click
+**Convert FH6 Cars.cmd**: pick a Forza Horizon 6 car, check its base car, convert, install. See
 [docs/converter.md](docs/converter.md); how it all works is in [docs/fh6-to-fh2.md](docs/fh6-to-fh2.md).
 
 ## Tools

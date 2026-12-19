@@ -5,7 +5,8 @@ reads your own copies of the games and writes into its work folder; nothing in a
 car comes across by general rules, but a car may still want fixes of its own (see "What it doesn't do yet"). The
 Mustang GTD pack (`packs/mustang-gtd`) is the same thing done by hand, with many such fixes.
 
-For how the formats work and why each step is there, see [fh6-to-fh2.md](fh6-to-fh2.md).
+For how the formats work and why each step is there, see [fh6-to-fh2.md](fh6-to-fh2.md). To set it up from start
+to finish with your own copies of the games, see [own-copy.md](own-copy.md).
 
 ## What you need
 

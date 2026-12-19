@@ -10995,6 +10995,7 @@ def install(cfg, pack, azimuth=None, log=print, anyway=False, replace=False, upd
         elif cfg['synthwrapper'] and os.path.isfile(cfg['synthwrapper']):
             shutil.copyfile(cfg['synthwrapper'], os.path.join(mods, 'SynthWrapper.dll'))
             ini = next((p for p in (os.path.join(os.path.dirname(cfg['synthwrapper']), 'SynthWrapper.ini'),
+                                    os.path.join(os.path.dirname(cfg['synthwrapper']), 'SynthWrapper', 'SynthWrapper.ini'),
                                     os.path.join(os.path.dirname(cfg['synthwrapper']), '..', 'ini', 'SynthWrapper.ini'))
                         if os.path.isfile(p)), None)
             if ini:

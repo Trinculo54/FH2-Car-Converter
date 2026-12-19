@@ -95,14 +95,20 @@ engines:
 
 ### SynthWrapper
 
-FH6 cars play their recorded engines through SynthWrapper, an engine sound mod for FH2. You need two things from
-[SynthWrapper](https://github.com/Trinculo54/SynthWrapper):
+FH6 cars play their recorded engines through SynthWrapper, an engine sound mod for FH2. The converter needs its DLL
+(0.8.0 or later) and its `tools` folder, whose `make_manifest.py` and `fh6_grains_to_fh2.py` it runs. Both come in
+SynthWrapper's release zip:
 
-- **its DLL, 0.8.0 or later.** Give its path in **SynthWrapper.dll**. The converter copies it into your Azimuth
-  folder with the first car that needs it.
-- **its `tools` folder.** The converter runs SynthWrapper's own `make_manifest.py` and `fh6_grains_to_fh2.py`. Unpack
-  SynthWrapper's source next to the converter's folder as a folder named `SynthWrapper` (so
-  `..\SynthWrapper\tools` from the converter), or keep the DLL in a folder whose parent has that `tools` folder.
+1. Download **SynthWrapper-v*x.y.z*.zip** from SynthWrapper's
+   [latest release](https://github.com/Trinculo54/SynthWrapper/releases/latest).
+2. Unpack it into a folder of its own, not your Azimuth folder: you get `fh2-mods\SynthWrapper.dll`, `tools\` and
+   the readme.
+3. In Settings, set **SynthWrapper.dll** to `fh2-mods\SynthWrapper.dll` in that folder. The converter finds `tools\`
+   beside it, and copies the DLL and its settings file into your Azimuth folder with the first car that needs them.
+
+Building SynthWrapper from its source works too: unpack the source next to the converter's folder as a folder named
+`SynthWrapper` (so `..\SynthWrapper\tools` from the converter), and point **SynthWrapper.dll** at the DLL you
+built.
 
 ### FH6's sound files
 

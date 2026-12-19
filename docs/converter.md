@@ -24,8 +24,9 @@ to finish with your own copies of the games, see [own-copy.md](own-copy.md).
   changes its cars.
 - Python 3.11 or newer, with numpy, Pillow and scipy (`python -m pip install -r requirements.txt`; **Convert FH6
   Cars.cmd** offers to install them when they are missing).
-- For engine sounds: SynthWrapper 0.8.0 or later (the engine sound mod), and FH6's sound files decrypted and decoded
-  with tools of your own (below). For a Forza Motorsport car's own sound: vgmstream and a key file of your own
+- For engine sounds: SynthWrapper 0.8.0 or later (the engine sound mod; its
+  [release zip](https://github.com/Trinculo54/SynthWrapper/releases/latest) has the DLL and the tools the converter
+  runs), and FH6's sound files decrypted and decoded with tools of your own (below). For a Forza Motorsport car's own sound: vgmstream and a key file of your own
   (below).
 - About 10 GB of free memory for a build. Convert one car at a time.
 

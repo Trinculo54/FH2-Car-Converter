@@ -22,7 +22,8 @@ to finish with your own copies of the games, see [own-copy.md](own-copy.md).
   Leave **Material map** empty in Settings to use them. They were made by pairing the materials of the cars both
   games have (`tools/material_map_all.py` and `tools/material_map_fh5.py`); run those again after a game update
   changes its cars.
-- Python 3.11 or newer, with numpy and Pillow (`pip install numpy pillow`).
+- Python 3.11 or newer, with numpy, Pillow and scipy (`python -m pip install -r requirements.txt`; **Convert FH6
+  Cars.cmd** offers to install them when they are missing).
 - For engine sounds: SynthWrapper 0.8.0 or later (the engine sound mod), and FH6's sound files decrypted and decoded
   with tools of your own (below). For a Forza Motorsport car's own sound: vgmstream and a key file of your own
   (below).

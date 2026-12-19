@@ -14,7 +14,7 @@ This guide sets it up from start to finish. Once Settings shows no red text, [co
 | FH2 Mod Platform 2.9.4 or later in that folder | it loads the car packs from `fh2-cars` |
 | FH2's game files | each car is built on a copy of one of FH2's own |
 | Forza Horizon 6 | its car data is used for every car, from whichever game |
-| Python 3.11 or newer, with numpy and Pillow | the converter is written in Python |
+| Python 3.11 or newer, with numpy, Pillow and scipy | the converter is written in Python |
 | About 10 GB of free memory, and a few GB of disk | a build is large; convert one car at a time |
 
 Forza Horizon 5 and Forza Motorsport (2023) are optional: each adds its own cars to the list.
@@ -24,11 +24,14 @@ Forza Horizon 5 and Forza Motorsport (2023) are optional: each adds its own cars
 1. Install Python 3.11 or newer from [python.org](https://www.python.org/downloads/). In the installer, tick **Add
    python.exe to PATH**.
 2. Open a new Command Prompt and check it: `python --version`.
-3. Install the two libraries the converter uses:
+3. Install the three libraries the converter uses. **Convert FH6 Cars.cmd** offers to do it the first time it
+   runs. To do it yourself once you have the converter (next section), open a Command Prompt in its folder and run:
 
    ```
-   pip install numpy pillow
+   python -m pip install -r requirements.txt
    ```
+
+   (that is `numpy`, `pillow` and `scipy`).
 
 ## 3. The converter
 

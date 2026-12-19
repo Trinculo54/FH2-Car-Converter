@@ -274,7 +274,7 @@ def problems(cfg):
             raise ValueError
     except ValueError:
         out['fmgrit'] = 'a number from 0 (off) to 1'
-    for module, pip in (('numpy', 'numpy'), ('PIL', 'pillow')):
+    for module, pip in (('numpy', 'numpy'), ('PIL', 'pillow'), ('scipy', 'scipy')):
         try:
             __import__(module)
         except ImportError:

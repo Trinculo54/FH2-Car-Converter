@@ -1,16 +1,20 @@
-# The FH6 car converter
+# The FH2 Car Converter
 
-The converter makes a Forza Horizon 6 car into a car pack for FH2. It reads your own copies of both games and
-writes into its work folder; nothing in either game's folder changes. It's a first version: most of a car comes
-across, but each car may still want fixes of its own (see "What it doesn't do yet"). The Mustang GTD pack
-(`packs/mustang-gtd`) is the same thing done by hand, with many such fixes.
+The converter makes a Forza Horizon 6, Forza Horizon 5 or Forza Motorsport (2023) car into a car pack for FH2. It
+reads your own copies of the games and writes into its work folder; nothing in any game's folder changes. Most of a
+car comes across by general rules, but a car may still want fixes of its own (see "What it doesn't do yet"). The
+Mustang GTD pack (`packs/mustang-gtd`) is the same thing done by hand, with many such fixes.
 
 For how the formats work and why each step is there, see [fh6-to-fh2.md](fh6-to-fh2.md).
 
 ## What you need
 
-- FH2 with the FH2 Mod Platform's car packs (2.9.0 or the car-packs preview) in an Azimuth 1.0 folder.
-- FH6 installed (its `Content` folder).
+- FH2 in an Azimuth 1.0 folder, with the FH2 Mod Platform 2.9.4 or later. Car packs load from 2.9.0, but later
+  versions add what converted cars use: their own engine sounds (2.9.2), new makes and wheel spacers (2.9.3), and a
+  key for each car that stays the same on every install (2.9.4).
+- FH6 installed (its `Content` folder), even to convert only Forza Horizon 5 or Motorsport cars: their cars borrow
+  its car data. For those, also that game's `Content` folder, and for a car FH6 hasn't got, that game's database
+  decrypted with a tool of your own (below).
 - FH2's game files: the folder with `media\cars`.
 - The material maps, which come with the tools in `maps\`: `FH6-to-FH2-material-map.csv` says which FH2 material
   stands in for each FH6 one (Motorsport cars use it too), and `FH5-to-FH2-material-map.csv` the same for FH5's.
@@ -18,8 +22,10 @@ For how the formats work and why each step is there, see [fh6-to-fh2.md](fh6-to-
   games have (`tools/material_map_all.py` and `tools/material_map_fh5.py`); run those again after a game update
   changes its cars.
 - Python 3.11 or newer, with numpy and Pillow (`pip install numpy pillow`).
-- For engine sounds: SynthWrapper (the engine sound mod), and FH6's sound files decrypted and decoded with tools
-  of your own (below). For a Forza Motorsport car's own sound: vgmstream and a key file of your own (below).
+- For engine sounds: SynthWrapper 0.8.0 or later (the engine sound mod), and FH6's sound files decrypted and decoded
+  with tools of your own (below). For a Forza Motorsport car's own sound: vgmstream and a key file of your own
+  (below).
+- About 10 GB of free memory for a build. Convert one car at a time.
 
 ## Converting a car
 

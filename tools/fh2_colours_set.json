@@ -1,0 +1,504 @@
+{
+"basematerials/aluminum_anodised_001.materialbin": {
+"0e29312a": {
+"count": 21,
+"kind": 1,
+"matis": 107,
+"own": [
+0.0,
+1.0,
+0.0
+],
+"set": 106,
+"value": [
+0.0452,
+0.0452,
+0.0452
+]
+}
+},
+"basematerials/leather_embossedch1_001.materialbin": {
+"f51639be": {
+"count": 19,
+"kind": 1,
+"matis": 50,
+"own": [
+0.0,
+1.0,
+0.0
+],
+"set": 49,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"basematerials/metalpainted_alpha.materialbin": {
+"f51639be": {
+"count": 226,
+"kind": 1,
+"matis": 670,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 603,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"basematerials/metalpainted_metalic_001.materialbin": {
+"c017a27e": {
+"count": 28,
+"kind": 1,
+"matis": 135,
+"own": [
+0.011,
+0.0252,
+0.3278
+],
+"set": 131,
+"value": [
+0.0452,
+0.0452,
+0.0452
+]
+}
+},
+"basematerials/metalpainted_rgh_001.materialbin": {
+"ef5cce09": {
+"count": 103,
+"kind": 1,
+"matis": 207,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 201,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"basematerials/metalpainted_rgh_seam.materialbin": {
+"ef5cce09": {
+"count": 23,
+"kind": 1,
+"matis": 35,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 35,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"basematerials/plastic_embossed_alpha.materialbin": {
+"f51639be": {
+"count": 171,
+"kind": 1,
+"matis": 306,
+"own": [
+0.0,
+1.0,
+0.0
+],
+"set": 283,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"basematerials/rivetpainted_001.materialbin": {
+"f51639be": {
+"count": 9,
+"kind": 1,
+"matis": 22,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 17,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"basematerials/rivetpainted_002.materialbin": {
+"f51639be": {
+"count": 24,
+"kind": 1,
+"matis": 42,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 38,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"basematerials/screwpainted_001.materialbin": {
+"f51639be": {
+"count": 29,
+"kind": 1,
+"matis": 100,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 89,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"basematerials/screwpainted_002.materialbin": {
+"f51639be": {
+"count": 4,
+"kind": 1,
+"matis": 17,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 13,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"basematerials/screwpainted_003.materialbin": {
+"f51639be": {
+"count": 10,
+"kind": 1,
+"matis": 32,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 30,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"interiorengine/aluminum_anodised_001.materialbin": {
+"0e29312a": {
+"count": 61,
+"kind": 1,
+"matis": 200,
+"own": [
+0.0,
+1.0,
+0.0
+],
+"set": 195,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"interiorengine/carbonfiber_colored_001.materialbin": {
+"57c321a6": {
+"count": 9,
+"kind": 1,
+"matis": 17,
+"own": [
+0.013,
+0.3515,
+1.0
+],
+"set": 17,
+"value": [
+0.3515,
+0.3515,
+0.3515
+]
+}
+},
+"interiorengine/emissive_001.materialbin": {
+"21ec1e4d": {
+"count": 5,
+"kind": 1,
+"matis": 37,
+"own": [
+0.0,
+1.0,
+0.0
+],
+"set": 36,
+"value": [
+0.5776,
+0.5776,
+0.5776
+]
+},
+"63040d89": {
+"count": 6,
+"kind": 1,
+"matis": 37,
+"own": [
+0.0,
+1.0,
+0.0
+],
+"set": 36,
+"value": [
+0.5776,
+0.5776,
+0.5776
+]
+}
+},
+"interiorengine/engine_fluid.materialbin": {
+"ef5cce09": {
+"count": 29,
+"kind": 1,
+"matis": 88,
+"own": [
+0.0,
+0.5776,
+0.0
+],
+"set": 81,
+"value": [
+0.0,
+0.1274,
+0.956
+]
+}
+},
+"interiorengine/leather_embossedch1_001.materialbin": {
+"f51639be": {
+"count": 326,
+"kind": 1,
+"matis": 748,
+"own": [
+0.0,
+1.0,
+0.0
+],
+"set": 651,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"interiorengine/metalpainted_001.materialbin": {
+"ef5cce09": {
+"count": 916,
+"kind": 1,
+"matis": 1707,
+"own": [
+0.5776,
+0.0,
+0.0
+],
+"set": 1632,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"interiorengine/metalpainted_alpha.materialbin": {
+"f51639be": {
+"count": 328,
+"kind": 1,
+"matis": 790,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 713,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"interiorengine/metalpainted_metalic_001.materialbin": {
+"c017a27e": {
+"count": 20,
+"kind": 1,
+"matis": 112,
+"own": [
+0.011,
+0.0252,
+0.3278
+],
+"set": 103,
+"value": [
+0.0452,
+0.0452,
+0.0452
+]
+}
+},
+"interiorengine/metalpainted_rgh_001.materialbin": {
+"ef5cce09": {
+"count": 20,
+"kind": 1,
+"matis": 74,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 72,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"interiorengine/plastic_embossed_alpha.materialbin": {
+"f51639be": {
+"count": 606,
+"kind": 1,
+"matis": 1275,
+"own": [
+0.0,
+1.0,
+0.0
+],
+"set": 1176,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"interiorengine/rivetpainted_001.materialbin": {
+"f51639be": {
+"count": 11,
+"kind": 1,
+"matis": 30,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 25,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"interiorengine/rivetpainted_002.materialbin": {
+"f51639be": {
+"count": 36,
+"kind": 1,
+"matis": 83,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 70,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"interiorengine/screwpainted_001.materialbin": {
+"f51639be": {
+"count": 36,
+"kind": 1,
+"matis": 68,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 65,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"interiorengine/screwpainted_002.materialbin": {
+"f51639be": {
+"count": 18,
+"kind": 1,
+"matis": 46,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 40,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+},
+"interiorengine/screwpainted_003.materialbin": {
+"f51639be": {
+"count": 12,
+"kind": 1,
+"matis": 37,
+"own": [
+0.7157,
+0.402,
+0.0382
+],
+"set": 29,
+"value": [
+0.007,
+0.007,
+0.007
+]
+}
+}
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+packs/*/from-game/
+packs/*/model/
+packs/*/engine-synth/
+/work/
+/converter.ini

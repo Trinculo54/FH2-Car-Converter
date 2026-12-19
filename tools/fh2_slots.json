@@ -1,0 +1,462 @@
+{
+"basematerials/aluminum_alpha_gloss.materialbin": {
+"57d9d49e": {
+"count": 9,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 108,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 91
+}
+},
+"basematerials/chrome_alpha.materialbin": {
+"57d9d49e": {
+"count": 23,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 546,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 528
+},
+"7fda2f1b": {
+"count": 13,
+"default": "defaultch1_lcao_da5eede1-355d-48e5-81ba-772e032b1fc1.swatchbin",
+"matis": 546,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 363
+}
+},
+"basematerials/fabric_embossedch1_001.materialbin": {
+"57d9d49e": {
+"count": 16,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 99,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 98
+}
+},
+"basematerials/gls_2patternch2_001.materialbin": {
+"dc662227": {
+"count": 11,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 74,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 55
+}
+},
+"basematerials/gls_ch1custom_001.materialbin": {
+"57d9d49e": {
+"count": 22,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 442,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\blanklightmap_mask_d92254d0-1439-4da8-a19f-f72c7cb5fcae.swatchbin",
+"set": 433
+}
+},
+"basematerials/gls_ch2custom_001.materialbin": {
+"c7b24549": {
+"count": 3,
+"default": "defaultshader_glos_3f5b86bd-eed7-4cbb-90f1-4d83df5e78ef.swatchbin",
+"matis": 10,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 7
+}
+},
+"basematerials/gls_customlitch1_001.materialbin": {
+"35c82561": {
+"count": 12,
+"default": "defaultch1_lite_562303fa-94b9-44d0-aa78-7cdd8845774c.swatchbin",
+"matis": 454,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 443
+}
+},
+"basematerials/gls_customlitnormopach1_001.materialbin": {
+"35c82561": {
+"count": 6,
+"default": "defaultch1_lite_562303fa-94b9-44d0-aa78-7cdd8845774c.swatchbin",
+"matis": 365,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 347
+},
+"57d9d49e": {
+"count": 12,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 365,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\blanklightmap_mask_d92254d0-1439-4da8-a19f-f72c7cb5fcae.swatchbin",
+"set": 361
+}
+},
+"basematerials/gls_customlitnormopach1_002.materialbin": {
+"35c82561": {
+"count": 10,
+"default": "defaultch1_lite_562303fa-94b9-44d0-aa78-7cdd8845774c.swatchbin",
+"matis": 479,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 461
+},
+"57d9d49e": {
+"count": 4,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 479,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\blanklightmap_mask_d92254d0-1439-4da8-a19f-f72c7cb5fcae.swatchbin",
+"set": 475
+}
+},
+"basematerials/gls_patternch2_001.materialbin": {
+"c7b24549": {
+"count": 14,
+"default": "defaultshader_glos_3f5b86bd-eed7-4cbb-90f1-4d83df5e78ef.swatchbin",
+"matis": 28,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 26
+}
+},
+"basematerials/gls_patternch2_002.materialbin": {
+"c7b24549": {
+"count": 12,
+"default": "defaultshader_glos_3f5b86bd-eed7-4cbb-90f1-4d83df5e78ef.swatchbin",
+"matis": 40,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 24
+}
+},
+"basematerials/gls_patternch2_003.materialbin": {
+"c7b24549": {
+"count": 8,
+"default": "defaultshader_glos_3f5b86bd-eed7-4cbb-90f1-4d83df5e78ef.swatchbin",
+"matis": 26,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 19
+}
+},
+"basematerials/gls_patternch2_015.materialbin": {
+"c7b24549": {
+"count": 12,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 17,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 17
+}
+},
+"basematerials/gls_twocolor_001.materialbin": {
+"dc662227": {
+"count": 6,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 22,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\blanklightmap_diffuse_5b5bb094-4cff-4886-9066-36d4ee2309c4.swatchbin",
+"set": 22
+}
+},
+"basematerials/interior_lod1.materialbin": {
+"7e4a41e1": {
+"count": 4,
+"default": "defaultshader_glos_3f5b86bd-eed7-4cbb-90f1-4d83df5e78ef.swatchbin",
+"matis": 64,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\blanklightmap_mask_d92254d0-1439-4da8-a19f-f72c7cb5fcae.swatchbin",
+"set": 63
+}
+},
+"basematerials/leather_embossedch1_001.materialbin": {
+"57d9d49e": {
+"count": 8,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 50,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 50
+}
+},
+"basematerials/metalpainted_alpha.materialbin": {
+"57d9d49e": {
+"count": 58,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 670,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 661
+},
+"7fda2f1b": {
+"count": 8,
+"default": "defaultch1_lcao_da5eede1-355d-48e5-81ba-772e032b1fc1.swatchbin",
+"matis": 670,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 391
+},
+"8c658791": {
+"count": 3,
+"default": "defaultch1_nrml_34b98759-5371-46f7-8d59-db900a7ef1ad.swatchbin",
+"matis": 670,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\blanklightmap_mask_d92254d0-1439-4da8-a19f-f72c7cb5fcae.swatchbin",
+"set": 540
+}
+},
+"basematerials/plastic_embossed.materialbin": {
+"7fda2f1b": {
+"count": 4,
+"default": "defaultch1_lcao_da5eede1-355d-48e5-81ba-772e032b1fc1.swatchbin",
+"matis": 75,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 53
+}
+},
+"basematerials/plastic_embossed_alpha.materialbin": {
+"57d9d49e": {
+"count": 17,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 306,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 285
+},
+"7fda2f1b": {
+"count": 8,
+"default": "defaultch1_lcao_da5eede1-355d-48e5-81ba-772e032b1fc1.swatchbin",
+"matis": 306,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 178
+}
+},
+"basematerials/reflector_003.materialbin": {
+"3380008b": {
+"count": 3,
+"default": "mask_default_mask_019bf07f-ebc6-45a6-b32e-3f5b09fc89f1.swatchbin",
+"matis": 6,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 3
+}
+},
+"basematerials/titanium_alpha.materialbin": {
+"57d9d49e": {
+"count": 10,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 45,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 41
+}
+},
+"interiorengine/aluminum_alpha_gloss.materialbin": {
+"57d9d49e": {
+"count": 20,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 280,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 158
+}
+},
+"interiorengine/aluminum_anodisedalpha_001.materialbin": {
+"57d9d49e": {
+"count": 21,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 147,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 96
+}
+},
+"interiorengine/chrome_alpha.materialbin": {
+"57d9d49e": {
+"count": 119,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 701,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 690
+},
+"7fda2f1b": {
+"count": 18,
+"default": "defaultch1_lcao_da5eede1-355d-48e5-81ba-772e032b1fc1.swatchbin",
+"matis": 701,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\blanklightmap_diffuse_5b5bb094-4cff-4886-9066-36d4ee2309c4.swatchbin",
+"set": 451
+}
+},
+"interiorengine/chrome_alpha_diffusecolor.materialbin": {
+"7e4a41e1": {
+"count": 9,
+"default": "defaultch1_glos_49f9fdc2-e399-4f2a-8ed0-9f2828075429.swatchbin",
+"matis": 97,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\blanklightmap_mask_d92254d0-1439-4da8-a19f-f72c7cb5fcae.swatchbin",
+"set": 97
+}
+},
+"interiorengine/chrome_alpha_gloss.materialbin": {
+"57d9d49e": {
+"count": 6,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 98,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 77
+},
+"7e4a41e1": {
+"count": 8,
+"default": "defaultshader_glos_3f5b86bd-eed7-4cbb-90f1-4d83df5e78ef.swatchbin",
+"matis": 98,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 57
+},
+"7fda2f1b": {
+"count": 4,
+"default": "defaultch1_lcao_da5eede1-355d-48e5-81ba-772e032b1fc1.swatchbin",
+"matis": 98,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 65
+}
+},
+"interiorengine/fabric_embossedch1_001.materialbin": {
+"57d9d49e": {
+"count": 99,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 614,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 605
+}
+},
+"interiorengine/gls_2patternch2_001.materialbin": {
+"dc662227": {
+"count": 4,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 13,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\blanklightmap_mask_d92254d0-1439-4da8-a19f-f72c7cb5fcae.swatchbin",
+"set": 11
+}
+},
+"interiorengine/gls_ch1custom_001.materialbin": {
+"57d9d49e": {
+"count": 14,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 49,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 46
+}
+},
+"interiorengine/gls_patternch2_001.materialbin": {
+"c7b24549": {
+"count": 9,
+"default": "defaultshader_glos_3f5b86bd-eed7-4cbb-90f1-4d83df5e78ef.swatchbin",
+"matis": 32,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 25
+}
+},
+"interiorengine/int_strdsymbols_007.materialbin": {
+"57d9d49e": {
+"count": 6,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 1251,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 1223
+}
+},
+"interiorengine/int_symbolscustom_001.materialbin": {
+"57d9d49e": {
+"count": 5,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 888,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 845
+}
+},
+"interiorengine/interior_lod1.materialbin": {
+"7e4a41e1": {
+"count": 17,
+"default": "defaultshader_glos_3f5b86bd-eed7-4cbb-90f1-4d83df5e78ef.swatchbin",
+"matis": 985,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\blanklightmap_mask_d92254d0-1439-4da8-a19f-f72c7cb5fcae.swatchbin",
+"set": 971
+}
+},
+"interiorengine/leather_embossedch1_001.materialbin": {
+"57d9d49e": {
+"count": 115,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 748,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 743
+},
+"7fda2f1b": {
+"count": 25,
+"default": "defaultch1_lcao_da5eede1-355d-48e5-81ba-772e032b1fc1.swatchbin",
+"matis": 748,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\blanklightmap_diffuse_5b5bb094-4cff-4886-9066-36d4ee2309c4.swatchbin",
+"set": 586
+}
+},
+"interiorengine/leather_embossedch1_002.materialbin": {
+"3a72873c": {
+"count": 11,
+"default": "defaultch1_glos_49f9fdc2-e399-4f2a-8ed0-9f2828075429.swatchbin",
+"matis": 189,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 161
+}
+},
+"interiorengine/metalpainted_alpha.materialbin": {
+"57d9d49e": {
+"count": 124,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 790,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 781
+},
+"7fda2f1b": {
+"count": 15,
+"default": "defaultch1_lcao_da5eede1-355d-48e5-81ba-772e032b1fc1.swatchbin",
+"matis": 790,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 446
+}
+},
+"interiorengine/plastic_embossed.materialbin": {
+"7fda2f1b": {
+"count": 35,
+"default": "defaultch1_lcao_da5eede1-355d-48e5-81ba-772e032b1fc1.swatchbin",
+"matis": 467,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 313
+}
+},
+"interiorengine/plastic_embossed_002.materialbin": {
+"3a72873c": {
+"count": 43,
+"default": "defaultch1_glos_49f9fdc2-e399-4f2a-8ed0-9f2828075429.swatchbin",
+"matis": 242,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 173
+}
+},
+"interiorengine/plastic_embossed_alpha.materialbin": {
+"57d9d49e": {
+"count": 62,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 1275,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 1177
+},
+"7fda2f1b": {
+"count": 56,
+"default": "defaultch1_lcao_da5eede1-355d-48e5-81ba-772e032b1fc1.swatchbin",
+"matis": 1275,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 729
+},
+"8c658791": {
+"count": 4,
+"default": "defaultch1_nrml_34b98759-5371-46f7-8d59-db900a7ef1ad.swatchbin",
+"matis": 1275,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 1224
+}
+},
+"interiorengine/rubber_pedal_001.materialbin": {
+"c7b24549": {
+"count": 6,
+"default": "mask_default_mask_019bf07f-ebc6-45a6-b32e-3f5b09fc89f1.swatchbin",
+"matis": 8,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 8
+}
+},
+"interiorengine/titanium_alpha.materialbin": {
+"57d9d49e": {
+"count": 11,
+"default": "defaultch1_opac_c19ceeb7-6b14-4d13-824c-65615c5b3e42.swatchbin",
+"matis": 146,
+"picture": "Game:\\Media\\cars\\_library\\textures\\masks\\swatches\\whitelightmap_mask_40133536-fab0-4162-91dd-7f858941ddd4.swatchbin",
+"set": 105
+}
+}
+}

@@ -1,0 +1,8093 @@
+{
+"aluminum_anodised_002.materialbin": {
+"0": 12
+},
+"ambrake/blkplastic_mgl.materialbin": {
+"0": 16
+},
+"ambrake/chrome_satin.materialbin": {
+"0": 16
+},
+"ambrake/gunmetal_rgh_001.materialbin": {
+"0": 8
+},
+"ambrake/metal_rgh.materialbin": {
+"0": 14
+},
+"ambrake/rotor_solid_001.materialbin": {
+"0": 16
+},
+"badges/4x4_001.materialbin": {
+"0": 4
+},
+"badges/9146porsche_001.materialbin": {
+"0": 5
+},
+"badges/918spyder_001.materialbin": {
+"0": 2
+},
+"badges/918spyder_002.materialbin": {
+"0": 6
+},
+"badges/acu_badge_001.materialbin": {
+"0": 12
+},
+"badges/acu_emblem_002.materialbin": {
+"0": 5
+},
+"badges/alf_badge_003.materialbin": {
+"0": 1
+},
+"badges/alf_badge_005.materialbin": {
+"0": 72
+},
+"badges/alf_badge_032.materialbin": {
+"0": 5
+},
+"badges/alf_badges_024.materialbin": {
+"0": 12
+},
+"badges/alf_emblem_007.materialbin": {
+"0": 5
+},
+"badges/alf_emblem_008.materialbin": {
+"0": 5
+},
+"badges/alf_emblem_009.materialbin": {
+"0": 5
+},
+"badges/alf_emblem_010.materialbin": {
+"0": 5
+},
+"badges/alf_emblem_011.materialbin": {
+"0": 5
+},
+"badges/alf_emblem_016.materialbin": {
+"0": 7
+},
+"badges/alf_emblem_017.materialbin": {
+"0": 5
+},
+"badges/alf_emblem_020.materialbin": {
+"0": 5
+},
+"badges/alf_emblem_023.materialbin": {
+"0": 5
+},
+"badges/alf_emblem_024.materialbin": {
+"0": 1
+},
+"badges/alf_emblem_030.materialbin": {
+"0": 5
+},
+"badges/alf_emblem_031.materialbin": {
+"0": 5
+},
+"badges/alf_emblem_033.materialbin": {
+"0": 3
+},
+"badges/amc_badge_001.materialbin": {
+"0": 18
+},
+"badges/amc_badge_002.materialbin": {
+"0": 6
+},
+"badges/amc_emblem_001.materialbin": {
+"0": 6
+},
+"badges/amc_emblem_002.materialbin": {
+"0": 9
+},
+"badges/amc_emblem_003.materialbin": {
+"0": 6
+},
+"badges/amc_rebel_70_machine.materialbin": {
+"0": 1
+},
+"badges/amc_rebel_70_rebel.materialbin": {
+"0": 3
+},
+"badges/apracing_emblem_001.materialbin": {
+"0": 10
+},
+"badges/ari_badge_001.materialbin": {
+"0": 4
+},
+"badges/ast_badge_001.materialbin": {
+"0": 6
+},
+"badges/ast_badge_002.materialbin": {
+"0": 12
+},
+"badges/ast_badge_003.materialbin": {
+"0": 13
+},
+"badges/ast_badge_004.materialbin": {
+"0": 45
+},
+"badges/ast_badge_005.materialbin": {
+"0": 1
+},
+"badges/ast_badge_006.materialbin": {
+"0": 13
+},
+"badges/ast_badge_015.materialbin": {
+"0": 13
+},
+"badges/ast_emblem_004.materialbin": {
+"0": 4
+},
+"badges/ast_emblem_006.materialbin": {
+"0": 1
+},
+"badges/ast_emblem_007.materialbin": {
+"0": 3
+},
+"badges/ast_emblem_008.materialbin": {
+"0": 12
+},
+"badges/ast_emblem_009.materialbin": {
+"0": 5
+},
+"badges/ast_emblem_027.materialbin": {
+"0": 1
+},
+"badges/aud_badge_001.materialbin": {
+"0": 116
+},
+"badges/aud_badge_002.materialbin": {
+"0": 10
+},
+"badges/aud_badge_004.materialbin": {
+"0": 12
+},
+"badges/aud_badge_014.materialbin": {
+"0": 19
+},
+"badges/aud_badge_015.materialbin": {
+"0": 5
+},
+"badges/aud_emblem_003.materialbin": {
+"0": 8
+},
+"badges/aud_emblem_004.materialbin": {
+"0": 5
+},
+"badges/aud_emblem_005.materialbin": {
+"0": 29
+},
+"badges/aud_emblem_006.materialbin": {
+"0": 2
+},
+"badges/aud_emblem_007.materialbin": {
+"0": 4
+},
+"badges/aud_emblem_008.materialbin": {
+"0": 6
+},
+"badges/aud_emblem_009.materialbin": {
+"0": 4
+},
+"badges/aud_emblem_010.materialbin": {
+"0": 9
+},
+"badges/aud_emblem_011.materialbin": {
+"0": 9
+},
+"badges/aud_emblem_021.materialbin": {
+"0": 2
+},
+"badges/aud_emblem_024.materialbin": {
+"0": 1
+},
+"badges/aud_emblem_026.materialbin": {
+"0": 1
+},
+"badges/aud_emblem_027.materialbin": {
+"0": 6
+},
+"badges/aud_emblem_028.materialbin": {
+"0": 2
+},
+"badges/aud_emblem_046.materialbin": {
+"0": 5
+},
+"badges/aud_emblem_047.materialbin": {
+"0": 5
+},
+"badges/aud_emblem_052.materialbin": {
+"0": 12
+},
+"badges/aud_emblemrs3_001.materialbin": {
+"0": 11
+},
+"badges/audi_emblem_001.materialbin": {
+"0": 14
+},
+"badges/aus_badge_001.materialbin": {
+"0": 1
+},
+"badges/autobiography_001.materialbin": {
+"0": 6
+},
+"badges/bbs_badge_001.materialbin": {
+"0": 8
+},
+"badges/bbs_emblem_001.materialbin": {
+"0": 12
+},
+"badges/ben_badge_001.materialbin": {
+"0": 20
+},
+"badges/ben_emblem_002.materialbin": {
+"0": 5
+},
+"badges/bmw_badge_001.materialbin": {
+"0": 283
+},
+"badges/bmw_badge_003.materialbin": {
+"0": 8
+},
+"badges/bmw_emblem_001.materialbin": {
+"0": 57
+},
+"badges/bmw_emblem_002.materialbin": {
+"0": 24
+},
+"badges/bmw_emblem_003.materialbin": {
+"0": 9
+},
+"badges/bmw_emblem_004.materialbin": {
+"0": 6
+},
+"badges/bmw_emblem_007.materialbin": {
+"0": 26
+},
+"badges/bmw_emblem_008.materialbin": {
+"0": 13
+},
+"badges/bmw_emblem_015.materialbin": {
+"0": 8
+},
+"badges/bmw_emblem_016.materialbin": {
+"0": 6
+},
+"badges/bmw_emblem_017.materialbin": {
+"0": 4
+},
+"badges/bmw_emblem_019.materialbin": {
+"0": 6
+},
+"badges/bmw_emblem_020.materialbin": {
+"0": 11
+},
+"badges/bmw_emblem_021.materialbin": {
+"0": 1
+},
+"badges/bmw_emblem_023.materialbin": {
+"0": 6
+},
+"badges/bmw_emblem_024.materialbin": {
+"0": 3
+},
+"badges/bmw_emblem_026.materialbin": {
+"0": 1
+},
+"badges/bmw_emblem_027.materialbin": {
+"0": 13
+},
+"badges/bmw_emblem_028.materialbin": {
+"0": 4
+},
+"badges/bmw_emblem_029.materialbin": {
+"0": 1
+},
+"badges/bmw_emblem_030.materialbin": {
+"0": 6
+},
+"badges/bmw_emblem_031.materialbin": {
+"0": 6
+},
+"badges/bmw_emblem_032.materialbin": {
+"0": 1
+},
+"badges/bmw_emblem_033.materialbin": {
+"0": 1
+},
+"badges/bmw_emblem_034.materialbin": {
+"0": 1
+},
+"badges/bmw_m5_emblem_001.materialbin": {
+"0": 27
+},
+"badges/bow_badge_001.materialbin": {
+"0": 9
+},
+"badges/bow_badge_002.materialbin": {
+"0": 1
+},
+"badges/brake_emblem.materialbin": {
+"0": 4
+},
+"badges/brembo_emblem_001.materialbin": {
+"0": 103
+},
+"badges/bug_badge_001.materialbin": {
+"0": 11
+},
+"badges/bug_badge_002.materialbin": {
+"0": 12
+},
+"badges/bug_emblem_007.materialbin": {
+"0": 3
+},
+"badges/bui_badge_001.materialbin": {
+"0": 4
+},
+"badges/bui_badge_002.materialbin": {
+"0": 1
+},
+"badges/bui_badge_003.materialbin": {
+"0": 1
+},
+"badges/bui_emblem_001.materialbin": {
+"0": 12
+},
+"badges/bui_emblem_002.materialbin": {
+"0": 5
+},
+"badges/buick_001.materialbin": {
+"0": 5
+},
+"badges/cad_badge_001.materialbin": {
+"0": 4
+},
+"badges/cad_badge_003.materialbin": {
+"0": 12
+},
+"badges/cad_badge_004.materialbin": {
+"0": 1
+},
+"badges/cad_badge_005.materialbin": {
+"0": 2
+},
+"badges/cad_emblem_001.materialbin": {
+"0": 16
+},
+"badges/cad_emblem_003.materialbin": {
+"0": 8
+},
+"badges/cad_emblem_004.materialbin": {
+"0": 4
+},
+"badges/cad_emblem_005.materialbin": {
+"0": 4
+},
+"badges/cad_emblem_006.materialbin": {
+"0": 6
+},
+"badges/cad_emblem_008.materialbin": {
+"0": 1
+},
+"badges/cad_emblem_009.materialbin": {
+"0": 1
+},
+"badges/carreragt_001.materialbin": {
+"0": 4
+},
+"badges/carreragt_002.materialbin": {
+"0": 1
+},
+"badges/cat_badge_002.materialbin": {
+"0": 6
+},
+"badges/cat_emblem_001.materialbin": {
+"0": 1
+},
+"badges/caymangts_002.materialbin": {
+"0": 1
+},
+"badges/charger_001.materialbin": {
+"0": 1
+},
+"badges/charger_002.materialbin": {
+"0": 3
+},
+"badges/che_badge_001.materialbin": {
+"0": 67
+},
+"badges/che_badge_002.materialbin": {
+"0": 12
+},
+"badges/che_badge_006.materialbin": {
+"0": 26
+},
+"badges/che_badge_007.materialbin": {
+"0": 26
+},
+"badges/che_badge_010.materialbin": {
+"0": 1
+},
+"badges/che_badge_012.materialbin": {
+"0": 5
+},
+"badges/che_badge_013.materialbin": {
+"0": 6
+},
+"badges/che_badge_015.materialbin": {
+"0": 12
+},
+"badges/che_badge_016.materialbin": {
+"0": 6
+},
+"badges/che_badge_018.materialbin": {
+"0": 4
+},
+"badges/che_badge_019.materialbin": {
+"0": 5
+},
+"badges/che_badge_020.materialbin": {
+"0": 14
+},
+"badges/che_badge_024.materialbin": {
+"0": 1
+},
+"badges/che_badge_030.materialbin": {
+"0": 11
+},
+"badges/che_badge_031.materialbin": {
+"0": 3
+},
+"badges/che_badge_034.materialbin": {
+"0": 7
+},
+"badges/che_badge_035.materialbin": {
+"0": 22
+},
+"badges/che_badge_036.materialbin": {
+"0": 17
+},
+"badges/che_emblem_001.materialbin": {
+"0": 11
+},
+"badges/che_emblem_002.materialbin": {
+"0": 1
+},
+"badges/che_emblem_003.materialbin": {
+"0": 1
+},
+"badges/che_emblem_004.materialbin": {
+"0": 5
+},
+"badges/che_emblem_005.materialbin": {
+"0": 3
+},
+"badges/che_emblem_006.materialbin": {
+"0": 23
+},
+"badges/che_emblem_007.materialbin": {
+"0": 8
+},
+"badges/che_emblem_008.materialbin": {
+"0": 3
+},
+"badges/che_emblem_009.materialbin": {
+"0": 4
+},
+"badges/che_emblem_011.materialbin": {
+"0": 4
+},
+"badges/che_emblem_012.materialbin": {
+"0": 10
+},
+"badges/che_emblem_013.materialbin": {
+"0": 5
+},
+"badges/che_emblem_015.materialbin": {
+"0": 6
+},
+"badges/che_emblem_016.materialbin": {
+"0": 12
+},
+"badges/che_emblem_017.materialbin": {
+"0": 6
+},
+"badges/che_emblem_034.materialbin": {
+"0": 8
+},
+"badges/che_emblem_042.materialbin": {
+"0": 5
+},
+"badges/che_emblem_044.materialbin": {
+"0": 6
+},
+"badges/che_emblem_045.materialbin": {
+"0": 5
+},
+"badges/che_emblem_047.materialbin": {
+"0": 1
+},
+"badges/che_emblem_048.materialbin": {
+"0": 11
+},
+"badges/che_emblem_067.materialbin": {
+"0": 6
+},
+"badges/che_emblem_068.materialbin": {
+"0": 6
+},
+"badges/che_emblem_069.materialbin": {
+"0": 5
+},
+"badges/che_emblem_070.materialbin": {
+"0": 4
+},
+"badges/che_emblem_073.materialbin": {
+"0": 1
+},
+"badges/che_emblem_074.materialbin": {
+"0": 5
+},
+"badges/che_emblem_075.materialbin": {
+"0": 4
+},
+"badges/che_emblem_079.materialbin": {
+"0": 1
+},
+"badges/che_emblem_082.materialbin": {
+"0": 1
+},
+"badges/che_emblem_090.materialbin": {
+"0": 4
+},
+"badges/che_emblem_093.materialbin": {
+"0": 17
+},
+"badges/che_emblem_104.materialbin": {
+"0": 1
+},
+"badges/che_emblem_106.materialbin": {
+"0": 1
+},
+"badges/che_emblem_107.materialbin": {
+"0": 3
+},
+"badges/che_emblem_108.materialbin": {
+"0": 2
+},
+"badges/che_emblem_109.materialbin": {
+"0": 6
+},
+"badges/che_impala_001.materialbin": {
+"0": 1
+},
+"badges/chevrolet_001.materialbin": {
+"0": 3
+},
+"badges/chr_badge_001.materialbin": {
+"0": 8
+},
+"badges/chr_badge_004.materialbin": {
+"0": 2
+},
+"badges/chr_badge_005.materialbin": {
+"0": 5
+},
+"badges/chr_badge_006.materialbin": {
+"0": 6
+},
+"badges/chr_emblem_001.materialbin": {
+"0": 2
+},
+"badges/chr_emblem_002.materialbin": {
+"0": 3
+},
+"badges/chr_emblem_003.materialbin": {
+"0": 5
+},
+"badges/chr_emblem_004.materialbin": {
+"0": 8
+},
+"badges/chr_emblem_005.materialbin": {
+"0": 8
+},
+"badges/chr_emblem_013.materialbin": {
+"0": 6
+},
+"badges/chr_emblem_014.materialbin": {
+"0": 6
+},
+"badges/chr_emblem_015.materialbin": {
+"0": 4
+},
+"badges/chr_emblem_016.materialbin": {
+"0": 4
+},
+"badges/cobra_002.materialbin": {
+"0": 8
+},
+"badges/corvette_001.materialbin": {
+"0": 6
+},
+"badges/cosworth.materialbin": {
+"0": 5
+},
+"badges/db_001.materialbin": {
+"0": 1
+},
+"badges/dod_badge_006.materialbin": {
+"0": 3
+},
+"badges/dod_badge_007.materialbin": {
+"0": 9
+},
+"badges/dod_badge_008.materialbin": {
+"0": 5
+},
+"badges/dod_badge_024.materialbin": {
+"0": 4
+},
+"badges/dod_emblem_001.materialbin": {
+"0": 11
+},
+"badges/dod_emblem_002.materialbin": {
+"0": 12
+},
+"badges/dod_emblem_003.materialbin": {
+"0": 2
+},
+"badges/dod_emblem_004.materialbin": {
+"0": 4
+},
+"badges/dod_emblem_005.materialbin": {
+"0": 4
+},
+"badges/dod_emblem_007.materialbin": {
+"0": 13
+},
+"badges/dod_emblem_008.materialbin": {
+"0": 1
+},
+"badges/dod_emblem_009.materialbin": {
+"0": 1
+},
+"badges/dod_emblem_016.materialbin": {
+"0": 6
+},
+"badges/dod_emblem_017.materialbin": {
+"0": 23
+},
+"badges/dod_emblem_020.materialbin": {
+"0": 9
+},
+"badges/dod_emblem_053.materialbin": {
+"0": 5
+},
+"badges/dod_emblem_054.materialbin": {
+"0": 6
+},
+"badges/dod_emblem_055.materialbin": {
+"0": 1
+},
+"badges/dod_emblem_056.materialbin": {
+"0": 1
+},
+"badges/dodge_001.materialbin": {
+"0": 6
+},
+"badges/dodge_002.materialbin": {
+"0": 2
+},
+"badges/dodge_003.materialbin": {
+"0": 1
+},
+"badges/don_badges_001.materialbin": {
+"0": 1
+},
+"badges/don_badges_002.materialbin": {
+"0": 1
+},
+"badges/don_badges_003.materialbin": {
+"0": 6
+},
+"badges/don_emblem_001.materialbin": {
+"0": 1
+},
+"badges/don_emblem_002.materialbin": {
+"0": 1
+},
+"badges/don_emblem_006.materialbin": {
+"0": 6
+},
+"badges/ehybrid_001.materialbin": {
+"0": 5
+},
+"badges/escort_001.materialbin": {
+"0": 4
+},
+"badges/f_001.materialbin": {
+"0": 10
+},
+"badges/fer_badge_001.materialbin": {
+"0": 44
+},
+"badges/fer_badge_002.materialbin": {
+"0": 86
+},
+"badges/fer_badge_003.materialbin": {
+"0": 41
+},
+"badges/fer_badge_004.materialbin": {
+"0": 16
+},
+"badges/fer_badge_007.materialbin": {
+"0": 1
+},
+"badges/fer_badge_008.materialbin": {
+"0": 10
+},
+"badges/fer_badge_009.materialbin": {
+"0": 32
+},
+"badges/fer_badge_010.materialbin": {
+"0": 3
+},
+"badges/fer_badge_011.materialbin": {
+"0": 6
+},
+"badges/fer_badge_019.materialbin": {
+"0": 2
+},
+"badges/fer_badge_023.materialbin": {
+"0": 4
+},
+"badges/fer_badge_024.materialbin": {
+"0": 36
+},
+"badges/fer_badge_027.materialbin": {
+"0": 8
+},
+"badges/fer_badge_027_gloss.materialbin": {
+"0": 1
+},
+"badges/fer_badge_028.materialbin": {
+"0": 18
+},
+"badges/fer_badge_029.materialbin": {
+"0": 3
+},
+"badges/fer_badge_030.materialbin": {
+"0": 2
+},
+"badges/fer_badge_032.materialbin": {
+"0": 2
+},
+"badges/fer_badge_033.materialbin": {
+"0": 8
+},
+"badges/fer_badge_034.materialbin": {
+"0": 18
+},
+"badges/fer_badge_035.materialbin": {
+"0": 9
+},
+"badges/fer_badge_036.materialbin": {
+"0": 6
+},
+"badges/fer_badge_037.materialbin": {
+"0": 1
+},
+"badges/fer_badge_042.materialbin": {
+"0": 1
+},
+"badges/fer_emblem_003.materialbin": {
+"0": 26
+},
+"badges/fer_emblem_004.materialbin": {
+"0": 5
+},
+"badges/fer_emblem_005.materialbin": {
+"0": 10
+},
+"badges/fer_emblem_012.materialbin": {
+"0": 1
+},
+"badges/fer_emblem_023.materialbin": {
+"0": 1
+},
+"badges/fer_emblem_024.materialbin": {
+"0": 6
+},
+"badges/fer_emblem_032.materialbin": {
+"0": 3
+},
+"badges/fer_emblem_046.materialbin": {
+"0": 4
+},
+"badges/fer_emblem_047.materialbin": {
+"0": 33
+},
+"badges/fer_emblem_048.materialbin": {
+"0": 1
+},
+"badges/fer_emblem_050.materialbin": {
+"0": 2
+},
+"badges/fer_emblem_057.materialbin": {
+"0": 6
+},
+"badges/fer_emblem_058.materialbin": {
+"0": 5
+},
+"badges/fer_emblem_061.materialbin": {
+"0": 1
+},
+"badges/fer_emblem_062.materialbin": {
+"0": 1
+},
+"badges/fer_emblem_064.materialbin": {
+"0": 21
+},
+"badges/fer_emblem_065.materialbin": {
+"0": 5
+},
+"badges/fer_emblem_066.materialbin": {
+"0": 11
+},
+"badges/fer_emblem_067.materialbin": {
+"0": 6
+},
+"badges/fer_emblem_068.materialbin": {
+"0": 4
+},
+"badges/fer_emblem_071.materialbin": {
+"0": 1
+},
+"badges/fer_symbols_056.materialbin": {
+"0": 2
+},
+"badges/fer_symbols_057.materialbin": {
+"0": 1
+},
+"badges/fia_badge_004.materialbin": {
+"0": 11
+},
+"badges/fia_badge_005.materialbin": {
+"0": 31
+},
+"badges/fia_badge_006.materialbin": {
+"0": 7
+},
+"badges/fia_badge_007.materialbin": {
+"0": 5
+},
+"badges/fia_badge_010.materialbin": {
+"0": 6
+},
+"badges/fia_badge_011.materialbin": {
+"0": 4
+},
+"badges/fia_badge_014.materialbin": {
+"0": 12
+},
+"badges/fia_badge_015.materialbin": {
+"0": 1
+},
+"badges/fia_badge_016.materialbin": {
+"0": 6
+},
+"badges/fia_badge_017.materialbin": {
+"0": 6
+},
+"badges/fia_badge_019.materialbin": {
+"0": 3
+},
+"badges/fia_emblem_001.materialbin": {
+"0": 3
+},
+"badges/fia_emblem_004.materialbin": {
+"0": 6
+},
+"badges/fia_emblem_005.materialbin": {
+"0": 7
+},
+"badges/fia_emblem_009.materialbin": {
+"0": 5
+},
+"badges/fia_emblem_010.materialbin": {
+"0": 5
+},
+"badges/fia_emblem_015.materialbin": {
+"0": 4
+},
+"badges/fia_emblem_016.materialbin": {
+"0": 8
+},
+"badges/fia_emblem_017.materialbin": {
+"0": 9
+},
+"badges/fia_emblem_018.materialbin": {
+"0": 7
+},
+"badges/fia_emblem_019.materialbin": {
+"0": 5
+},
+"badges/for_badge_001.materialbin": {
+"0": 138
+},
+"badges/for_badge_002.materialbin": {
+"0": 9
+},
+"badges/for_badge_005.materialbin": {
+"0": 9
+},
+"badges/for_badge_006.materialbin": {
+"0": 26
+},
+"badges/for_badge_007.materialbin": {
+"0": 5
+},
+"badges/for_badge_008.materialbin": {
+"0": 5
+},
+"badges/for_badge_009.materialbin": {
+"0": 7
+},
+"badges/for_badge_010.materialbin": {
+"0": 12
+},
+"badges/for_badge_011.materialbin": {
+"0": 4
+},
+"badges/for_badge_012.materialbin": {
+"0": 1
+},
+"badges/for_badge_021.materialbin": {
+"0": 13
+},
+"badges/for_badge_023.materialbin": {
+"0": 4
+},
+"badges/for_badge_031.materialbin": {
+"0": 2
+},
+"badges/for_badge_032.materialbin": {
+"0": 11
+},
+"badges/for_badge_033.materialbin": {
+"0": 5
+},
+"badges/for_badge_034.materialbin": {
+"0": 18
+},
+"badges/for_badge_036.materialbin": {
+"0": 5
+},
+"badges/for_badge_039.materialbin": {
+"0": 5
+},
+"badges/for_badge_040.materialbin": {
+"0": 1
+},
+"badges/for_badge_05.materialbin": {
+"0": 31
+},
+"badges/for_emblem_001.materialbin": {
+"0": 36
+},
+"badges/for_emblem_002.materialbin": {
+"0": 10
+},
+"badges/for_emblem_003.materialbin": {
+"0": 7
+},
+"badges/for_emblem_004.materialbin": {
+"0": 11
+},
+"badges/for_emblem_005.materialbin": {
+"0": 13
+},
+"badges/for_emblem_006.materialbin": {
+"0": 2
+},
+"badges/for_emblem_010.materialbin": {
+"0": 14
+},
+"badges/for_emblem_011.materialbin": {
+"0": 20
+},
+"badges/for_emblem_012.materialbin": {
+"0": 10
+},
+"badges/for_emblem_027.materialbin": {
+"0": 6
+},
+"badges/for_emblem_028.materialbin": {
+"0": 6
+},
+"badges/for_emblem_029.materialbin": {
+"0": 1
+},
+"badges/for_emblem_037.materialbin": {
+"0": 13
+},
+"badges/for_emblem_040.materialbin": {
+"0": 2
+},
+"badges/for_emblem_041.materialbin": {
+"0": 2
+},
+"badges/for_emblem_042.materialbin": {
+"0": 4
+},
+"badges/for_emblem_054.materialbin": {
+"0": 5
+},
+"badges/for_emblem_055.materialbin": {
+"0": 6
+},
+"badges/for_emblem_056.materialbin": {
+"0": 10
+},
+"badges/for_emblem_057.materialbin": {
+"0": 4
+},
+"badges/for_emblem_058.materialbin": {
+"0": 4
+},
+"badges/for_emblem_059.materialbin": {
+"0": 12
+},
+"badges/for_emblem_062.materialbin": {
+"0": 9
+},
+"badges/for_emblem_063.materialbin": {
+"0": 5
+},
+"badges/for_emblem_065.materialbin": {
+"0": 1
+},
+"badges/for_emblem_067.materialbin": {
+"0": 1
+},
+"badges/for_emblem_069.materialbin": {
+"0": 5
+},
+"badges/for_emblem_083.materialbin": {
+"0": 7
+},
+"badges/for_emblem_084.materialbin": {
+"0": 5
+},
+"badges/for_emblem_085.materialbin": {
+"0": 6
+},
+"badges/for_emblem_086.materialbin": {
+"0": 6
+},
+"badges/for_engine_emblem_001.materialbin": {
+"0": 1
+},
+"badges/for_f100_lightning.materialbin": {
+"0": 1
+},
+"badges/ford_001.materialbin": {
+"0": 18
+},
+"badges/gls_wundshieldint_lod1.materialbin": {
+"0": 5
+},
+"badges/gm_badge_001.materialbin": {
+"0": 4
+},
+"badges/gm_badge_002.materialbin": {
+"0": 6
+},
+"badges/grandwagoneer_002.materialbin": {
+"0": 9
+},
+"badges/gs_001.materialbin": {
+"0": 2
+},
+"badges/gsx_001.materialbin": {
+"0": 1
+},
+"badges/gsx_002.materialbin": {
+"0": 4
+},
+"badges/gsx_003.materialbin": {
+"0": 11
+},
+"badges/gt_001.materialbin": {
+"0": 6
+},
+"badges/gtr_001.materialbin": {
+"0": 2
+},
+"badges/gtr_002.materialbin": {
+"0": 1
+},
+"badges/gts_002.materialbin": {
+"0": 1
+},
+"badges/hemi_001.materialbin": {
+"0": 4
+},
+"badges/hen_badge_001.materialbin": {
+"0": 4
+},
+"badges/hon_badge_001.materialbin": {
+"0": 12
+},
+"badges/hon_badge_003.materialbin": {
+"0": 4
+},
+"badges/hon_badge_005.materialbin": {
+"0": 27
+},
+"badges/hon_badge_006.materialbin": {
+"0": 6
+},
+"badges/hon_badge_007.materialbin": {
+"0": 6
+},
+"badges/hon_badge_008.materialbin": {
+"0": 29
+},
+"badges/hon_badge_014.materialbin": {
+"0": 5
+},
+"badges/hon_badge_015.materialbin": {
+"0": 6
+},
+"badges/hon_badge_016.materialbin": {
+"0": 6
+},
+"badges/hon_emblem_002.materialbin": {
+"0": 1
+},
+"badges/hon_emblem_003.materialbin": {
+"0": 1
+},
+"badges/hon_emblem_011.materialbin": {
+"0": 4
+},
+"badges/hon_emblem_012.materialbin": {
+"0": 4
+},
+"badges/hon_emblem_013.materialbin": {
+"0": 1
+},
+"badges/hon_emblem_014.materialbin": {
+"0": 12
+},
+"badges/hon_emblem_015.materialbin": {
+"0": 24
+},
+"badges/hon_emblem_024.materialbin": {
+"0": 3
+},
+"badges/hon_emblem_026.materialbin": {
+"0": 4
+},
+"badges/hon_emblem_027.materialbin": {
+"0": 14
+},
+"badges/hon_emblem_029.materialbin": {
+"0": 1
+},
+"badges/hon_emblem_032.materialbin": {
+"0": 5
+},
+"badges/hon_emblem_033.materialbin": {
+"0": 5
+},
+"badges/hon_emblem_034.materialbin": {
+"0": 5
+},
+"badges/hon_emblem_035.materialbin": {
+"-3": 6
+},
+"badges/hon_emblem_036.materialbin": {
+"0": 6
+},
+"badges/hon_emblem_038.materialbin": {
+"0": 1
+},
+"badges/hon_emblem_039.materialbin": {
+"0": 1
+},
+"badges/hre_badge_001.materialbin": {
+"0": 4
+},
+"badges/hum_badge_001.materialbin": {
+"0": 9
+},
+"badges/hum_emblem_001.materialbin": {
+"0": 4
+},
+"badges/hum_emblem_002.materialbin": {
+"0": 5
+},
+"badges/hum_emblem_003.materialbin": {
+"0": 6
+},
+"badges/hum_emblem_004.materialbin": {
+"0": 1
+},
+"badges/hum_emblem_006.materialbin": {
+"0": 4
+},
+"badges/hyu_badge_001.materialbin": {
+"0": 21
+},
+"badges/hyu_badge_002.materialbin": {
+"0": 4
+},
+"badges/hyu_emblem_001.materialbin": {
+"0": 6
+},
+"badges/hyu_emblem_002.materialbin": {
+"0": 5
+},
+"badges/hyu_emblem_006.materialbin": {
+"0": 5
+},
+"badges/hyu_emblem_007.materialbin": {
+"0": 4
+},
+"badges/hyu_emblem_008.materialbin": {
+"0": 5
+},
+"badges/jag_badge_001.materialbin": {
+"0": 1
+},
+"badges/jag_badge_002.materialbin": {
+"0": 6
+},
+"badges/jag_badge_004.materialbin": {
+"0": 9
+},
+"badges/jag_badge_004a.materialbin": {
+"0": 1
+},
+"badges/jag_badge_005.materialbin": {
+"0": 4
+},
+"badges/jag_badge_006.materialbin": {
+"0": 3
+},
+"badges/jag_badge_008.materialbin": {
+"0": 7
+},
+"badges/jag_badge_009.materialbin": {
+"0": 4
+},
+"badges/jag_badge_010.materialbin": {
+"0": 13
+},
+"badges/jag_badge_012.materialbin": {
+"0": 4
+},
+"badges/jag_badge_013.materialbin": {
+"0": 6
+},
+"badges/jag_badge_014.materialbin": {
+"0": 8
+},
+"badges/jag_badge_023.materialbin": {
+"0": 4
+},
+"badges/jag_badge_024.materialbin": {
+"0": 7
+},
+"badges/jag_badge_025.materialbin": {
+"0": 4
+},
+"badges/jag_badge_026.materialbin": {
+"0": 4
+},
+"badges/jag_emblem_002.materialbin": {
+"0": 5
+},
+"badges/jag_emblem_003.materialbin": {
+"0": 5
+},
+"badges/jag_emblem_004.materialbin": {
+"0": 5
+},
+"badges/jag_emblem_005.materialbin": {
+"0": 4
+},
+"badges/jag_emblem_006.materialbin": {
+"0": 4
+},
+"badges/jag_emblem_014.materialbin": {
+"0": 7
+},
+"badges/jag_emblem_015.materialbin": {
+"0": 7
+},
+"badges/jag_emblem_016.materialbin": {
+"0": 12
+},
+"badges/jag_emblem_017.materialbin": {
+"0": 8
+},
+"badges/jag_emblem_021.materialbin": {
+"0": 1
+},
+"badges/jag_emblem_022.materialbin": {
+"0": 6
+},
+"badges/jag_emblem_023.materialbin": {
+"0": 6
+},
+"badges/jee_badge_001.materialbin": {
+"0": 1
+},
+"badges/jee_badge_002.materialbin": {
+"0": 14
+},
+"badges/jee_emblem_001.materialbin": {
+"0": 18
+},
+"badges/koe_badge_002.materialbin": {
+"0": 12
+},
+"badges/koe_emblem_001.materialbin": {
+"0": 2
+},
+"badges/koe_emblem_002.materialbin": {
+"0": 6
+},
+"badges/koe_emblem_004.materialbin": {
+"0": 1
+},
+"badges/ktm_badge_001.materialbin": {
+"0": 10
+},
+"badges/ktm_emblem_001.materialbin": {
+"0": 6
+},
+"badges/ktm_emblem_002.materialbin": {
+"0": 6
+},
+"badges/lam_badge_001.materialbin": {
+"0": 77
+},
+"badges/lam_badge_004.materialbin": {
+"0": 16
+},
+"badges/lam_badge_005.materialbin": {
+"0": 11
+},
+"badges/lam_badge_006.materialbin": {
+"0": 6
+},
+"badges/lam_badge_007.materialbin": {
+"0": 1
+},
+"badges/lam_badge_015.materialbin": {
+"0": 4
+},
+"badges/lam_badge_016.materialbin": {
+"0": 6
+},
+"badges/lam_emblem_001.materialbin": {
+"0": 15
+},
+"badges/lam_emblem_002.materialbin": {
+"0": 6
+},
+"badges/lam_emblem_003.materialbin": {
+"0": 4
+},
+"badges/lam_emblem_005.materialbin": {
+"0": 11
+},
+"badges/lam_emblem_006.materialbin": {
+"0": 5
+},
+"badges/lam_emblem_007.materialbin": {
+"0": 5
+},
+"badges/lam_emblem_008.materialbin": {
+"0": 9
+},
+"badges/lam_emblem_009.materialbin": {
+"0": 6
+},
+"badges/lam_emblem_010.materialbin": {
+"0": 18
+},
+"badges/lam_emblem_011.materialbin": {
+"0": 13
+},
+"badges/lam_emblem_012.materialbin": {
+"0": 5
+},
+"badges/lam_emblem_014.materialbin": {
+"0": 5
+},
+"badges/lam_emblem_016.materialbin": {
+"0": 1
+},
+"badges/lam_emblem_023.materialbin": {
+"0": 6
+},
+"badges/lam_emblem_024.materialbin": {
+"0": 4
+},
+"badges/lam_emblem_025.materialbin": {
+"0": 4
+},
+"badges/lam_emblem_026.materialbin": {
+"0": 4
+},
+"badges/lam_emblem_027.materialbin": {
+"0": 6
+},
+"badges/lam_emblem_028.materialbin": {
+"0": 1
+},
+"badges/lam_emblem_040.materialbin": {
+"0": 1
+},
+"badges/lam_emblem_041.materialbin": {
+"0": 4
+},
+"badges/lam_emblem_042.materialbin": {
+"0": 4
+},
+"badges/lam_emblem_043.materialbin": {
+"0": 16
+},
+"badges/lam_emblem_044.materialbin": {
+"0": 10
+},
+"badges/lam_emblem_045.materialbin": {
+"0": 6
+},
+"badges/lam_emblem_046.materialbin": {
+"0": 12
+},
+"badges/lan_badge_001.materialbin": {
+"0": 34
+},
+"badges/lan_badge_002.materialbin": {
+"0": 12
+},
+"badges/lan_badge_003.materialbin": {
+"0": 7
+},
+"badges/lan_badge_004.materialbin": {
+"0": 5
+},
+"badges/lan_badge_005.materialbin": {
+"0": 4
+},
+"badges/lan_badge_006.materialbin": {
+"0": 4
+},
+"badges/lan_emblem_001.materialbin": {
+"0": 6
+},
+"badges/lan_emblem_002.materialbin": {
+"0": 7
+},
+"badges/lan_emblem_003.materialbin": {
+"0": 1
+},
+"badges/lan_emblem_004.materialbin": {
+"0": 3
+},
+"badges/lan_emblem_005.materialbin": {
+"0": 5
+},
+"badges/lan_emblem_006.materialbin": {
+"0": 5
+},
+"badges/lan_emblem_010.materialbin": {
+"0": 1
+},
+"badges/lan_emblem_011.materialbin": {
+"0": 5
+},
+"badges/lan_emblem_012.materialbin": {
+"0": 5
+},
+"badges/lan_emblem_021.materialbin": {
+"0": 4
+},
+"badges/lan_emblem_022.materialbin": {
+"0": 5
+},
+"badges/lan_emblem_023.materialbin": {
+"0": 3
+},
+"badges/lan_emblem_024.materialbin": {
+"0": 7
+},
+"badges/lan_emblem_025.materialbin": {
+"0": 6
+},
+"badges/lan_emblem_027.materialbin": {
+"0": 1
+},
+"badges/lex_badge_001.materialbin": {
+"0": 22
+},
+"badges/lex_badge_003.materialbin": {
+"0": 2
+},
+"badges/lex_badge_005.materialbin": {
+"0": 13
+},
+"badges/lex_badge_010.materialbin": {
+"0": 7
+},
+"badges/lex_emblem_001.materialbin": {
+"0": 3
+},
+"badges/lex_emblem_002.materialbin": {
+"0": 3
+},
+"badges/lex_emblem_004.materialbin": {
+"0": 4
+},
+"badges/lex_emblem_009.materialbin": {
+"0": 5
+},
+"badges/lex_emblem_010.materialbin": {
+"0": 4
+},
+"badges/loc_emblem_001.materialbin": {
+"0": 4
+},
+"badges/loc_emblem_002.materialbin": {
+"0": 1
+},
+"badges/loc_emblem_003.materialbin": {
+"0": 2
+},
+"badges/loc_emblem_004.materialbin": {
+"0": 1
+},
+"badges/loc_emblem_005.materialbin": {
+"0": 5
+},
+"badges/lot_badge_001.materialbin": {
+"0": 11
+},
+"badges/lot_badge_003.materialbin": {
+"0": 6
+},
+"badges/lot_emblem_001.materialbin": {
+"0": 46
+},
+"badges/lot_emblem_003.materialbin": {
+"0": 4
+},
+"badges/lot_emblem_004.materialbin": {
+"0": 1
+},
+"badges/lot_emblem_005.materialbin": {
+"0": 1
+},
+"badges/lot_emblem_022.materialbin": {
+"0": 1
+},
+"badges/lot_emblem_023.materialbin": {
+"0": 1
+},
+"badges/lot_emblem_024.materialbin": {
+"0": 11
+},
+"badges/lot_emblem_025.materialbin": {
+"0": 18
+},
+"badges/lot_emblem_026.materialbin": {
+"0": 5
+},
+"badges/lot_emblem_027.materialbin": {
+"0": 1
+},
+"badges/lot_emblem_028.materialbin": {
+"0": 5
+},
+"badges/lot_emblem_029.materialbin": {
+"0": 1
+},
+"badges/lr_badge_001.materialbin": {
+"0": 6
+},
+"badges/lr_badge_002.materialbin": {
+"0": 6
+},
+"badges/lr_badge_004.materialbin": {
+"0": 8
+},
+"badges/lr_badge_005.materialbin": {
+"0": 6
+},
+"badges/lr_emblem_002.materialbin": {
+"0": 4
+},
+"badges/lr_emblem_004.materialbin": {
+"0": 6
+},
+"badges/lr_emblem_005.materialbin": {
+"0": 6
+},
+"badges/lr_emblem_006.materialbin": {
+"0": 4
+},
+"badges/macanturbo_001.materialbin": {
+"0": 5
+},
+"badges/magnesio_001.materialbin": {
+"0": 6
+},
+"badges/mas_badge_001.materialbin": {
+"0": 19
+},
+"badges/mas_badge_002.materialbin": {
+"0": 17
+},
+"badges/mas_badge_012.materialbin": {
+"0": 1
+},
+"badges/mas_badge_013.materialbin": {
+"0": 5
+},
+"badges/mas_badge_020.materialbin": {
+"0": 6
+},
+"badges/mas_badge_022.materialbin": {
+"0": 6
+},
+"badges/mas_emblem_003.materialbin": {
+"0": 3
+},
+"badges/mas_emblem_014.materialbin": {
+"0": 1
+},
+"badges/mas_emblem_015.materialbin": {
+"0": 2
+},
+"badges/mas_emblem_016.materialbin": {
+"0": 1
+},
+"badges/mas_emblem_018.materialbin": {
+"0": 6
+},
+"badges/maz_badge_001.materialbin": {
+"0": 82
+},
+"badges/maz_badge_002.materialbin": {
+"0": 5
+},
+"badges/maz_badge_003.materialbin": {
+"0": 1
+},
+"badges/maz_badge_005.materialbin": {
+"0": 6
+},
+"badges/maz_badge_006.materialbin": {
+"0": 5
+},
+"badges/maz_badge_011.materialbin": {
+"0": 4
+},
+"badges/maz_emblem_001.materialbin": {
+"0": 5
+},
+"badges/maz_emblem_003.materialbin": {
+"0": 5
+},
+"badges/maz_emblem_008.materialbin": {
+"0": 5
+},
+"badges/maz_emblem_016.materialbin": {
+"0": 4
+},
+"badges/maz_emblem_017.materialbin": {
+"0": 4
+},
+"badges/maz_emblem_018.materialbin": {
+"0": 4
+},
+"badges/maz_emblem_019.materialbin": {
+"0": 4
+},
+"badges/maz_emblem_020.materialbin": {
+"0": 4
+},
+"badges/maz_emblem_021.materialbin": {
+"0": 1
+},
+"badges/mcl_badge_001.materialbin": {
+"0": 10
+},
+"badges/mcl_badge_002.materialbin": {
+"0": 5
+},
+"badges/mcl_badge_003.materialbin": {
+"0": 10
+},
+"badges/mcl_badge_008.materialbin": {
+"0": 26
+},
+"badges/mcl_badge_010.materialbin": {
+"0": 8
+},
+"badges/mcl_emblem_001.materialbin": {
+"0": 24
+},
+"badges/mcl_emblem_001_noalpha.materialbin": {
+"0": 1
+},
+"badges/mcl_emblem_002.materialbin": {
+"0": 8
+},
+"badges/mcl_emblem_003.materialbin": {
+"0": 15
+},
+"badges/mcl_emblem_003a.materialbin": {
+"0": 5
+},
+"badges/mcl_emblem_008.materialbin": {
+"0": 11
+},
+"badges/mcl_emblem_016.materialbin": {
+"0": 5
+},
+"badges/mer_badge_001.materialbin": {
+"0": 21
+},
+"badges/mer_badge_002.materialbin": {
+"0": 72
+},
+"badges/mer_badge_003.materialbin": {
+"0": 7
+},
+"badges/mer_badge_004.materialbin": {
+"0": 2
+},
+"badges/mer_badge_005.materialbin": {
+"0": 55
+},
+"badges/mer_badge_006.materialbin": {
+"0": 2
+},
+"badges/mer_emblem_001.materialbin": {
+"0": 7
+},
+"badges/mer_emblem_004.materialbin": {
+"0": 2
+},
+"badges/mer_emblem_006.materialbin": {
+"0": 4
+},
+"badges/mer_emblem_008.materialbin": {
+"0": 5
+},
+"badges/mer_emblem_009.materialbin": {
+"0": 4
+},
+"badges/mer_emblem_011.materialbin": {
+"0": 3
+},
+"badges/mer_emblem_012.materialbin": {
+"0": 3
+},
+"badges/mer_emblem_013.materialbin": {
+"0": 5
+},
+"badges/mer_emblem_014.materialbin": {
+"0": 6
+},
+"badges/mer_emblem_015.materialbin": {
+"0": 9
+},
+"badges/mer_emblem_016.materialbin": {
+"0": 2
+},
+"badges/mer_emblem_027.materialbin": {
+"0": 3
+},
+"badges/mer_emblem_036.materialbin": {
+"0": 4
+},
+"badges/mer_emblem_037.materialbin": {
+"0": 10
+},
+"badges/mer_emblem_038.materialbin": {
+"0": 10
+},
+"badges/mer_emblem_039.materialbin": {
+"0": 9
+},
+"badges/mer_emblem_040.materialbin": {
+"0": 1
+},
+"badges/mer_emblem_052.materialbin": {
+"0": 6
+},
+"badges/mer_emblem_056.materialbin": {
+"0": 24
+},
+"badges/mg_badge_001.materialbin": {
+"0": 5
+},
+"badges/mg_emblem_001.materialbin": {
+"0": 1
+},
+"badges/min_badge_001.materialbin": {
+"0": 27
+},
+"badges/min_emblem_001.materialbin": {
+"0": 12
+},
+"badges/mit_badge_001.materialbin": {
+"0": 24
+},
+"badges/mit_badge_002.materialbin": {
+"0": 16
+},
+"badges/mit_emblem_002.materialbin": {
+"0": 48
+},
+"badges/mit_emblem_004.materialbin": {
+"0": 3
+},
+"badges/mit_emblem_010.materialbin": {
+"0": 1
+},
+"badges/mit_emblem_012.materialbin": {
+"0": 6
+},
+"badges/mit_emblem_013.materialbin": {
+"0": 4
+},
+"badges/momo_001.materialbin": {
+"0": 1
+},
+"badges/mrc_badge_002.materialbin": {
+"0": 1
+},
+"badges/mrc_badge_003.materialbin": {
+"0": 6
+},
+"badges/mrc_badge_004.materialbin": {
+"0": 6
+},
+"badges/mrc_emblem_006.materialbin": {
+"0": 5
+},
+"badges/mrc_emblem_007.materialbin": {
+"0": 5
+},
+"badges/mrc_emblem_008.materialbin": {
+"0": 5
+},
+"badges/nis_badge_004.materialbin": {
+"0": 104
+},
+"badges/nis_badge_008.materialbin": {
+"0": 36
+},
+"badges/nis_badge_009.materialbin": {
+"0": 17
+},
+"badges/nis_badge_010.materialbin": {
+"0": 4
+},
+"badges/nis_badge_011.materialbin": {
+"0": 1
+},
+"badges/nis_badge_014.materialbin": {
+"0": 3
+},
+"badges/nis_badge_015.materialbin": {
+"0": 12
+},
+"badges/nis_badge_016.materialbin": {
+"0": 5
+},
+"badges/nis_badge_019.materialbin": {
+"0": 5
+},
+"badges/nis_emblem_001.materialbin": {
+"0": 3
+},
+"badges/nis_emblem_002.materialbin": {
+"0": 15
+},
+"badges/nis_emblem_003.materialbin": {
+"0": 15
+},
+"badges/nis_emblem_005.materialbin": {
+"0": 3
+},
+"badges/nis_emblem_006.materialbin": {
+"0": 1
+},
+"badges/nis_emblem_007.materialbin": {
+"0": 12
+},
+"badges/nis_emblem_011.materialbin": {
+"-1": 3,
+"0": 9
+},
+"badges/nis_emblem_012.materialbin": {
+"0": 5
+},
+"badges/nis_emblem_013.materialbin": {
+"0": 4
+},
+"badges/nis_emblem_015.materialbin": {
+"0": 4
+},
+"badges/nis_emblem_016.materialbin": {
+"0": 6
+},
+"badges/nis_emblem_020.materialbin": {
+"0": 5
+},
+"badges/nis_emblem_022.materialbin": {
+"0": 1
+},
+"badges/nis_emblem_023.materialbin": {
+"0": 6
+},
+"badges/nis_emblem_030.materialbin": {
+"0": 6
+},
+"badges/nis_emblem_031.materialbin": {
+"0": 5
+},
+"badges/nis_emblem_032.materialbin": {
+"0": 6
+},
+"badges/nis_emblem_033.materialbin": {
+"0": 5
+},
+"badges/nis_emblem_034.materialbin": {
+"0": 5
+},
+"badges/nis_emblem_035.materialbin": {
+"0": 4
+},
+"badges/nis_emblem_037.materialbin": {
+"0": 5
+},
+"badges/nis_emblem_038.materialbin": {
+"0": 5
+},
+"badges/nis_emblem_039.materialbin": {
+"0": 5
+},
+"badges/nis_emblem_040.materialbin": {
+"0": 4
+},
+"badges/nis_emblem_041.materialbin": {
+"0": 10
+},
+"badges/nis_emblem_042.materialbin": {
+"0": 10
+},
+"badges/nis_emblem_043.materialbin": {
+"0": 10
+},
+"badges/nis_emblem_044.materialbin": {
+"0": 6
+},
+"badges/nis_emblem_055.materialbin": {
+"0": 5
+},
+"badges/nis_emblem_056.materialbin": {
+"0": 2
+},
+"badges/nis_emblem_057.materialbin": {
+"0": 4
+},
+"badges/nis_emblem_058.materialbin": {
+"0": 3
+},
+"badges/nis_emblem_059.materialbin": {
+"0": 16
+},
+"badges/nis_emblem_060.materialbin": {
+"0": 8
+},
+"badges/nis_emblem_061.materialbin": {
+"0": 16
+},
+"badges/nob_badge_003.materialbin": {
+"0": 6
+},
+"badges/nob_badge_004.materialbin": {
+"0": 6
+},
+"badges/nob_badge_005.materialbin": {
+"0": 6
+},
+"badges/nob_badge_006.materialbin": {
+"0": 2
+},
+"badges/nob_emblem_001.materialbin": {
+"0": 4
+},
+"badges/nob_emblem_003.materialbin": {
+"0": 6
+},
+"badges/noglossbadge.materialbin": {
+"0": 1
+},
+"badges/old_badge_001.materialbin": {
+"0": 8
+},
+"badges/old_badge_002.materialbin": {
+"0": 1
+},
+"badges/old_badge_003.materialbin": {
+"0": 4
+},
+"badges/old_emblem_001.materialbin": {
+"0": 1
+},
+"badges/oz_badge_001.materialbin": {
+"0": 4
+},
+"badges/oz_emblem_001.materialbin": {
+"0": 3
+},
+"badges/ozracing_001.materialbin": {
+"0": 6
+},
+"badges/pag_badge_003.materialbin": {
+"0": 5
+},
+"badges/pag_badge_011.materialbin": {
+"0": 1
+},
+"badges/pag_badge_012.materialbin": {
+"0": 2
+},
+"badges/polestar.materialbin": {
+"0": 17
+},
+"badges/pon_badge_005.materialbin": {
+"0": 10
+},
+"badges/pon_emblem_003.materialbin": {
+"0": 2
+},
+"badges/pon_emblem_010.materialbin": {
+"0": 2
+},
+"badges/pon_emblem_011.materialbin": {
+"0": 4
+},
+"badges/pon_emblem_014.materialbin": {
+"0": 5
+},
+"badges/pon_emblem_019.materialbin": {
+"0": 1
+},
+"badges/pon_emblem_026.materialbin": {
+"0": 10
+},
+"badges/pon_emblem_028.materialbin": {
+"0": 4
+},
+"badges/pon_emblem_029.materialbin": {
+"0": 5
+},
+"badges/pon_emblem_030.materialbin": {
+"0": 5
+},
+"badges/pon_emblem_031.materialbin": {
+"0": 5
+},
+"badges/pon_gto_emblem_001.materialbin": {
+"0": 4
+},
+"badges/pon_gto_emblem_002.materialbin": {
+"0": 8
+},
+"badges/por_badge_001.materialbin": {
+"0": 32
+},
+"badges/por_badge_003.materialbin": {
+"0": 2
+},
+"badges/por_badge_007.materialbin": {
+"0": 6
+},
+"badges/por_badge_010.materialbin": {
+"0": 7
+},
+"badges/por_badge_012.materialbin": {
+"0": 16
+},
+"badges/por_badge_015.materialbin": {
+"0": 15
+},
+"badges/por_badge_016.materialbin": {
+"0": 5
+},
+"badges/por_badge_016_valve.materialbin": {
+"0": 1
+},
+"badges/por_badge_17.materialbin": {
+"0": 14
+},
+"badges/por_cayenneturbo_001.materialbin": {
+"0": 4
+},
+"badges/por_emblem_001.materialbin": {
+"0": 4
+},
+"badges/por_emblem_006.materialbin": {
+"0": 5
+},
+"badges/por_turbo_001.materialbin": {
+"0": 4
+},
+"badges/porsche.materialbin": {
+"0": 3
+},
+"badges/porsche_001.materialbin": {
+"0": 7
+},
+"badges/porsche_002.materialbin": {
+"0": 5
+},
+"badges/prp_001.materialbin": {
+"0": 1
+},
+"badges/quattro.materialbin": {
+"0": 1
+},
+"badges/rangerover_001.materialbin": {
+"0": 8
+},
+"badges/rebel_002.materialbin": {
+"0": 1
+},
+"badges/rebel_003.materialbin": {
+"0": 1
+},
+"badges/recaro.materialbin": {
+"0": 1
+},
+"badges/ren_badge_001.materialbin": {
+"0": 16
+},
+"badges/ren_badge_002.materialbin": {
+"0": 6
+},
+"badges/ren_badge_003.materialbin": {
+"0": 10
+},
+"badges/ren_badge_004.materialbin": {
+"0": 4
+},
+"badges/ren_badge_005.materialbin": {
+"0": 4
+},
+"badges/ren_badge_006.materialbin": {
+"0": 4
+},
+"badges/ren_emblem_001.materialbin": {
+"0": 5
+},
+"badges/ren_emblem_002.materialbin": {
+"0": 4
+},
+"badges/ren_emblem_003.materialbin": {
+"0": 4
+},
+"badges/ren_emblem_016.materialbin": {
+"0": 3
+},
+"badges/ren_emblem_017.materialbin": {
+"0": 3
+},
+"badges/ren_emblem_018.materialbin": {
+"0": 1
+},
+"badges/ren_emblem_019.materialbin": {
+"0": 1
+},
+"badges/ren_emblem_021.materialbin": {
+"0": 4
+},
+"badges/ren_emblem_027.materialbin": {
+"0": 4
+},
+"badges/ren_emblem_028.materialbin": {
+"0": 4
+},
+"badges/ren_emblem_029.materialbin": {
+"0": 6
+},
+"badges/roadrunner_001.materialbin": {
+"0": 8
+},
+"badges/rs_002.materialbin": {
+"0": 6
+},
+"badges/rt_001.materialbin": {
+"0": 18
+},
+"badges/rt_003.materialbin": {
+"0": 10
+},
+"badges/ruf_badge_002.materialbin": {
+"0": 13
+},
+"badges/ruf_badge_003.materialbin": {
+"0": 8
+},
+"badges/ruf_badge_005.materialbin": {
+"0": 1
+},
+"badges/ruf_badge_006.materialbin": {
+"0": 8
+},
+"badges/ruf_emblem_003.materialbin": {
+"0": 7
+},
+"badges/ruf_emblem_007.materialbin": {
+"0": 1
+},
+"badges/s1.materialbin": {
+"0": 6
+},
+"badges/s1_001.materialbin": {
+"0": 11
+},
+"badges/s1_002.materialbin": {
+"0": 1
+},
+"badges/s60.materialbin": {
+"0": 5
+},
+"badges/s_001.materialbin": {
+"0": 1
+},
+"badges/shaker_001.materialbin": {
+"0": 1
+},
+"badges/she_badge_001.materialbin": {
+"0": 13
+},
+"badges/she_badge_013.materialbin": {
+"0": 1
+},
+"badges/she_emblem_002.materialbin": {
+"0": 6
+},
+"badges/she_emblem_011.materialbin": {
+"0": 6
+},
+"badges/skyactiv_001.materialbin": {
+"0": 2
+},
+"badges/skyactiv_002.materialbin": {
+"0": 4
+},
+"badges/sparco_001.materialbin": {
+"0": 1
+},
+"badges/srt_001.materialbin": {
+"0": 1
+},
+"badges/sti_001.materialbin": {
+"0": 5
+},
+"badges/sub_badge_001.materialbin": {
+"0": 93
+},
+"badges/sub_badge_001_wrxsti_15.materialbin": {
+"0": 1
+},
+"badges/sub_badge_002.materialbin": {
+"0": 1
+},
+"badges/sub_badge_003.materialbin": {
+"0": 5
+},
+"badges/sub_badge_004.materialbin": {
+"0": 9
+},
+"badges/sub_brat_81_4wd_001.materialbin": {
+"0": 5
+},
+"badges/sub_emblem_001.materialbin": {
+"0": 20
+},
+"badges/sub_emblem_002.materialbin": {
+"0": 19
+},
+"badges/sub_emblem_003.materialbin": {
+"0": 12
+},
+"badges/sub_emblem_004.materialbin": {
+"0": 11
+},
+"badges/sub_emblem_005.materialbin": {
+"0": 19
+},
+"badges/sub_emblem_006.materialbin": {
+"0": 6
+},
+"badges/sub_emblem_009.materialbin": {
+"0": 6
+},
+"badges/sub_emblem_011.materialbin": {
+"0": 1
+},
+"badges/sub_emblem_013.materialbin": {
+"0": 6
+},
+"badges/sub_emblem_014.materialbin": {
+"0": 13
+},
+"badges/sub_emblem_017.materialbin": {
+"0": 10
+},
+"badges/sub_stiemblem_001.materialbin": {
+"0": 18
+},
+"badges/subaru_001.materialbin": {
+"0": 5
+},
+"badges/subaru_002.materialbin": {
+"0": 7
+},
+"badges/supra_001.materialbin": {
+"0": 5
+},
+"badges/supra_002.materialbin": {
+"0": 1
+},
+"badges/tes_badge_001.materialbin": {
+"0": 3
+},
+"badges/tes_badge_002.materialbin": {
+"0": 4
+},
+"badges/toy_badge_001.materialbin": {
+"0": 36
+},
+"badges/toy_badge_003.materialbin": {
+"0": 4
+},
+"badges/toy_badge_004.materialbin": {
+"0": 3
+},
+"badges/toy_emblem_001.materialbin": {
+"0": 3
+},
+"badges/toy_emblem_003.materialbin": {
+"0": 6
+},
+"badges/toy_emblem_004.materialbin": {
+"0": 6
+},
+"badges/toy_emblem_005.materialbin": {
+"0": 12
+},
+"badges/toy_emblem_006.materialbin": {
+"0": 6
+},
+"badges/toy_emblem_007.materialbin": {
+"0": 6
+},
+"badges/toy_emblem_016.materialbin": {
+"0": 1
+},
+"badges/toy_emblem_032.materialbin": {
+"0": 5
+},
+"badges/toy_emblem_033.materialbin": {
+"0": 5
+},
+"badges/toy_shifter_001.materialbin": {
+"0": 1
+},
+"badges/toyota_001.materialbin": {
+"0": 5
+},
+"badges/trd_001.materialbin": {
+"0": 6
+},
+"badges/tt_001.materialbin": {
+"0": 1
+},
+"badges/tts_002.materialbin": {
+"0": 8
+},
+"badges/tts_003.materialbin": {
+"0": 1
+},
+"badges/tts_004.materialbin": {
+"0": 1
+},
+"badges/turbo_002.materialbin": {
+"0": 3
+},
+"badges/turbo_01.materialbin": {
+"0": 5
+},
+"badges/turbos_001.materialbin": {
+"0": 1
+},
+"badges/tvr_badge_001.materialbin": {
+"0": 9
+},
+"badges/tvr_badge_002.materialbin": {
+"0": 6
+},
+"badges/tvr_badge_003.materialbin": {
+"0": 4
+},
+"badges/tvr_emblem_001.materialbin": {
+"0": 1
+},
+"badges/tvr_emblem_003.materialbin": {
+"0": 4
+},
+"badges/tvr_emblem_004.materialbin": {
+"0": 1
+},
+"badges/tvr_emblem_005.materialbin": {
+"0": 1
+},
+"badges/v12vantage.materialbin": {
+"0": 1
+},
+"badges/v12vantages_001.materialbin": {
+"0": 10
+},
+"badges/v8_001.materialbin": {
+"0": 4
+},
+"badges/vau_badge_001.materialbin": {
+"0": 12
+},
+"badges/vau_badge_005.materialbin": {
+"0": 6
+},
+"badges/vau_badge_006.materialbin": {
+"0": 6
+},
+"badges/vau_emblem_001.materialbin": {
+"0": 7
+},
+"badges/vau_emblem_009.materialbin": {
+"0": 6
+},
+"badges/vau_emblem_010.materialbin": {
+"0": 4
+},
+"badges/vip_badge_001.materialbin": {
+"0": 30
+},
+"badges/vip_emblem_002.materialbin": {
+"0": 9
+},
+"badges/vip_emblem_003.materialbin": {
+"0": 12
+},
+"badges/vip_emblem_004.materialbin": {
+"0": 16
+},
+"badges/vol_badge_003.materialbin": {
+"0": 7
+},
+"badges/vol_emblem_014.materialbin": {
+"0": 5
+},
+"badges/volvot6.materialbin": {
+"0": 1
+},
+"badges/vw_badge_001.materialbin": {
+"0": 31
+},
+"badges/vw_badge_002.materialbin": {
+"0": 13
+},
+"badges/vw_badge_003.materialbin": {
+"0": 12
+},
+"badges/vw_badge_012.materialbin": {
+"0": 6
+},
+"badges/vw_badge_014.materialbin": {
+"0": 1
+},
+"badges/vw_emblem_001.materialbin": {
+"0": 1
+},
+"badges/vw_emblem_002.materialbin": {
+"0": 16
+},
+"badges/vw_emblem_003.materialbin": {
+"0": 46
+},
+"badges/vw_emblem_004.materialbin": {
+"0": 5
+},
+"badges/vw_emblem_007.materialbin": {
+"0": 5
+},
+"badges/vw_emblem_008.materialbin": {
+"0": 3
+},
+"badges/vw_emblem_009.materialbin": {
+"0": 4
+},
+"badges/vw_emblem_012.materialbin": {
+"0": 10
+},
+"badges/vw_emblem_014.materialbin": {
+"0": 5
+},
+"badges/vw_emblem_027.materialbin": {
+"0": 6
+},
+"badges/vw_emblem_028.materialbin": {
+"0": 5
+},
+"badges/vw_emblem_029.materialbin": {
+"0": 6
+},
+"badges/vw_emblem_030.materialbin": {
+"0": 6
+},
+"badges/vw_emblem_031.materialbin": {
+"0": 6
+},
+"badges/xf_001.materialbin": {
+"0": 4
+},
+"badges/z06_001.materialbin": {
+"0": 1
+},
+"badges/z06_002.materialbin": {
+"0": 5
+},
+"badges/z28_001.materialbin": {
+"0": 4
+},
+"badges/z28_003.materialbin": {
+"0": 1
+},
+"badges/z28_004.materialbin": {
+"0": 16
+},
+"basematerials/acu_emblem_002.materialbin": {
+"0": 5
+},
+"basematerials/alloy_001.materialbin": {
+"0": 7
+},
+"basematerials/alloy_ch1.materialbin": {
+"0": 6
+},
+"basematerials/alloy_ch1_001.materialbin": {
+"0": 2
+},
+"basematerials/alloy_ch2.materialbin": {
+"0": 4
+},
+"basematerials/alloymet.materialbin": {
+"0": 24
+},
+"basematerials/alphafadelivery.materialbin": {
+"-1": 6,
+"0": 46
+},
+"basematerials/alumfoil_002_darken.materialbin": {
+"0": 1
+},
+"basematerials/aluminium.materialbin": {
+"0": 4
+},
+"basematerials/aluminium_triangles_002.materialbin": {
+"0": 1
+},
+"basematerials/aluminum_alpha.materialbin": {
+"0": 283
+},
+"basematerials/aluminum_alpha_gloss.materialbin": {
+"0": 290
+},
+"basematerials/aluminum_anodised_001.materialbin": {
+"0": 383,
+"1": 5
+},
+"basematerials/aluminum_anodised_red.materialbin": {
+"0": 26
+},
+"basematerials/aluminum_anodisedalpha_001.materialbin": {
+"0": 85
+},
+"basematerials/aluminum_brushed.materialbin": {
+"0": 291
+},
+"basematerials/aluminum_ch1_ptn_001.materialbin": {
+"0": 72
+},
+"basematerials/aluminum_ch1_ptn_002.materialbin": {
+"0": 4
+},
+"basematerials/aluminum_ch1_ptn_009.materialbin": {
+"0": 1
+},
+"basematerials/aluminum_clearcoat_rough.materialbin": {
+"0": 256
+},
+"basematerials/aluminum_clearcoat_rough_002.materialbin": {
+"0": 100
+},
+"basematerials/aluminum_clearcoat_rough_003.materialbin": {
+"0": 175
+},
+"basematerials/aluminum_clearcoat_rough_004.materialbin": {
+"0": 40
+},
+"basematerials/aluminum_embossed.materialbin": {
+"0": 102
+},
+"basematerials/aluminum_foil_001.materialbin": {
+"0": 4
+},
+"basematerials/aluminum_machined.materialbin": {
+"0": 262
+},
+"basematerials/aluminum_noise_001.materialbin": {
+"0": 418
+},
+"basematerials/aluminum_noise_ch1ch2emboss.materialbin": {
+"0": 2
+},
+"basematerials/aluminum_noise_gloss.materialbin": {
+"0": 8
+},
+"basematerials/aluminum_plasticmix.materialbin": {
+"0": 45
+},
+"basematerials/aluminum_polished.materialbin": {
+"0": 385
+},
+"basematerials/aluminum_polishedsatin.materialbin": {
+"-1": 4,
+"0": 1812
+},
+"basematerials/aluminum_polishedsatin_livery.materialbin": {
+"0": 12
+},
+"basematerials/aluminum_rgh.materialbin": {
+"-3": 1,
+"0": 804
+},
+"basematerials/aluminum_rgh_dirty.materialbin": {
+"0": 761
+},
+"basematerials/aluminum_rgh_gloss.materialbin": {
+"0": 5
+},
+"basematerials/aluminum_ridgesnoise_001.materialbin": {
+"0": 82
+},
+"basematerials/aluminum_satin.materialbin": {
+"-3": 12,
+"0": 2267
+},
+"basematerials/aluminum_satin_noise.materialbin": {
+"0": 397
+},
+"basematerials/aluminum_textured.materialbin": {
+"0": 13
+},
+"basematerials/amc_rebel_livery.materialbin": {
+"0": 74
+},
+"basematerials/anisotropic.materialbin": {
+"0": 7
+},
+"basematerials/anisotropic_003.materialbin": {
+"0": 1
+},
+"basematerials/backfacinggeo.materialbin": {
+"0": 1574
+},
+"basematerials/bedliner.materialbin": {
+"0": 11
+},
+"basematerials/ben_gls_tailight_001.materialbin": {
+"1": 12
+},
+"basematerials/ben_grill_001.materialbin": {
+"0": 3
+},
+"basematerials/ben_grill_b_001.materialbin": {
+"0": 5
+},
+"basematerials/ben_grillholes_001.materialbin": {
+"0": 1
+},
+"basematerials/ben_lp_lbk_001.materialbin": {
+"0": 4
+},
+"basematerials/blackchrome_embossedalpha.materialbin": {
+"0": 71
+},
+"basematerials/blackglass.materialbin": {
+"0": 471,
+"1": 6
+},
+"basematerials/blkbraided.materialbin": {
+"0": 5
+},
+"basematerials/blkleather_bump_hgl.materialbin": {
+"0": 13
+},
+"basematerials/blkleather_bump_lgl.materialbin": {
+"0": 13
+},
+"basematerials/blkleather_bump_mgl.materialbin": {
+"0": 23
+},
+"basematerials/blkleather_bump_mgl_003.materialbin": {
+"0": 8
+},
+"basematerials/blkleather_bump_mgl_for_mustanggt_15.materialbin": {
+"0": 1
+},
+"basematerials/blkleather_hgl.materialbin": {
+"0": 8
+},
+"basematerials/blkleather_lgl.materialbin": {
+"0": 26
+},
+"basematerials/blkleather_lgl_001.materialbin": {
+"0": 17
+},
+"basematerials/blkleather_mgl.materialbin": {
+"0": 9
+},
+"basematerials/blkleather_mgl_001.materialbin": {
+"0": 3
+},
+"basematerials/blkleather_perforated.materialbin": {
+"0": 1
+},
+"basematerials/blkleather_smooth.materialbin": {
+"0": 15
+},
+"basematerials/blkleather_smooth_hgl.materialbin": {
+"0": 29
+},
+"basematerials/blkleather_smooth_lgl.materialbin": {
+"0": 39
+},
+"basematerials/blkleather_smooth_mgl.materialbin": {
+"0": 31
+},
+"basematerials/blkleather_strap_001.materialbin": {
+"0": 1
+},
+"basematerials/blkpaint.materialbin": {
+"0": 1607
+},
+"basematerials/blkpaint_lgl.materialbin": {
+"-1": 3,
+"0": 3411
+},
+"basematerials/blkpaint_lgl_001.materialbin": {
+"0": 161
+},
+"basematerials/blkplastic_anisotropic_002.materialbin": {
+"0": 5
+},
+"basematerials/blkplastic_brushed_001.materialbin": {
+"0": 25
+},
+"basematerials/blkplastic_clcmetallic.materialbin": {
+"0": 50
+},
+"basematerials/blkplastic_divets_001.materialbin": {
+"0": 10
+},
+"basematerials/blkplastic_hgl.materialbin": {
+"0": 1614
+},
+"basematerials/blkplastic_lgl.materialbin": {
+"-2": 12,
+"-1": 8,
+"0": 4700
+},
+"basematerials/blkplastic_lgl_nocloud.materialbin": {
+"0": 24
+},
+"basematerials/blkplastic_mgl.materialbin": {
+"-3": 14,
+"-1": 14,
+"0": 12756,
+"1": 10,
+"5": 6
+},
+"basematerials/blkplastic_mgl_850csi_96.materialbin": {
+"0": 6
+},
+"basematerials/blkplastic_ngl.materialbin": {
+"0": 1415,
+"2": 18
+},
+"basematerials/blkplastic_rgh_hgl.materialbin": {
+"0": 583
+},
+"basematerials/blkplastic_rgh_lgl.materialbin": {
+"0": 2269
+},
+"basematerials/blkplastic_rgh_lmgl.materialbin": {
+"0": 952
+},
+"basematerials/blkplastic_rgh_mgl.materialbin": {
+"0": 833
+},
+"basematerials/blkplastic_ridges_001.materialbin": {
+"0": 184
+},
+"basematerials/blkplastic_ridges_002.materialbin": {
+"0": 101
+},
+"basematerials/blkplastic_ridges_003.materialbin": {
+"0": 22
+},
+"basematerials/blkplastic_rough.materialbin": {
+"-1": 14,
+"0": 758
+},
+"basematerials/blkplastic_sgl.materialbin": {
+"-2": 16,
+"-1": 10,
+"0": 3575
+},
+"basematerials/blkplastic_sgl_livery.materialbin": {
+"0": 6
+},
+"basematerials/blkplastic_textured_001.materialbin": {
+"0": 27
+},
+"basematerials/blkplastic_textured_001_gloss.materialbin": {
+"0": 18
+},
+"basematerials/blkplastic_textured_002.materialbin": {
+"0": 1
+},
+"basematerials/blkplastic_textured_003.materialbin": {
+"0": 30
+},
+"basematerials/blkplastic_textured_004.materialbin": {
+"0": 28
+},
+"basematerials/blkplastic_textured_005.materialbin": {
+"0": 3
+},
+"basematerials/blkplastic_textured_007.materialbin": {
+"0": 131
+},
+"basematerials/blkplastic_textured_008.materialbin": {
+"0": 11
+},
+"basematerials/blkplastic_textured_009.materialbin": {
+"0": 64
+},
+"basematerials/blkplastic_textured_011.materialbin": {
+"0": 3
+},
+"basematerials/blkweatherstrip_001.materialbin": {
+"0": 115
+},
+"basematerials/bmw_symbols_001.materialbin": {
+"0": 26
+},
+"basematerials/brake_emblem.materialbin": {
+"0": 25
+},
+"basematerials/brass_matte.materialbin": {
+"0": 213
+},
+"basematerials/brass_satin.materialbin": {
+"0": 126
+},
+"basematerials/brewstergreen.materialbin": {
+"0": 1
+},
+"basematerials/bronze_dullgrey_001.materialbin": {
+"0": 8
+},
+"basematerials/brushed_rgh_lgl.materialbin": {
+"0": 134
+},
+"basematerials/cadmium_tarnished_001.materialbin": {
+"0": 28
+},
+"basematerials/caliperpaint_gold.materialbin": {
+"0": 56
+},
+"basematerials/camarogoldnormal.materialbin": {
+"0": 2
+},
+"basematerials/carbonfiber_001.materialbin": {
+"0": 1373
+},
+"basematerials/carbonfiber_002.materialbin": {
+"0": 2622
+},
+"basematerials/carbonfiber_003.materialbin": {
+"0": 23
+},
+"basematerials/carbonfiber_004.materialbin": {
+"0": 50
+},
+"basematerials/carbonfiber_005.materialbin": {
+"0": 705
+},
+"basematerials/carbonfiber_005_flip.materialbin": {
+"0": 348
+},
+"basematerials/carbonfiber_006.materialbin": {
+"0": 17
+},
+"basematerials/carbonfiber_007.materialbin": {
+"0": 18
+},
+"basematerials/carbonfiber_alpha_001.materialbin": {
+"0": 14
+},
+"basematerials/carbonfiber_colored_001.materialbin": {
+"0": 11
+},
+"basematerials/carbonfiber_colored_002.materialbin": {
+"0": 1
+},
+"basematerials/carbonfiber_embossed_001.materialbin": {
+"0": 6
+},
+"basematerials/carbonfiber_grey_001.materialbin": {
+"0": 5
+},
+"basematerials/carbonfiber_grey_flat.materialbin": {
+"0": 30
+},
+"basematerials/carbonfiber_metal.materialbin": {
+"0": 4
+},
+"basematerials/carbonfiber_metal1.materialbin": {
+"0": 22
+},
+"basematerials/carbonfiber_white_001.materialbin": {
+"0": 1
+},
+"basematerials/carbonkevlar_001.materialbin": {
+"0": 3
+},
+"basematerials/carbonkevlar_004.materialbin": {
+"0": 6
+},
+"basematerials/carbonseats.materialbin": {
+"0": 1
+},
+"basematerials/carpaint.materialbin": {
+"-2": 2,
+"0": 28614,
+"10": 14
+},
+"basematerials/carpaint_lightpools.materialbin": {
+"0": 10
+},
+"basematerials/carpaint_livery.materialbin": {
+"0": 3408,
+"10": 50
+},
+"basematerials/carpaint_livery_gt3rs_12.materialbin": {
+"0": 69
+},
+"basematerials/carpaint_livery_matte.materialbin": {
+"0": 33
+},
+"basematerials/carpaint_livery_silver.materialbin": {
+"0": 55
+},
+"basematerials/carpaint_livery_stripe.materialbin": {
+"0": 25
+},
+"basematerials/carpaint_livery_white.materialbin": {
+"0": 14
+},
+"basematerials/carpaint_liverylerp.materialbin": {
+"0": 44
+},
+"basematerials/carpaint_noclear.materialbin": {
+"0": 2
+},
+"basematerials/carpaint_norain_nodmg.materialbin": {
+"0": 2
+},
+"basematerials/carpaint_noscape.materialbin": {
+"0": 18
+},
+"basematerials/carpaint_notpaintable.materialbin": {
+"0": 16
+},
+"basematerials/carpaint_secondary.materialbin": {
+"0": 923
+},
+"basematerials/carpaint_secondary_exposed.materialbin": {
+"0": 2
+},
+"basematerials/carpaint_secondary_matte.materialbin": {
+"0": 30
+},
+"basematerials/carpanit_normalalpha.materialbin": {
+"0": 3
+},
+"basematerials/carpet_001.materialbin": {
+"0": 134
+},
+"basematerials/carpet_002.materialbin": {
+"0": 6
+},
+"basematerials/carpet_003.materialbin": {
+"0": 13
+},
+"basematerials/carpet_004.materialbin": {
+"0": 15
+},
+"basematerials/caststeel.materialbin": {
+"0": 12
+},
+"basematerials/cat_gascap_001.materialbin": {
+"0": 4
+},
+"basematerials/centerlug_001.materialbin": {
+"0": 3
+},
+"basematerials/cf_outline_ch1.materialbin": {
+"0": 54
+},
+"basematerials/che_montecarlo_88_blackgold.materialbin": {
+"0": 47
+},
+"basematerials/che_symbols_069.materialbin": {
+"0": 1
+},
+"basematerials/chrome.materialbin": {
+"-3": 2,
+"-2": 24,
+"-1": 65,
+"0": 12869,
+"1": 10,
+"2": 10,
+"5": 6
+},
+"basematerials/chrome_01.materialbin": {
+"0": 12
+},
+"basematerials/chrome_alpha.materialbin": {
+"-2": 8,
+"0": 1691
+},
+"basematerials/chrome_alpha_diffusecolo.materialbin": {
+"0": 5
+},
+"basematerials/chrome_alpha_diffusecolor.materialbin": {
+"-1": 6,
+"0": 139
+},
+"basematerials/chrome_alpha_gloss.materialbin": {
+"0": 215
+},
+"basematerials/chrome_brushed.materialbin": {
+"0": 273
+},
+"basematerials/chrome_divets_001.materialbin": {
+"0": 36
+},
+"basematerials/chrome_divets_002.materialbin": {
+"0": 14
+},
+"basematerials/chrome_divets_004.materialbin": {
+"0": 83
+},
+"basematerials/chrome_divets_006.materialbin": {
+"0": 4
+},
+"basematerials/chrome_dull_01.materialbin": {
+"0": 1
+},
+"basematerials/chrome_embossed.materialbin": {
+"0": 173
+},
+"basematerials/chrome_machined.materialbin": {
+"0": 221
+},
+"basematerials/chrome_mhg.materialbin": {
+"0": 4
+},
+"basematerials/chrome_noise_001.materialbin": {
+"0": 496
+},
+"basematerials/chrome_polished.materialbin": {
+"-1": 16,
+"0": 2347
+},
+"basematerials/chrome_polishedsatin.materialbin": {
+"0": 1525
+},
+"basematerials/chrome_rgh.materialbin": {
+"0": 43
+},
+"basematerials/chrome_ridgescapsulech1_001.materialbin": {
+"0": 836,
+"1": 5
+},
+"basematerials/chrome_ridgesch1_001.materialbin": {
+"-1": 36,
+"0": 629
+},
+"basematerials/chrome_ridgesch1_002.materialbin": {
+"-1": 10,
+"0": 423,
+"1": 6
+},
+"basematerials/chrome_ridgesch1_003.materialbin": {
+"0": 47
+},
+"basematerials/chrome_ridgesch1_005.materialbin": {
+"0": 44
+},
+"basematerials/chrome_satin.materialbin": {
+"0": 1821
+},
+"basematerials/chrome_satin001.materialbin": {
+"0": 406
+},
+"basematerials/chrome_satin_ch1nml.materialbin": {
+"0": 67
+},
+"basematerials/chrome_textured_002.materialbin": {
+"0": 32
+},
+"basematerials/chrome_textured_003.materialbin": {
+"0": 7
+},
+"basematerials/chrome_textured_004.materialbin": {
+"0": 26
+},
+"basematerials/chrome_trim_001.materialbin": {
+"0": 71
+},
+"basematerials/chrome_trim_002.materialbin": {
+"0": 10
+},
+"basematerials/chromesilvermet.materialbin": {
+"0": 1
+},
+"basematerials/coloredplastic_rgh_001.materialbin": {
+"-2": 1,
+"0": 161
+},
+"basematerials/copper_tarnished_001.materialbin": {
+"0": 22
+},
+"basematerials/customcf.materialbin": {
+"0": 6
+},
+"basematerials/defrostlines_001.materialbin": {
+"-2": 17,
+"-1": 27,
+"0": 205,
+"1": 3,
+"2": 1
+},
+"basematerials/defrostlines_003.materialbin": {
+"-2": 2,
+"-1": 15,
+"0": 37,
+"1": 1
+},
+"basematerials/digitalgauge.materialbin": {
+"0": 63
+},
+"basematerials/emissive_001.materialbin": {
+"0": 1
+},
+"basematerials/emissive_carbonfibre.materialbin": {
+"0": 12
+},
+"basematerials/engine_fluid.materialbin": {
+"-1": 2,
+"0": 16
+},
+"basematerials/engine_fluid_container.materialbin": {
+"-2": 1,
+"0": 36
+},
+"basematerials/engine_lod1.materialbin": {
+"0": 5
+},
+"basematerials/enginebay.materialbin": {
+"0": 6
+},
+"basematerials/enginelow.materialbin": {
+"0": 180
+},
+"basematerials/enginepaint_crimson.materialbin": {
+"0": 4
+},
+"basematerials/exhausthole.materialbin": {
+"0": 705
+},
+"basematerials/fabric_001.materialbin": {
+"0": 13
+},
+"basematerials/fabric_003.materialbin": {
+"0": 25
+},
+"basematerials/fabric_007.materialbin": {
+"0": 6
+},
+"basematerials/fabric_007_tiling.materialbin": {
+"0": 7
+},
+"basematerials/fabric_008.materialbin": {
+"0": 91
+},
+"basematerials/fabric_009.materialbin": {
+"0": 1
+},
+"basematerials/fabric_010.materialbin": {
+"0": 3
+},
+"basematerials/fabric_020.materialbin": {
+"0": 28
+},
+"basematerials/fabric_021.materialbin": {
+"0": 18
+},
+"basematerials/fabric_022.materialbin": {
+"0": 7
+},
+"basematerials/fabric_embossedch1_001.materialbin": {
+"0": 225
+},
+"basematerials/fabrichoodliner_001.materialbin": {
+"0": 34
+},
+"basematerials/fer_fabric_001.materialbin": {
+"0": 1
+},
+"basematerials/fer_fabric_002.materialbin": {
+"0": 1
+},
+"basematerials/fiberglassraw_001.materialbin": {
+"0": 8
+},
+"basematerials/frame.materialbin": {
+"-3": 6,
+"0": 12553,
+"1": 10
+},
+"basematerials/frame_ngl.materialbin": {
+"0": 6
+},
+"basematerials/front_indicators.materialbin": {
+"0": 20
+},
+"basematerials/front_indicators_a.materialbin": {
+"0": 9
+},
+"basematerials/frontorangelights.materialbin": {
+"0": 6
+},
+"basematerials/gascap_001.materialbin": {
+"0": 25
+},
+"basematerials/gascap_002.materialbin": {
+"0": 9
+},
+"basematerials/gascap_003.materialbin": {
+"0": 8
+},
+"basematerials/gascap_004.materialbin": {
+"0": 5
+},
+"basematerials/gascap_007.materialbin": {
+"0": 4
+},
+"basematerials/gascap_022.materialbin": {
+"0": 3
+},
+"basematerials/gauge_001.materialbin": {
+"0": 3
+},
+"basematerials/gauge_needle_002.materialbin": {
+"0": 37
+},
+"basematerials/glass_reflector_a.materialbin": {
+"0": 4
+},
+"basematerials/glass_ripple.materialbin": {
+"0": 6
+},
+"basematerials/glass_stipple.materialbin": {
+"0": 2
+},
+"basematerials/gls_2patternch1.materialbin": {
+"0": 26
+},
+"basematerials/gls_2patternch1ch2_litch1ch2.materialbin": {
+"0": 38
+},
+"basematerials/gls_2patternch2_001.materialbin": {
+"-3": 12,
+"-2": 24,
+"-1": 1,
+"0": 300
+},
+"basematerials/gls_2patternch2_001_emissive_exp.materialbin": {
+"-1": 12
+},
+"basematerials/gls_amber.materialbin": {
+"-5": 12,
+"-3": 18,
+"-2": 33,
+"-1": 34,
+"0": 435,
+"10": 4,
+"20": 3
+},
+"basematerials/gls_amberb.materialbin": {
+"-10": 6,
+"-3": 11,
+"-2": 39,
+"-1": 6,
+"0": 218,
+"1": 1
+},
+"basematerials/gls_bump_colored.materialbin": {
+"-2": 1,
+"0": 115
+},
+"basematerials/gls_ch1custom_001.materialbin": {
+"-10": 24,
+"-5": 2,
+"-4": 7,
+"-3": 104,
+"-2": 249,
+"-1": 126,
+"0": 1420,
+"1": 16,
+"2": 12,
+"3": 12,
+"10": 36,
+"20": 12
+},
+"basematerials/gls_ch1custom_002.materialbin": {
+"-2": 16,
+"-1": 12,
+"0": 58,
+"1": 6
+},
+"basematerials/gls_ch1squarelit_001.materialbin": {
+"-3": 6,
+"-2": 36,
+"-1": 8
+},
+"basematerials/gls_ch2custom_001.materialbin": {
+"-2": 12,
+"0": 21
+},
+"basematerials/gls_circlelitch1.materialbin": {
+"-2": 4,
+"-1": 22,
+"0": 77
+},
+"basematerials/gls_circlelitch1_break.materialbin": {
+"0": 4
+},
+"basematerials/gls_circlesch1_001.materialbin": {
+"0": 14
+},
+"basematerials/gls_circlesch1_002.materialbin": {
+"-2": 4,
+"0": 109
+},
+"basematerials/gls_circlesch1lit_001.materialbin": {
+"0": 12
+},
+"basematerials/gls_clear.materialbin": {
+"-10": 37,
+"-6": 10,
+"-5": 69,
+"-4": 64,
+"-3": 827,
+"-2": 593,
+"-1": 434,
+"0": 5046,
+"1": 57,
+"2": 10,
+"10": 2
+},
+"basematerials/gls_custom_badge.materialbin": {
+"0": 4
+},
+"basematerials/gls_custom_badge_002.materialbin": {
+"0": 4
+},
+"basematerials/gls_customelitnormopach1_jeep.materialbin": {
+"0": 24
+},
+"basematerials/gls_customlitch1_001.materialbin": {
+"-10": 6,
+"-4": 34,
+"-3": 522,
+"-2": 405,
+"-1": 152,
+"0": 940,
+"1": 9
+},
+"basematerials/gls_customlitch1_001_miata.materialbin": {
+"-2": 8
+},
+"basematerials/gls_customlitch1_drl.materialbin": {
+"-2": 10
+},
+"basematerials/gls_customlitnormalopach1_002.materialbin": {
+"-2": 13
+},
+"basematerials/gls_customlitnormoach1_002.materialbin": {
+"0": 30
+},
+"basematerials/gls_customlitnormopach1_001.materialbin": {
+"-4": 24,
+"-3": 54,
+"-2": 194,
+"-1": 124,
+"0": 1262,
+"1": 62,
+"10": 12
+},
+"basematerials/gls_customlitnormopach1_001_fordmustanggt.materialbin": {
+"0": 6
+},
+"basematerials/gls_customlitnormopach1_002.materialbin": {
+"-4": 20,
+"-3": 429,
+"-2": 719,
+"-1": 173,
+"0": 1118,
+"1": 38,
+"2": 6
+},
+"basematerials/gls_customlitnormopach1_002_fer_575_02.materialbin": {
+"-2": 12
+},
+"basematerials/gls_customlitnormopach1_002_por_918spyder_14.materialbin": {
+"0": 6
+},
+"basematerials/gls_customlitnoropach1_002.materialbin": {
+"-2": 12
+},
+"basematerials/gls_edge.materialbin": {
+"-5": 10,
+"-3": 14,
+"-2": 16,
+"-1": 31,
+"0": 922
+},
+"basematerials/gls_foglight.materialbin": {
+"1": 6
+},
+"basematerials/gls_frosted.materialbin": {
+"0": 57,
+"1": 6,
+"10": 2
+},
+"basematerials/gls_frosted_illuminated.materialbin": {
+"-1": 4,
+"0": 12
+},
+"basematerials/gls_frostedtinted_001.materialbin": {
+"-2": 18
+},
+"basematerials/gls_hella.materialbin": {
+"0": 13
+},
+"basematerials/gls_illuminatedch1_001.materialbin": {
+"0": 40,
+"2": 12,
+"10": 18
+},
+"basematerials/gls_ledbulb_round_002.materialbin": {
+"-1": 12,
+"0": 60
+},
+"basematerials/gls_ledbulb_square.materialbin": {
+"0": 24
+},
+"basematerials/gls_ledbulb_square_002.materialbin": {
+"-5": 8,
+"-2": 6,
+"-1": 12,
+"0": 56
+},
+"basematerials/gls_lightbulb.materialbin": {
+"-5": 10,
+"-3": 1,
+"-2": 40,
+"-1": 1878,
+"0": 9117,
+"1": 67,
+"2": 17,
+"5": 8,
+"10": 16
+},
+"basematerials/gls_lightbulb_002.materialbin": {
+"-1": 233,
+"0": 770
+},
+"basematerials/gls_lightbulb_003.materialbin": {
+"-1": 42,
+"0": 112
+},
+"basematerials/gls_limo_tint_color_exposed.materialbin": {
+"0": 6
+},
+"basematerials/gls_limotint.materialbin": {
+"-3": 10,
+"-2": 24,
+"-1": 5,
+"0": 349
+},
+"basematerials/gls_lit_normalch1.materialbin": {
+"0": 14
+},
+"basematerials/gls_litch2_custch1maskint_001.materialbin": {
+"-3": 58,
+"-2": 1,
+"0": 84
+},
+"basematerials/gls_litch2_custch1masktint_002.materialbin": {
+"0": 67
+},
+"basematerials/gls_litch2_custch1masktint_red.materialbin": {
+"-2": 71,
+"0": 185
+},
+"basematerials/gls_litch2bump_ch1masktint.materialbin": {
+"0": 14
+},
+"basematerials/gls_litch2bump_ch1masktint_acu.materialbin": {
+"-2": 22
+},
+"basematerials/gls_litch2cust_ch1masktint_red.materialbin": {
+"0": 20
+},
+"basematerials/gls_litch2cust_ch1masktint_white.materialbin": {
+"0": 18
+},
+"basematerials/gls_litch2custch1masktint_amber.materialbin": {
+"0": 142
+},
+"basematerials/gls_litch2custch1masktint_red.materialbin": {
+"-3": 48
+},
+"basematerials/gls_litch2custom_ch1masktint.materialbin": {
+"0": 18
+},
+"basematerials/gls_litch2custom_ch1masktint_005.materialbin": {
+"0": 128
+},
+"basematerials/gls_litch2normillum_ch1maskillum.materialbin": {
+"0": 72
+},
+"basematerials/gls_litch2normillum_ch1maskillumtint.materialbin": {
+"0": 108
+},
+"basematerials/gls_litridges_ch1_001.materialbin": {
+"-3": 24,
+"-2": 4,
+"-1": 6,
+"0": 219,
+"1": 6,
+"10": 34
+},
+"basematerials/gls_litsmooth_ch1_001.materialbin": {
+"0": 13
+},
+"basematerials/gls_maskededge_001.materialbin": {
+"-3": 42,
+"-2": 18,
+"-1": 3,
+"0": 165
+},
+"basematerials/gls_maskededge_002.materialbin": {
+"-2": 24,
+"0": 52
+},
+"basematerials/gls_maskededge_003.materialbin": {
+"-2": 46,
+"0": 94
+},
+"basematerials/gls_maskededge_005.materialbin": {
+"-3": 12,
+"0": 23
+},
+"basematerials/gls_maskededge_006.materialbin": {
+"-2": 16,
+"0": 18
+},
+"basematerials/gls_maskededge_010.materialbin": {
+"0": 1
+},
+"basematerials/gls_opaque.materialbin": {
+"-4": 3,
+"-3": 8,
+"-2": 12,
+"-1": 24,
+"0": 171,
+"1": 2
+},
+"basematerials/gls_pattern_016.materialbin": {
+"-2": 11,
+"-1": 5,
+"0": 61
+},
+"basematerials/gls_patternch1_003.materialbin": {
+"-3": 6,
+"-2": 99,
+"-1": 44,
+"0": 684,
+"1": 5
+},
+"basematerials/gls_patternch1_004.materialbin": {
+"-2": 12,
+"0": 107
+},
+"basematerials/gls_patternch1_005.materialbin": {
+"-10": 10,
+"-4": 12,
+"-3": 12,
+"-2": 202,
+"-1": 67,
+"0": 721,
+"1": 32
+},
+"basematerials/gls_patternch1_008.materialbin": {
+"-2": 42,
+"-1": 34,
+"0": 201
+},
+"basematerials/gls_patternch1_009.materialbin": {
+"-5": 60,
+"-4": 24,
+"-3": 58,
+"-2": 178,
+"-1": 78,
+"0": 1419,
+"1": 70,
+"10": 6,
+"20": 1
+},
+"basematerials/gls_patternch1_018.materialbin": {
+"0": 27
+},
+"basematerials/gls_patternch1_022.materialbin": {
+"-1": 2,
+"0": 20
+},
+"basematerials/gls_patternch1_023.materialbin": {
+"0": 89
+},
+"basematerials/gls_patternch1_024.materialbin": {
+"0": 67
+},
+"basematerials/gls_patternch1_025.materialbin": {
+"-2": 12
+},
+"basematerials/gls_patternch1_026.materialbin": {
+"0": 4
+},
+"basematerials/gls_patternch1_035.materialbin": {
+"0": 41,
+"1": 12
+},
+"basematerials/gls_patternch1_lit_009.materialbin": {
+"-2": 38,
+"-1": 6,
+"0": 153,
+"2": 12,
+"10": 10
+},
+"basematerials/gls_patternch2_001.materialbin": {
+"-5": 12,
+"-3": 6,
+"-2": 23,
+"0": 103
+},
+"basematerials/gls_patternch2_002.materialbin": {
+"-3": 10,
+"-2": 6,
+"0": 156
+},
+"basematerials/gls_patternch2_003.materialbin": {
+"-2": 24,
+"0": 116
+},
+"basematerials/gls_patternch2_007.materialbin": {
+"0": 89
+},
+"basematerials/gls_patternch2_008.materialbin": {
+"-3": 24,
+"0": 187
+},
+"basematerials/gls_patternch2_011.materialbin": {
+"-3": 10,
+"-2": 17,
+"-1": 6,
+"0": 192,
+"1": 12
+},
+"basematerials/gls_patternch2_015.materialbin": {
+"-2": 40,
+"-1": 22,
+"0": 11,
+"3": 24
+},
+"basematerials/gls_patternch2_020.materialbin": {
+"0": 56
+},
+"basematerials/gls_patternch2_14.materialbin": {
+"0": 10
+},
+"basematerials/gls_projector.materialbin": {
+"-2": 12,
+"-1": 18,
+"0": 212,
+"5": 12
+},
+"basematerials/gls_projector_002.materialbin": {
+"-1": 44,
+"0": 129,
+"1": 12,
+"10": 12
+},
+"basematerials/gls_projector_003.materialbin": {
+"-2": 14,
+"-1": 48,
+"0": 114,
+"1": 12
+},
+"basematerials/gls_projector_lite_tint.materialbin": {
+"-2": 8
+},
+"basematerials/gls_recch2_001.materialbin": {
+"0": 14
+},
+"basematerials/gls_recch2_002.materialbin": {
+"-2": 10
+},
+"basematerials/gls_red.materialbin": {
+"-10": 18,
+"-5": 32,
+"-4": 22,
+"-3": 281,
+"-2": 259,
+"-1": 133,
+"0": 1719,
+"1": 44,
+"2": 53,
+"3": 10,
+"5": 5,
+"10": 8
+},
+"basematerials/gls_redtaillight.materialbin": {
+"-3": 3
+},
+"basematerials/gls_ridges_fairlady_001.materialbin": {
+"0": 24
+},
+"basematerials/gls_ridgesch1_002.materialbin": {
+"-3": 27,
+"-2": 30,
+"-1": 35,
+"0": 346,
+"1": 10
+},
+"basematerials/gls_ridgesch1_003.materialbin": {
+"-3": 208,
+"-2": 483,
+"-1": 194,
+"0": 2955,
+"1": 123,
+"2": 16,
+"3": 8,
+"10": 7
+},
+"basematerials/gls_ridgesch1_003_badge.materialbin": {
+"0": 10
+},
+"basematerials/gls_ridgesch1_003_outerring.materialbin": {
+"0": 2
+},
+"basematerials/gls_ridgesch1_004.materialbin": {
+"-2": 12
+},
+"basematerials/gls_ridgesch1_009.materialbin": {
+"0": 32
+},
+"basematerials/gls_ridgesch1_016.materialbin": {
+"-2": 7,
+"0": 98
+},
+"basematerials/gls_ridgesch1_017.materialbin": {
+"0": 15
+},
+"basematerials/gls_ridgesch1_021.materialbin": {
+"1": 12
+},
+"basematerials/gls_ridgesch1_022.materialbin": {
+"-2": 12,
+"0": 24
+},
+"basematerials/gls_ridgesch1_028.materialbin": {
+"0": 22
+},
+"basematerials/gls_ridgesch1_029.materialbin": {
+"0": 30
+},
+"basematerials/gls_ridgesch1_030.materialbin": {
+"0": 12
+},
+"basematerials/gls_ridgesch1_031.materialbin": {
+"-2": 10
+},
+"basematerials/gls_ridgesch1_032.materialbin": {
+"-2": 10
+},
+"basematerials/gls_ridgesch1_033.materialbin": {
+"0": 5
+},
+"basematerials/gls_ridgesch1_034.materialbin": {
+"0": 22
+},
+"basematerials/gls_ridgesch1_036.materialbin": {
+"0": 5
+},
+"basematerials/gls_ridgesch1_037.materialbin": {
+"0": 12
+},
+"basematerials/gls_ridgesch1_038.materialbin": {
+"0": 12
+},
+"basematerials/gls_ridgesch1_041.materialbin": {
+"0": 44
+},
+"basematerials/gls_ridgesch1_042.materialbin": {
+"0": 12
+},
+"basematerials/gls_ridgesch1_042_hl.materialbin": {
+"0": 10
+},
+"basematerials/gls_ridgesch1_045.materialbin": {
+"-3": 10,
+"0": 1
+},
+"basematerials/gls_ridgesch1_050.materialbin": {
+"-1": 10,
+"0": 17
+},
+"basematerials/gls_ridgesch1_051.materialbin": {
+"0": 12
+},
+"basematerials/gls_ridgesch1_052.materialbin": {
+"0": 18
+},
+"basematerials/gls_ridgesch1_053.materialbin": {
+"0": 6
+},
+"basematerials/gls_ridgesch1_20.materialbin": {
+"-3": 6,
+"0": 28,
+"1": 6
+},
+"basematerials/gls_ridgesch2_001.materialbin": {
+"-2": 12,
+"0": 66
+},
+"basematerials/gls_sealdbeam_014.materialbin": {
+"0": 10
+},
+"basematerials/gls_sealedbeam_001.materialbin": {
+"0": 12
+},
+"basematerials/gls_sealedbeam_007.materialbin": {
+"0": 22
+},
+"basematerials/gls_sealedbeam_010.materialbin": {
+"-2": 12,
+"0": 8
+},
+"basematerials/gls_sealedbeam_013.materialbin": {
+"0": 8
+},
+"basematerials/gls_sealedbeam_014.materialbin": {
+"-10": 12,
+"-5": 4,
+"-3": 206,
+"-2": 247,
+"-1": 93,
+"0": 2817,
+"1": 107,
+"2": 12,
+"5": 4,
+"10": 27
+},
+"basematerials/gls_sealedbeam_014_normintexposed.materialbin": {
+"0": 9
+},
+"basematerials/gls_sealedbeam_015.materialbin": {
+"0": 10
+},
+"basematerials/gls_sealedbeam_016.materialbin": {
+"0": 14
+},
+"basematerials/gls_smoked_001.materialbin": {
+"0": 61
+},
+"basematerials/gls_tint_001.materialbin": {
+"-3": 14,
+"-2": 59,
+"-1": 5,
+"0": 175,
+"2": 20
+},
+"basematerials/gls_tintlit_001.materialbin": {
+"-3": 13,
+"-2": 82,
+"0": 75
+},
+"basematerials/gls_twocolor_001.materialbin": {
+"-3": 6,
+"-2": 24,
+"-1": 6,
+"0": 64,
+"2": 10
+},
+"basematerials/gls_twocolor_002.materialbin": {
+"-2": 10,
+"0": 12
+},
+"basematerials/gls_window.materialbin": {
+"-10": 36,
+"-5": 59,
+"-3": 119,
+"-2": 802,
+"-1": 299,
+"0": 8391,
+"2": 6,
+"5": 8,
+"10": 54
+},
+"basematerials/gls_window_colors.materialbin": {
+"0": 6
+},
+"basematerials/gls_windsheild.materialbin": {
+"-10": 6,
+"-5": 17,
+"-3": 6,
+"-2": 204,
+"-1": 114,
+"0": 1566,
+"1": 6,
+"2": 6,
+"10": 12
+},
+"basematerials/gls_windsheild_amber.materialbin": {
+"0": 2,
+"20": 2
+},
+"basematerials/gls_wingmirror_001.materialbin": {
+"0": 10
+},
+"basematerials/gold_satin.materialbin": {
+"0": 8
+},
+"basematerials/greyfabric_carbonfibre_003.materialbin": {
+"0": 3
+},
+"basematerials/greyplastic_lgl.materialbin": {
+"0": 4
+},
+"basematerials/greyplastic_rgh_mgl.materialbin": {
+"0": 194
+},
+"basematerials/grillbackground_acradiator_001.materialbin": {
+"0": 238
+},
+"basematerials/grillbackground_innercooler_001.materialbin": {
+"0": 450
+},
+"basematerials/grillbackground_innercooler_002.materialbin": {
+"0": 1
+},
+"basematerials/grillbackground_intercooler_002.materialbin": {
+"0": 24
+},
+"basematerials/grillbackground_radiator_001.materialbin": {
+"0": 16
+},
+"basematerials/grillbackground_radiator_003.materialbin": {
+"0": 38
+},
+"basematerials/grillbackground_radiator_black.materialbin": {
+"0": 6
+},
+"basematerials/grillblackplastic.materialbin": {
+"0": 12
+},
+"basematerials/grillchromefilled_001.materialbin": {
+"0": 63
+},
+"basematerials/grillchromefilled_002.materialbin": {
+"0": 67
+},
+"basematerials/grillchromefilled_003.materialbin": {
+"0": 168
+},
+"basematerials/grillchromefilled_005.materialbin": {
+"0": 250
+},
+"basematerials/grillchromefilled_006.materialbin": {
+"0": 30
+},
+"basematerials/grillchromefilled_007.materialbin": {
+"0": 1
+},
+"basematerials/grillchromefilled_010.materialbin": {
+"0": 5
+},
+"basematerials/grille.materialbin": {
+"0": 11
+},
+"basematerials/grille_a.materialbin": {
+"0": 5
+},
+"basematerials/grille_square_lod0.materialbin": {
+"0": 3
+},
+"basematerials/grille_square_lod1.materialbin": {
+"0": 8
+},
+"basematerials/grillechrome_001.materialbin": {
+"0": 19,
+"5": 2
+},
+"basematerials/grillechrome_002.materialbin": {
+"0": 30
+},
+"basematerials/grillechrome_002_ult_gtr720.materialbin": {
+"0": 6
+},
+"basematerials/grillechrome_003.materialbin": {
+"0": 23
+},
+"basematerials/grillechrome_005.materialbin": {
+"0": 23
+},
+"basematerials/grillechrome_006.materialbin": {
+"0": 42
+},
+"basematerials/grillechrome_007.materialbin": {
+"0": 19
+},
+"basematerials/grillemetal_001.materialbin": {
+"0": 6
+},
+"basematerials/grillemetalfilled_002.materialbin": {
+"0": 1
+},
+"basematerials/grilleplastic_001.materialbin": {
+"0": 244
+},
+"basematerials/grilleplastic_002.materialbin": {
+"0": 158
+},
+"basematerials/grilleplastic_004.materialbin": {
+"0": 8
+},
+"basematerials/grilleplastic_005.materialbin": {
+"0": 179
+},
+"basematerials/grilleplastic_006.materialbin": {
+"0": 34
+},
+"basematerials/grilleplastic_007.materialbin": {
+"0": 5
+},
+"basematerials/grilleplastic_009.materialbin": {
+"0": 10
+},
+"basematerials/grilleplastic_010.materialbin": {
+"0": 49
+},
+"basematerials/grilleplastic_011.materialbin": {
+"0": 4
+},
+"basematerials/grilleplastic_016.materialbin": {
+"0": 31
+},
+"basematerials/grilleplastic_017.materialbin": {
+"0": 3
+},
+"basematerials/grilleplastic_018.materialbin": {
+"0": 9
+},
+"basematerials/grilleplasticfilled_001.materialbin": {
+"0": 372
+},
+"basematerials/grilleplasticfilled_001_zeroblack.materialbin": {
+"0": 5
+},
+"basematerials/grilleplasticfilled_002.materialbin": {
+"0": 362
+},
+"basematerials/grilleplasticfilled_003.materialbin": {
+"0": 69
+},
+"basematerials/grilleplasticfilled_004.materialbin": {
+"0": 42
+},
+"basematerials/grilleplasticfilled_005.materialbin": {
+"0": 369
+},
+"basematerials/grilleplasticfilled_007.materialbin": {
+"0": 35
+},
+"basematerials/grilleplasticfilled_009.materialbin": {
+"0": 6
+},
+"basematerials/grilleplasticfilled_010.materialbin": {
+"0": 307
+},
+"basematerials/grilleplasticfilled_011.materialbin": {
+"0": 5
+},
+"basematerials/grilleplasticfilled_012.materialbin": {
+"0": 15
+},
+"basematerials/grilleplasticfilled_013.materialbin": {
+"0": 10
+},
+"basematerials/grilleplasticfilled_015.materialbin": {
+"0": 42
+},
+"basematerials/grilleplasticfilled_016.materialbin": {
+"0": 49
+},
+"basematerials/grilleplasticfilled_017.materialbin": {
+"0": 4
+},
+"basematerials/grilleplasticfilled_019.materialbin": {
+"0": 6
+},
+"basematerials/grilleplasticfilledzeroblk_010.materialbin": {
+"0": 5
+},
+"basematerials/grillfilled_001.materialbin": {
+"0": 15
+},
+"basematerials/grillmetalfilled_001.materialbin": {
+"0": 141
+},
+"basematerials/grillmetalfilled_005.materialbin": {
+"0": 71
+},
+"basematerials/grillmetalpainted_013.materialbin": {
+"0": 39
+},
+"basematerials/grillpasticfilled_005.materialbin": {
+"0": 92
+},
+"basematerials/grillplastic_012.materialbin": {
+"0": 31
+},
+"basematerials/grillplasticfilled_003.materialbin": {
+"0": 20
+},
+"basematerials/grillplasticfilled_006.materialbin": {
+"0": 48
+},
+"basematerials/grillplasticfilled_007.materialbin": {
+"0": 20
+},
+"basematerials/gunmetal.materialbin": {
+"0": 2
+},
+"basematerials/gunmetal_polished.materialbin": {
+"0": 6
+},
+"basematerials/gunmetal_rgh_001.materialbin": {
+"0": 823
+},
+"basematerials/gunmetal_rgh_001_gloss.materialbin": {
+"0": 3
+},
+"basematerials/heatsheild_gold_ch2_001.materialbin": {
+"0": 1
+},
+"basematerials/heatsheild_gold_ch2_002.materialbin": {
+"0": 1
+},
+"basematerials/heatsheild_silver_001.materialbin": {
+"0": 6
+},
+"basematerials/heatshield_gold_003.materialbin": {
+"0": 1
+},
+"basematerials/heatshield_silver_006.materialbin": {
+"0": 1
+},
+"basematerials/hemiorange_engine.materialbin": {
+"0": 8
+},
+"basematerials/hon_symbols_029.materialbin": {
+"0": 1
+},
+"basematerials/hoodcamhack.materialbin": {
+"0": 2
+},
+"basematerials/int_doortags.materialbin": {
+"0": 4
+},
+"basematerials/int_strdsymbols_002.materialbin": {
+"0": 3
+},
+"basematerials/int_strdsymbols_004.materialbin": {
+"0": 2
+},
+"basematerials/int_strdsymbols_007.materialbin": {
+"0": 350
+},
+"basematerials/int_symbols_emissive.materialbin": {
+"0": 4
+},
+"basematerials/int_symbolscustom_001.materialbin": {
+"0": 674
+},
+"basematerials/interior_lod1.materialbin": {
+"0": 233
+},
+"basematerials/jag_grille_001.materialbin": {
+"0": 1
+},
+"basematerials/jag_lbk_custom_ch1_illum.materialbin": {
+"0": 8
+},
+"basematerials/jag_symbols_012.materialbin": {
+"0": 1
+},
+"basematerials/jav_symbols_008.materialbin": {
+"0": 1
+},
+"basematerials/keyhole_001.materialbin": {
+"0": 506
+},
+"basematerials/keyhole_002.materialbin": {
+"0": 306
+},
+"basematerials/keyhole_003.materialbin": {
+"0": 158
+},
+"basematerials/keyhole_005.materialbin": {
+"-3": 4,
+"0": 537
+},
+"basematerials/keyhole_006.materialbin": {
+"0": 72
+},
+"basematerials/keyhole_011.materialbin": {
+"0": 46
+},
+"basematerials/label_transparentwhenbroken.materialbin": {
+"0": 24
+},
+"basematerials/lan_gls_ch1custom_001.materialbin": {
+"0": 24
+},
+"basematerials/lan_symbols_006.materialbin": {
+"0": 1
+},
+"basematerials/lbk_aluminum_001.materialbin": {
+"0": 228
+},
+"basematerials/lbk_ch1_reflectmap_001.materialbin": {
+"0": 745
+},
+"basematerials/lbk_ch1_reflectmap_001_illuminationmask.materialbin": {
+"0": 6
+},
+"basematerials/lbk_ch1_reflectmap_006.materialbin": {
+"0": 1638,
+"1": 24
+},
+"basematerials/lbk_ch3_carbonfiber_001.materialbin": {
+"0": 44
+},
+"basematerials/lbk_ch3_reflectmap_001.materialbin": {
+"0": 154
+},
+"basematerials/lbk_ch3illumination_ch1normal.materialbin": {
+"0": 52
+},
+"basematerials/lbk_custom_001.materialbin": {
+"-1": 22,
+"0": 7191,
+"1": 8,
+"2": 24
+},
+"basematerials/lbk_custom_002.materialbin": {
+"0": 741
+},
+"basematerials/lbk_custom_ch1illumination_ch2normal.materialbin": {
+"0": 44
+},
+"basematerials/lbk_custom_ch1illumination_opacity.materialbin": {
+"0": 4
+},
+"basematerials/lbk_custom_ch1illuminationmap.materialbin": {
+"0": 383
+},
+"basematerials/lbk_custom_ch1illuminationmap_ch1normal.materialbin": {
+"-3": 12,
+"0": 2052,
+"1": 42
+},
+"basematerials/lbk_custom_ch1illuminationmap_ch2normal.materialbin": {
+"0": 335
+},
+"basematerials/lbk_custom_ch1illuminationmap_por_911gt3rs_12.materialbin": {
+"0": 12
+},
+"basematerials/lbk_custom_ch3illumination_color.materialbin": {
+"0": 32
+},
+"basematerials/lbk_custom_ch3illuminationmap.materialbin": {
+"0": 545
+},
+"basematerials/lbk_custom_ch3illuminationmap_ch1_911gt3rs_12.materialbin": {
+"0": 52
+},
+"basematerials/lbk_custom_ch3illuminationmap_ch1normal.materialbin": {
+"0": 460
+},
+"basematerials/lbk_custom_ch3illuminationmap_ch2normal.materialbin": {
+"0": 220
+},
+"basematerials/lbk_custom_ch3illuminationmap_ch2normal_002.materialbin": {
+"0": 115
+},
+"basematerials/lbk_custom_chillumination_ch1normal_color.materialbin": {
+"0": 22
+},
+"basematerials/lbk_foglights.materialbin": {
+"0": 5
+},
+"basematerials/lbk_led_001.materialbin": {
+"-1": 36,
+"0": 765
+},
+"basematerials/lbk_led_001_forraptor13.materialbin": {
+"0": 18
+},
+"basematerials/lbk_led_001b.materialbin": {
+"0": 24
+},
+"basematerials/lbk_led_002.materialbin": {
+"0": 233
+},
+"basematerials/lbk_litprojector_001.materialbin": {
+"0": 1577
+},
+"basematerials/lbk_nonmetalcustom_ch2normch1light.materialbin": {
+"0": 59
+},
+"basematerials/lbk_plasticch1_001.materialbin": {
+"-1": 14,
+"0": 20
+},
+"basematerials/lbk_plasticch1_colored.materialbin": {
+"0": 73
+},
+"basematerials/lbk_plasticch2normalch3_colored.materialbin": {
+"0": 284
+},
+"basematerials/lbk_plasticch3_001.materialbin": {
+"0": 72
+},
+"basematerials/lbk_plasticch3_001_type.materialbin": {
+"0": 35
+},
+"basematerials/lbk_plasticch3_005.materialbin": {
+"0": 12
+},
+"basematerials/lbk_plasticch3_colored.materialbin": {
+"0": 524
+},
+"basematerials/lbk_projector_001.materialbin": {
+"0": 337
+},
+"basematerials/lbk_smoothchrome.materialbin": {
+"-1": 57,
+"0": 9157,
+"2": 35,
+"3": 12,
+"5": 11,
+"10": 11
+},
+"basematerials/lbk_smoothchrome_taillight_tintshader.materialbin": {
+"0": 24
+},
+"basematerials/lbk_standard1_026.materialbin": {
+"0": 10
+},
+"basematerials/lbk_standardch1_001.materialbin": {
+"0": 72,
+"5": 5
+},
+"basematerials/lbk_standardch1_0014.materialbin": {
+"0": 109
+},
+"basematerials/lbk_standardch1_002.materialbin": {
+"-1": 12,
+"0": 228,
+"1": 24
+},
+"basematerials/lbk_standardch1_003.materialbin": {
+"-2": 12,
+"0": 1383,
+"1": 24
+},
+"basematerials/lbk_standardch1_004.materialbin": {
+"-1": 5,
+"0": 336,
+"1": 24
+},
+"basematerials/lbk_standardch1_005.materialbin": {
+"-1": 12,
+"0": 962
+},
+"basematerials/lbk_standardch1_006.materialbin": {
+"-2": 10,
+"0": 428,
+"3": 10
+},
+"basematerials/lbk_standardch1_007.materialbin": {
+"0": 17
+},
+"basematerials/lbk_standardch1_008.materialbin": {
+"0": 17
+},
+"basematerials/lbk_standardch1_009.materialbin": {
+"0": 11
+},
+"basematerials/lbk_standardch1_010.materialbin": {
+"0": 385,
+"1": 37
+},
+"basematerials/lbk_standardch1_014.materialbin": {
+"-1": 5,
+"0": 130
+},
+"basematerials/lbk_standardch1_016.materialbin": {
+"0": 24
+},
+"basematerials/lbk_standardch1_017.materialbin": {
+"-1": 66
+},
+"basematerials/lbk_standardch1_018.materialbin": {
+"0": 12
+},
+"basematerials/lbk_standardch1_020.materialbin": {
+"0": 36
+},
+"basematerials/lbk_standardch1_023.materialbin": {
+"0": 77
+},
+"basematerials/lbk_standardch1_024.materialbin": {
+"0": 76
+},
+"basematerials/lbk_standardch1_025.materialbin": {
+"0": 6
+},
+"basematerials/lbk_standardch1_026.materialbin": {
+"0": 910
+},
+"basematerials/lbk_standardch1_027.materialbin": {
+"0": 2
+},
+"basematerials/lbk_standardch1_028.materialbin": {
+"0": 12
+},
+"basematerials/lbk_standardch1_030.materialbin": {
+"0": 14
+},
+"basematerials/lbk_standardch1_032.materialbin": {
+"0": 28
+},
+"basematerials/lbk_standardch1_norm_003.materialbin": {
+"0": 24
+},
+"basematerials/lbk_standardch1b_023.materialbin": {
+"0": 54,
+"1": 6
+},
+"basematerials/lbk_standardch2_001.materialbin": {
+"0": 294
+},
+"basematerials/lbk_standardch2_002.materialbin": {
+"0": 43
+},
+"basematerials/lbk_tes_led_001.materialbin": {
+"0": 42
+},
+"basematerials/lbk_tintamberch1_001.materialbin": {
+"0": 12
+},
+"basematerials/lbk_tintmapch1_001.materialbin": {
+"0": 928,
+"1": 12,
+"2": 12
+},
+"basematerials/leather_embossedch1_001.materialbin": {
+"0": 128
+},
+"basematerials/leather_embossedch1_002.materialbin": {
+"0": 29
+},
+"basematerials/leather_embossedch1_010.materialbin": {
+"0": 7
+},
+"basematerials/leather_embossedch1_011.materialbin": {
+"0": 1
+},
+"basematerials/leather_lgl.materialbin": {
+"0": 38
+},
+"basematerials/leather_mgl.materialbin": {
+"0": 24
+},
+"basematerials/leather_mgl_colored.materialbin": {
+"0": 8
+},
+"basematerials/leather_perforated.materialbin": {
+"0": 1
+},
+"basematerials/leather_smooth_lgl.materialbin": {
+"0": 29
+},
+"basematerials/leather_textured_006.materialbin": {
+"0": 1
+},
+"basematerials/lgt_led_005.materialbin": {
+"0": 30
+},
+"basematerials/lot_doorhandle_001.materialbin": {
+"0": 4
+},
+"basematerials/lot_seatbelt_001.materialbin": {
+"0": 21
+},
+"basematerials/magnesium_rgh_001.materialbin": {
+"0": 184
+},
+"basematerials/metal_capsuleindent_001.materialbin": {
+"0": 1
+},
+"basematerials/metal_circleindent.materialbin": {
+"0": 6
+},
+"basematerials/metal_circleindent_010.materialbin": {
+"0": 4
+},
+"basematerials/metal_rgh.materialbin": {
+"0": 119
+},
+"basematerials/metal_rgh_embossed_014.materialbin": {
+"0": 5
+},
+"basematerials/metal_rgh_embossed_lgl.materialbin": {
+"0": 35
+},
+"basematerials/metal_rgh_embossed_mgl.materialbin": {
+"0": 8
+},
+"basematerials/metal_rgh_lgl.materialbin": {
+"0": 687
+},
+"basematerials/metal_rgh_mgl.materialbin": {
+"0": 108
+},
+"basematerials/metalicpaint_flat_darkgrey.materialbin": {
+"0": 16
+},
+"basematerials/metalpainted_001.materialbin": {
+"-3": 12,
+"-2": 10,
+"0": 7766
+},
+"basematerials/metalpainted_002.materialbin": {
+"0": 2
+},
+"basematerials/metalpainted_003.materialbin": {
+"0": 10
+},
+"basematerials/metalpainted_alpha.materialbin": {
+"-2": 5,
+"-1": 6,
+"0": 1480
+},
+"basematerials/metalpainted_metalic_001.materialbin": {
+"0": 356
+},
+"basematerials/metalpainted_metalic_001_normal.materialbin": {
+"0": 8
+},
+"basematerials/metalpainted_metalic_rgh_seam.materialbin": {
+"0": 29
+},
+"basematerials/metalpainted_metallic_001.materialbin": {
+"0": 5
+},
+"basematerials/metalpainted_metallic_ch1normal.materialbin": {
+"0": 3
+},
+"basematerials/metalpainted_rgh_001.materialbin": {
+"0": 516
+},
+"basematerials/metalpainted_rgh_seam.materialbin": {
+"0": 69
+},
+"basematerials/metalpaintedlivery_001.materialbin": {
+"0": 23
+},
+"basematerials/mg_symbols_002.materialbin": {
+"0": 1
+},
+"basematerials/mgplastic_capsule_001.materialbin": {
+"0": 8
+},
+"basematerials/min_taillight_gls_001.materialbin": {
+"0": 12
+},
+"basematerials/mini_grill_filled001.materialbin": {
+"0": 6
+},
+"basematerials/mini_reflector_gls001.materialbin": {
+"0": 5
+},
+"basematerials/mirrorleft.materialbin": {
+"0": 124
+},
+"basematerials/mirrorright.materialbin": {
+"0": 153
+},
+"basematerials/newtiretread_h.materialbin": {
+"0": 6
+},
+"basematerials/newtiretreadwall_h.materialbin": {
+"0": 5
+},
+"basematerials/nis_grill_002.materialbin": {
+"0": 4
+},
+"basematerials/nob_m600_wheel_badge.materialbin": {
+"0": 4
+},
+"basematerials/paint_blackgloss.materialbin": {
+"0": 6
+},
+"basematerials/paint_gold.materialbin": {
+"0": 9
+},
+"basematerials/paint_gold_supergloss.materialbin": {
+"0": 2
+},
+"basematerials/plastic_brushed_001.materialbin": {
+"0": 15
+},
+"basematerials/plastic_clearcoat_textured_001.materialbin": {
+"0": 31
+},
+"basematerials/plastic_diffusemap_clc.materialbin": {
+"0": 4
+},
+"basematerials/plastic_embossed.materialbin": {
+"0": 218,
+"1": 6
+},
+"basematerials/plastic_embossed_002.materialbin": {
+"0": 47
+},
+"basematerials/plastic_embossed_911gt3rs_12.materialbin": {
+"0": 12
+},
+"basematerials/plastic_embossed_alpha.materialbin": {
+"-2": 1,
+"-1": 1,
+"0": 753
+},
+"basematerials/plastic_nogloss.materialbin": {
+"0": 2
+},
+"basematerials/plastic_rgh_mgl.materialbin": {
+"0": 5
+},
+"basematerials/plastic_ridgescapsulech1_001.materialbin": {
+"0": 58
+},
+"basematerials/plastic_ridgescapsulech1_002.materialbin": {
+"0": 25
+},
+"basematerials/plastic_smooth_colored.materialbin": {
+"0": 1393
+},
+"basematerials/plastic_textured_007.materialbin": {
+"0": 13
+},
+"basematerials/plastic_textured_008.materialbin": {
+"0": 6
+},
+"basematerials/plasticsmoothcolored.materialbin": {
+"0": 11
+},
+"basematerials/por_914_70_ch1opac-light-pattern-tint_ch2normal.materialbin": {
+"-1": 12,
+"0": 36,
+"1": 12
+},
+"basematerials/por_944_livery_black.materialbin": {
+"0": 6
+},
+"basematerials/ptn_fabric_014.materialbin": {
+"0": 6
+},
+"basematerials/ptn_net_001.materialbin": {
+"0": 2
+},
+"basematerials/rearbumper.materialbin": {
+"0": 6
+},
+"basematerials/rearbumper2.materialbin": {
+"0": 3
+},
+"basematerials/rearlightlens.materialbin": {
+"-2": 10
+},
+"basematerials/rearvents.materialbin": {
+"0": 6
+},
+"basematerials/redanodizedalum_001.materialbin": {
+"0": 5
+},
+"basematerials/reflector.materialbin": {
+"0": 12
+},
+"basematerials/reflector_001.materialbin": {
+"-2": 12,
+"0": 285,
+"1": 10,
+"2": 10
+},
+"basematerials/reflector_001_livery.materialbin": {
+"-3": 12,
+"0": 6
+},
+"basematerials/reflector_002.materialbin": {
+"-3": 6,
+"-2": 6,
+"0": 193,
+"1": 28
+},
+"basematerials/reflector_003.materialbin": {
+"0": 19,
+"1": 10
+},
+"basematerials/reflector_003_nolivery.materialbin": {
+"0": 5
+},
+"basematerials/reflector_004.materialbin": {
+"0": 21
+},
+"basematerials/ren_alu_clearcoat.materialbin": {
+"0": 39
+},
+"basematerials/rivet_001.materialbin": {
+"0": 200,
+"20": 9
+},
+"basematerials/rivet_002.materialbin": {
+"0": 83
+},
+"basematerials/rivet_003.materialbin": {
+"0": 99
+},
+"basematerials/rivet_004.materialbin": {
+"0": 67,
+"20": 2
+},
+"basematerials/rivet_005.materialbin": {
+"0": 16
+},
+"basematerials/rivetpainted_001.materialbin": {
+"0": 45
+},
+"basematerials/rivetpainted_002.materialbin": {
+"0": 92
+},
+"basematerials/rubber_painted_001.materialbin": {
+"0": 18
+},
+"basematerials/rubber_pedal_001.materialbin": {
+"0": 1
+},
+"basematerials/rubber_rgh.materialbin": {
+"0": 48
+},
+"basematerials/rubber_ridgesch1_001.materialbin": {
+"0": 85
+},
+"basematerials/rubber_smooth.materialbin": {
+"-3": 10,
+"0": 2851
+},
+"basematerials/rubbernut_001.materialbin": {
+"0": 71
+},
+"basematerials/rubberstriped_001.materialbin": {
+"0": 1
+},
+"basematerials/rubbertred.materialbin": {
+"0": 10
+},
+"basematerials/rubbertrim.materialbin": {
+"-2": 6,
+"-1": 11,
+"0": 10411
+},
+"basematerials/screw_001.materialbin": {
+"-3": 5,
+"-2": 5,
+"0": 257
+},
+"basematerials/screw_002.materialbin": {
+"-4": 1,
+"-3": 9,
+"-2": 9,
+"0": 812
+},
+"basematerials/screw_003.materialbin": {
+"-2": 14,
+"0": 489
+},
+"basematerials/screw_010.materialbin": {
+"-1": 2,
+"0": 261
+},
+"basematerials/screw_015.materialbin": {
+"0": 179
+},
+"basematerials/screw_017.materialbin": {
+"0": 104
+},
+"basematerials/screw_018.materialbin": {
+"0": 46
+},
+"basematerials/screw_020.materialbin": {
+"0": 3
+},
+"basematerials/screw_021.materialbin": {
+"0": 10
+},
+"basematerials/screw_023.materialbin": {
+"0": 10
+},
+"basematerials/screw_024.materialbin": {
+"-3": 3,
+"-2": 10,
+"0": 91
+},
+"basematerials/screw_025.materialbin": {
+"-2": 10,
+"0": 135
+},
+"basematerials/screw_026.materialbin": {
+"0": 24
+},
+"basematerials/screw_040.materialbin": {
+"0": 6
+},
+"basematerials/screw_041.materialbin": {
+"0": 4
+},
+"basematerials/screw_042.materialbin": {
+"0": 3
+},
+"basematerials/screw_cadmium_tarnished_001.materialbin": {
+"0": 6
+},
+"basematerials/screwlit_025.materialbin": {
+"0": 4
+},
+"basematerials/screwpainted_001.materialbin": {
+"0": 230
+},
+"basematerials/screwpainted_002.materialbin": {
+"0": 39
+},
+"basematerials/screwpainted_003.materialbin": {
+"0": 47
+},
+"basematerials/screwpainted_010.materialbin": {
+"0": 1
+},
+"basematerials/screwpainted_011.materialbin": {
+"0": 341
+},
+"basematerials/screwpainted_012.materialbin": {
+"0": 42
+},
+"basematerials/seat_belt_001.materialbin": {
+"0": 27
+},
+"basematerials/seat_belt_002.materialbin": {
+"0": 1
+},
+"basematerials/seat_belt_003.materialbin": {
+"0": 1
+},
+"basematerials/sensor_plastic_001.materialbin": {
+"0": 21
+},
+"basematerials/shockthreadalumn.materialbin": {
+"0": 1
+},
+"basematerials/sidelight_chrome.materialbin": {
+"0": 25
+},
+"basematerials/sparetire_001.materialbin": {
+"0": 5
+},
+"basematerials/speaker_002.materialbin": {
+"0": 4
+},
+"basematerials/speaker_plastic_001.materialbin": {
+"0": 8
+},
+"basematerials/speaker_plastic_005.materialbin": {
+"0": 45
+},
+"basematerials/steel.materialbin": {
+"0": 3584
+},
+"basematerials/steel_brushed.materialbin": {
+"0": 111
+},
+"basematerials/steel_embossed.materialbin": {
+"-3": 2,
+"0": 32
+},
+"basematerials/steel_polished.materialbin": {
+"0": 67
+},
+"basematerials/steel_ridgesch1_001.materialbin": {
+"0": 19
+},
+"basematerials/steel_tarnished_001.materialbin": {
+"0": 88
+},
+"basematerials/steelbraided.materialbin": {
+"0": 47
+},
+"basematerials/steelbraidedch1.materialbin": {
+"0": 4
+},
+"basematerials/steelcast.materialbin": {
+"0": 1409
+},
+"basematerials/stich_025.materialbin": {
+"0": 5
+},
+"basematerials/stitch_001.materialbin": {
+"0": 4
+},
+"basematerials/stitch_002.materialbin": {
+"0": 1
+},
+"basematerials/stitch_003.materialbin": {
+"0": 18
+},
+"basematerials/stitch_005.materialbin": {
+"0": 1
+},
+"basematerials/stitch_008.materialbin": {
+"0": 1
+},
+"basematerials/stitch_009.materialbin": {
+"0": 6
+},
+"basematerials/stitch_010.materialbin": {
+"0": 12
+},
+"basematerials/stitch_quilted.materialbin": {
+"0": 2
+},
+"basematerials/sub_legacyrs_90_lit_gls.materialbin": {
+"0": 24
+},
+"basematerials/suede_001.materialbin": {
+"0": 8
+},
+"basematerials/suede_002.materialbin": {
+"0": 62
+},
+"basematerials/suedeperforated_001.materialbin": {
+"0": 3
+},
+"basematerials/surgicaltubing_001.materialbin": {
+"0": 1
+},
+"basematerials/symbols_emissive.materialbin": {
+"0": 4
+},
+"basematerials/taillights.materialbin": {
+"0": 12
+},
+"basematerials/tailpipe_aluminum_001.materialbin": {
+"0": 92
+},
+"basematerials/tailpipe_aluminum_002.materialbin": {
+"0": 10
+},
+"basematerials/tailpipe_chrome_001.materialbin": {
+"0": 138
+},
+"basematerials/tailpipe_chrome_002.materialbin": {
+"0": 5
+},
+"basematerials/tailpipe_steel_001.materialbin": {
+"0": 99
+},
+"basematerials/tinplanehack.materialbin": {
+"0": 3
+},
+"basematerials/tiresidewall.materialbin": {
+"0": 6
+},
+"basematerials/tiresidewall_a.materialbin": {
+"0": 6
+},
+"basematerials/tiresidewall_h_jeep.materialbin": {
+"0": 25
+},
+"basematerials/tiresidewall_h_ramrunner.materialbin": {
+"0": 3
+},
+"basematerials/tiresidewall_h_ranger.materialbin": {
+"0": 2
+},
+"basematerials/tiresidewall_vintage.materialbin": {
+"0": 6
+},
+"basematerials/tiretread.materialbin": {
+"0": 6
+},
+"basematerials/tiretread_a_noblur.materialbin": {
+"0": 6
+},
+"basematerials/tiretread_h.materialbin": {
+"0": 25
+},
+"basematerials/tiretread_h_ramrunner.materialbin": {
+"0": 6
+},
+"basematerials/tiretread_h_ranger.materialbin": {
+"0": 6
+},
+"basematerials/tiretread_vintage.materialbin": {
+"0": 6
+},
+"basematerials/titanium_001.materialbin": {
+"0": 25
+},
+"basematerials/titanium_alpha.materialbin": {
+"0": 83
+},
+"basematerials/titanium_brushed_001.materialbin": {
+"0": 35
+},
+"basematerials/titanium_ch1alphach1normal.materialbin": {
+"0": 1
+},
+"basematerials/titanium_divets_001.materialbin": {
+"0": 10
+},
+"basematerials/titanium_rgh_001.materialbin": {
+"0": 145
+},
+"basematerials/titanium_rgh_002.materialbin": {
+"0": 97
+},
+"basematerials/titanium_satin.materialbin": {
+"0": 96
+},
+"basematerials/titanium_tarnished_001.materialbin": {
+"0": 136
+},
+"basematerials/ult_gascap_001.materialbin": {
+"0": 4
+},
+"basematerials/vents_001.materialbin": {
+"0": 30
+},
+"basematerials/vents_002.materialbin": {
+"0": 11
+},
+"basematerials/vents_005.materialbin": {
+"0": 9
+},
+"basematerials/vw_emblem_001.materialbin": {
+"0": 4
+},
+"basematerials/weldseam.materialbin": {
+"0": 49
+},
+"basematerials/weldseamalpha.materialbin": {
+"0": 37
+},
+"basematerials/weldseampaintedalpha.materialbin": {
+"0": 67
+},
+"basematerials/wheel_blur.materialbin": {
+"-2": 12,
+"-1": 36,
+"0": 1151
+},
+"basematerials/wheelalloy.materialbin": {
+"0": 4
+},
+"basematerials/whitepaint_wheels.materialbin": {
+"0": 12
+},
+"basematerials/whitepaint_wheels_alpha.materialbin": {
+"0": 4
+},
+"basematerials/wood_001_jee_wagoneer_91.materialbin": {
+"0": 42
+},
+"basematerials/wood_001_light_jee_wagoneer_91.materialbin": {
+"0": 35
+},
+"basematerials/wood_002.materialbin": {
+"0": 12
+},
+"basematerials/wood_003.materialbin": {
+"0": 12
+},
+"basematerials/wood_011.materialbin": {
+"0": 4
+},
+"basematerials/woodcherry.materialbin": {
+"0": 2
+},
+"basematerials/woodmetalrivets_002.materialbin": {
+"0": 1
+},
+"basematerials/zeroblack.materialbin": {
+"0": 2195,
+"5": 3
+},
+"blackmattehenlocal.materialbin": {
+"0": 4
+},
+"blkleather_lgl_003.materialbin": {
+"0": 4
+},
+"blkplastic_normal.materialbin": {
+"0": 1
+},
+"brakes/ast_rotor_drilled_002.materialbin": {
+"0": 8
+},
+"brakes/don_d8gto_rotor.materialbin": {
+"0": 8
+},
+"brakes/nis_rotor_drilled_001.materialbin": {
+"0": 8
+},
+"brakes/nob_rotor_001.materialbin": {
+"0": 8
+},
+"brakes/por_rotor_drilled_001.materialbin": {
+"0": 8
+},
+"brakes/rotor_drilled_001.materialbin": {
+"0": 200
+},
+"brakes/rotor_drilled_002.materialbin": {
+"0": 78
+},
+"brakes/rotor_drilled_004.materialbin": {
+"0": 40
+},
+"brakes/rotor_drilled_005.materialbin": {
+"0": 72
+},
+"brakes/rotor_drilled_008.materialbin": {
+"0": 72
+},
+"brakes/rotor_drilled_009.materialbin": {
+"0": 8
+},
+"brakes/rotor_drilled_010.materialbin": {
+"0": 8
+},
+"brakes/rotor_drilled_012.materialbin": {
+"0": 74
+},
+"brakes/rotor_drilled_015.materialbin": {
+"0": 12
+},
+"brakes/rotor_drilled_016.materialbin": {
+"0": 4
+},
+"brakes/rotor_drilled_019.materialbin": {
+"0": 46
+},
+"brakes/rotor_drilled_021.materialbin": {
+"0": 20
+},
+"brakes/rotor_drilled_022.materialbin": {
+"0": 72
+},
+"brakes/rotor_drilled_023.materialbin": {
+"0": 24
+},
+"brakes/rotor_drilled_024.materialbin": {
+"0": 4
+},
+"brakes/rotor_drilled_025.materialbin": {
+"0": 20
+},
+"brakes/rotor_drilled_026.materialbin": {
+"0": 20
+},
+"brakes/rotor_drilled_027.materialbin": {
+"0": 12
+},
+"brakes/rotor_drilled_028.materialbin": {
+"0": 20
+},
+"brakes/rotor_drilled_030.materialbin": {
+"0": 8
+},
+"brakes/rotor_drilled_031.materialbin": {
+"0": 8
+},
+"brakes/rotor_drilled_032.materialbin": {
+"0": 8
+},
+"brakes/rotor_drilledcarbonceramic_001.materialbin": {
+"0": 24
+},
+"brakes/rotor_drilledcarbonceramic_matte_001.materialbin": {
+"0": 8
+},
+"brakes/rotor_drilledcarbonceramic_matte_002.materialbin": {
+"0": 16
+},
+"brakes/rotor_drilledcarbonceramic_matte_004.materialbin": {
+"0": 16
+},
+"brakes/rotor_edge_001.materialbin": {
+"0": 2252
+},
+"brakes/rotor_edge_002.materialbin": {
+"0": 20
+},
+"brakes/rotor_edge_004.materialbin": {
+"0": 8
+},
+"brakes/rotor_edge_005.materialbin": {
+"0": 28
+},
+"brakes/rotor_edgecarbonceramic_001.materialbin": {
+"0": 32
+},
+"brakes/rotor_solid_001.materialbin": {
+"0": 1489
+},
+"brakes/rotor_solid_dull_001.materialbin": {
+"0": 305
+},
+"carcolors/alfared.materialbin": {
+"0": 8
+},
+"carcolors/almondgreen.materialbin": {
+"0": 1
+},
+"carcolors/alpinewhite.materialbin": {
+"0": 19
+},
+"carcolors/altogrey.materialbin": {
+"0": 1
+},
+"carcolors/antiquebronze.materialbin": {
+"0": 1
+},
+"carcolors/arcticwhite.materialbin": {
+"0": 1
+},
+"carcolors/arctissilvermet.materialbin": {
+"0": 8
+},
+"carcolors/arielblack.materialbin": {
+"0": 32
+},
+"carcolors/autumngold.materialbin": {
+"0": 2
+},
+"carcolors/battleshipgreymatte.materialbin": {
+"0": 1
+},
+"carcolors/biancocanopus.materialbin": {
+"0": 9
+},
+"carcolors/black.materialbin": {
+"0": 33
+},
+"carcolors/black_liveryswitchexp.materialbin": {
+"0": 12
+},
+"carcolors/blackdiamond.materialbin": {
+"0": 4
+},
+"carcolors/blackmattehen.materialbin": {
+"0": 53
+},
+"carcolors/blackpearl.materialbin": {
+"0": 18
+},
+"carcolors/brightsilvermetallic.materialbin": {
+"0": 2
+},
+"carcolors/brilliantblackpearl.materialbin": {
+"0": 6
+},
+"carcolors/camarogold.materialbin": {
+"0": 1
+},
+"carcolors/candyredmet.materialbin": {
+"0": 1
+},
+"carcolors/carbongreymet.materialbin": {
+"0": 16
+},
+"carcolors/carpaint_noscape.materialbin": {
+"0": 11
+},
+"carcolors/chromesilvermet.materialbin": {
+"0": 2
+},
+"carcolors/ctr2silver.materialbin": {
+"0": 10
+},
+"carcolors/darkbluepoly.materialbin": {
+"0": 1
+},
+"carcolors/diamondblackmet.materialbin": {
+"0": 18
+},
+"carcolors/fast7roadrunnerhood.materialbin": {
+"0": 6
+},
+"carcolors/fer599gtomatteblackroof.materialbin": {
+"0": 12
+},
+"carcolors/flatgreygurkha.materialbin": {
+"0": 59
+},
+"carcolors/gls_window.materialbin": {
+"0": 6
+},
+"carcolors/grigioestoquemetallic.materialbin": {
+"0": 1
+},
+"carcolors/gunmetalmetpon.materialbin": {
+"0": 1
+},
+"carcolors/icesilver.materialbin": {
+"0": 3
+},
+"carcolors/liquidorange.materialbin": {
+"0": 13
+},
+"carcolors/monsoongreymet.materialbin": {
+"0": 18
+},
+"carcolors/neronemesis.materialbin": {
+"0": 9
+},
+"carcolors/neronemesismatte.materialbin": {
+"0": 18
+},
+"carcolors/nis_fairladyzff_02_baselivery.materialbin": {
+"0": 12
+},
+"carcolors/orangef1.materialbin": {
+"0": 1
+},
+"carcolors/polarsilvermet.materialbin": {
+"0": 2
+},
+"carcolors/ravenblack.materialbin": {
+"0": 26
+},
+"carcolors/red_idxnismo.materialbin": {
+"0": 4
+},
+"carcolors/redblack_carpaint.materialbin": {
+"0": 5
+},
+"carcolors/sterlingsilvermetallic.materialbin": {
+"0": 16
+},
+"carcolors/supertruckorange.materialbin": {
+"0": 4
+},
+"carcolors/valenciaorange.materialbin": {
+"0": 12
+},
+"carcolors/velocityyellow.materialbin": {
+"0": 8
+},
+"carcolors/wildfire.materialbin": {
+"0": 1
+},
+"carliveries/alpinewhitebrat.materialbin": {
+"0": 30
+},
+"carliveries/amc_javelin_mustardyellow.materialbin": {
+"-1": 6,
+"0": 1
+},
+"carliveries/fer_f430scuderia_07_stripe.materialbin": {
+"0": 18
+},
+"carliveries/for_svtraptor_12_splat.materialbin": {
+"0": 16
+},
+"carliveries/lot_2eleven_yellowsilver.materialbin": {
+"0": 24
+},
+"carliveries/pon_transam_73_red.materialbin": {
+"0": 21
+},
+"carpaint_noscape.materialbin": {
+"0": 22
+},
+"che_camaroirocz_90_silver.materialbin": {
+"0": 30
+},
+"chrome_alpha_diffusecolor.materialbin": {
+"0": 29
+},
+"chrome_ridgescapsulech1_001.materialbin": {
+"0": 6
+},
+"debug/boing.materialbin": {
+"0": 173
+},
+"default.materialbin": {
+"0": 5
+},
+"dod_chargerrt_69_signalbadge.materialbin": {
+"0": 10
+},
+"driver/driverplastic.materialbin": {
+"0": 1
+},
+"fabric.materialbin": {
+"0": 3
+},
+"fabric_008.materialbin": {
+"0": 1
+},
+"fer_badge_003.materialbin": {
+"0": 6
+},
+"fer_badge_010.materialbin": {
+"0": 1
+},
+"fer_badge_024.materialbin": {
+"0": 6
+},
+"fer_badge_027.materialbin": {
+"0": 8
+},
+"fer_emblem_054.materialbin": {
+"0": 1
+},
+"fer_emblem_055.materialbin": {
+"0": 1
+},
+"for_badge_025.materialbin": {
+"0": 6
+},
+"genericassetmaterials/bumperframe_radiator.materialbin": {
+"0": 625
+},
+"genericassetmaterials/bumperframe_rubberembossed.materialbin": {
+"0": 307
+},
+"genericassetmaterials/bumperframe_steelembossed.materialbin": {
+"0": 869
+},
+"genericassetmaterials/hon_radiatorgrill_001.materialbin": {
+"0": 6
+},
+"genericassetmaterials/multiswatch.materialbin": {
+"0": 1270
+},
+"genericassetmaterials/tintplanehack.materialbin": {
+"0": 114,
+"5": 1
+},
+"genericassetmaterials/tire_whitewall.materialbin": {
+"0": 1
+},
+"genericassetmaterials/tiresidewall_a.materialbin": {
+"0": 19
+},
+"genericassetmaterials/tiresidewall_b.materialbin": {
+"0": 4
+},
+"genericassetmaterials/tiresidewall_c.materialbin": {
+"0": 1
+},
+"genericassetmaterials/tiresidewall_h.materialbin": {
+"0": 2
+},
+"genericassetmaterials/tiresidewall_vintage.materialbin": {
+"0": 10
+},
+"genericassetmaterials/tiresidewall_vintagerace.materialbin": {
+"0": 2
+},
+"genericassetmaterials/tiretread_a.materialbin": {
+"0": 17
+},
+"genericassetmaterials/tiretread_b.materialbin": {
+"0": 1
+},
+"genericassetmaterials/tiretread_f.materialbin": {
+"0": 3
+},
+"genericassetmaterials/tiretread_i.materialbin": {
+"0": 6
+},
+"genericassetmaterials/tiretread_vintage.materialbin": {
+"0": 8
+},
+"genericassetmaterials/tiretread_vintagerace.materialbin": {
+"0": 12
+},
+"genericassetmaterials/towhook.materialbin": {
+"0": 30
+},
+"gls_customlitnormopach1_001_for_capri_74.materialbin": {
+"0": 6
+},
+"gls_litch2_custommask_tint.materialbin": {
+"0": 16
+},
+"gls_litch2custch1masktint_amber.materialbin": {
+"0": 68
+},
+"gls_litch2custch1masktint_amber_for_mustanggt.materialbin": {
+"0": 8
+},
+"gls_litch2custom_ch1mask.materialbin": {
+"-1": 4,
+"0": 48
+},
+"gls_litch2custom_ch1mask_001.materialbin": {
+"0": 7
+},
+"gls_pattern_016.materialbin": {
+"0": 12
+},
+"grille/grille_honeycomb.materialbin": {
+"0": 3
+},
+"grilleplastic_010.materialbin": {
+"0": 1
+},
+"grilleplasticfilled_005.materialbin": {
+"0": 9
+},
+"grilleplasticfilled_010.materialbin": {
+"0": 6
+},
+"grillplasticfilled_007.materialbin": {
+"0": 6
+},
+"int_doortags.materialbin": {
+"0": 4
+},
+"int_gauges.materialbin": {
+"0": 1
+},
+"int_strdsymbols_002.materialbin": {
+"0": 12
+},
+"int_strdsymbols_004.materialbin": {
+"0": 10
+},
+"int_strdsymbols_007.materialbin": {
+"0": 14
+},
+"int_symbols_emissive.materialbin": {
+"0": 13
+},
+"interioengine/gls_windsheild_interior.materialbin": {
+"0": 1
+},
+"interioengine/int_gauges.materialbin": {
+"0": 2
+},
+"interioengine/int_symbols_emissive.materialbin": {
+"0": 7
+},
+"interiorengine/airvent_010.materialbin": {
+"0": 1
+},
+"interiorengine/alf_ptn_fabric_001.materialbin": {
+"0": 1
+},
+"interiorengine/alloy.materialbin": {
+"0": 3
+},
+"interiorengine/alloy_001.materialbin": {
+"0": 7
+},
+"interiorengine/alloy_ch1.materialbin": {
+"0": 8
+},
+"interiorengine/alum_heatstress__002.materialbin": {
+"0": 2
+},
+"interiorengine/aluminium_triangles_002.materialbin": {
+"0": 5
+},
+"interiorengine/aluminum_alpha.materialbin": {
+"0": 63
+},
+"interiorengine/aluminum_alpha_gloss.materialbin": {
+"0": 307
+},
+"interiorengine/aluminum_anodised_001.materialbin": {
+"0": 223
+},
+"interiorengine/aluminum_anodisedalpha_001.materialbin": {
+"0": 159
+},
+"interiorengine/aluminum_brushed.materialbin": {
+"0": 211
+},
+"interiorengine/aluminum_ch1_ptn_001.materialbin": {
+"0": 11
+},
+"interiorengine/aluminum_ch1_ptn_002.materialbin": {
+"0": 2
+},
+"interiorengine/aluminum_clearcoat_rough.materialbin": {
+"0": 31
+},
+"interiorengine/aluminum_clearcoat_rough_002.materialbin": {
+"0": 77
+},
+"interiorengine/aluminum_clearcoat_rough_003.materialbin": {
+"0": 40
+},
+"interiorengine/aluminum_clearcoat_rough_004.materialbin": {
+"0": 44
+},
+"interiorengine/aluminum_embossed.materialbin": {
+"0": 42
+},
+"interiorengine/aluminum_foil_001.materialbin": {
+"0": 48
+},
+"interiorengine/aluminum_machined.materialbin": {
+"0": 59
+},
+"interiorengine/aluminum_noise_001.materialbin": {
+"0": 133
+},
+"interiorengine/aluminum_pedal_001.materialbin": {
+"0": 3
+},
+"interiorengine/aluminum_plasticmix.materialbin": {
+"0": 19
+},
+"interiorengine/aluminum_plasticmix_glossnormal.materialbin": {
+"0": 1
+},
+"interiorengine/aluminum_polished.materialbin": {
+"0": 51
+},
+"interiorengine/aluminum_polishedsatin.materialbin": {
+"-1": 1,
+"0": 230
+},
+"interiorengine/aluminum_rgh.materialbin": {
+"0": 325
+},
+"interiorengine/aluminum_rgh_dirty.materialbin": {
+"0": 234
+},
+"interiorengine/aluminum_ridgesnoise_001.materialbin": {
+"0": 61
+},
+"interiorengine/aluminum_satin.materialbin": {
+"-2": 4,
+"0": 714
+},
+"interiorengine/aluminum_satin_noise.materialbin": {
+"0": 91
+},
+"interiorengine/aluminum_textured.materialbin": {
+"0": 20
+},
+"interiorengine/aluminum_triangles_001.materialbin": {
+"0": 1
+},
+"interiorengine/amc_engineplaque_001.materialbin": {
+"0": 1
+},
+"interiorengine/anisotropic.materialbin": {
+"0": 14
+},
+"interiorengine/anisotropic_001.materialbin": {
+"0": 9
+},
+"interiorengine/ast_engineplaque_002.materialbin": {
+"0": 1
+},
+"interiorengine/backfacinggeo.materialbin": {
+"0": 169
+},
+"interiorengine/bedliner.materialbin": {
+"0": 6
+},
+"interiorengine/bedliner_002.materialbin": {
+"0": 17
+},
+"interiorengine/ben_dash_grill_001.materialbin": {
+"0": 1
+},
+"interiorengine/ben_engine_grill_001.materialbin": {
+"0": 1
+},
+"interiorengine/ben_shifter_divets_001.materialbin": {
+"0": 1
+},
+"interiorengine/blackglass.materialbin": {
+"-2": 2,
+"-1": 1,
+"0": 153
+},
+"interiorengine/blkbraided.materialbin": {
+"0": 43
+},
+"interiorengine/blkleather_bump_hgl.materialbin": {
+"0": 92
+},
+"interiorengine/blkleather_bump_lgl.materialbin": {
+"0": 124
+},
+"interiorengine/blkleather_bump_mgl.materialbin": {
+"0": 280
+},
+"interiorengine/blkleather_bump_mgl_003.materialbin": {
+"0": 98
+},
+"interiorengine/blkleather_hgl.materialbin": {
+"0": 122
+},
+"interiorengine/blkleather_lgl.materialbin": {
+"0": 386
+},
+"interiorengine/blkleather_lgl_001.materialbin": {
+"0": 206
+},
+"interiorengine/blkleather_lgl_002.materialbin": {
+"0": 366
+},
+"interiorengine/blkleather_lgl_003.materialbin": {
+"0": 7
+},
+"interiorengine/blkleather_mgl.materialbin": {
+"0": 484,
+"5": 1
+},
+"interiorengine/blkleather_perforated.materialbin": {
+"0": 115
+},
+"interiorengine/blkleather_perforated_004.materialbin": {
+"0": 4
+},
+"interiorengine/blkleather_perforated_006.materialbin": {
+"0": 1
+},
+"interiorengine/blkleather_perforated_007.materialbin": {
+"0": 1
+},
+"interiorengine/blkleather_perforated_008.materialbin": {
+"0": 3
+},
+"interiorengine/blkleather_perforated_009.materialbin": {
+"0": 4
+},
+"interiorengine/blkleather_smooth.materialbin": {
+"0": 180
+},
+"interiorengine/blkleather_smooth_hgl.materialbin": {
+"0": 58
+},
+"interiorengine/blkleather_smooth_lgl.materialbin": {
+"0": 179
+},
+"interiorengine/blkleather_smooth_mgl.materialbin": {
+"0": 158
+},
+"interiorengine/blkleather_strap_001.materialbin": {
+"0": 2
+},
+"interiorengine/blkleather_textured_001.materialbin": {
+"0": 2
+},
+"interiorengine/blkleather_textured_002.materialbin": {
+"0": 8
+},
+"interiorengine/blkpaint.materialbin": {
+"0": 392
+},
+"interiorengine/blkpaint_lgl.materialbin": {
+"0": 563
+},
+"interiorengine/blkpaint_lgl_001.materialbin": {
+"0": 25
+},
+"interiorengine/blkplastic_anisotropic_001.materialbin": {
+"0": 2
+},
+"interiorengine/blkplastic_anisotropic_002.materialbin": {
+"0": 7
+},
+"interiorengine/blkplastic_brushed_001.materialbin": {
+"0": 17
+},
+"interiorengine/blkplastic_divets_001.materialbin": {
+"0": 141
+},
+"interiorengine/blkplastic_divets_002.materialbin": {
+"0": 7
+},
+"interiorengine/blkplastic_hgl.materialbin": {
+"0": 792
+},
+"interiorengine/blkplastic_lgl.materialbin": {
+"-2": 4,
+"0": 2938
+},
+"interiorengine/blkplastic_mgl.materialbin": {
+"0": 2125,
+"5": 1
+},
+"interiorengine/blkplastic_ngl.materialbin": {
+"-2": 1,
+"-1": 24,
+"0": 351
+},
+"interiorengine/blkplastic_rgh_hgl.materialbin": {
+"0": 173
+},
+"interiorengine/blkplastic_rgh_lgl.materialbin": {
+"0": 754
+},
+"interiorengine/blkplastic_rgh_lmgl.materialbin": {
+"0": 417
+},
+"interiorengine/blkplastic_rgh_mgl.materialbin": {
+"0": 497
+},
+"interiorengine/blkplastic_rgh_mgl_noclouds.materialbin": {
+"0": 1
+},
+"interiorengine/blkplastic_ridges_001.materialbin": {
+"0": 334
+},
+"interiorengine/blkplastic_ridges_002.materialbin": {
+"0": 116
+},
+"interiorengine/blkplastic_ridges_003.materialbin": {
+"0": 47
+},
+"interiorengine/blkplastic_rough.materialbin": {
+"0": 378
+},
+"interiorengine/blkplastic_sgl.materialbin": {
+"-2": 1,
+"0": 656
+},
+"interiorengine/blkplastic_textured_001.materialbin": {
+"0": 300
+},
+"interiorengine/blkplastic_textured_001_for_mustanggt_15.materialbin": {
+"0": 1
+},
+"interiorengine/blkplastic_textured_002.materialbin": {
+"0": 42
+},
+"interiorengine/blkplastic_textured_003.materialbin": {
+"0": 7
+},
+"interiorengine/blkplastic_textured_004.materialbin": {
+"0": 130
+},
+"interiorengine/blkplastic_textured_005.materialbin": {
+"0": 13
+},
+"interiorengine/blkplastic_textured_007.materialbin": {
+"0": 150
+},
+"interiorengine/blkplastic_textured_008.materialbin": {
+"0": 6
+},
+"interiorengine/blkplastic_textured_009.materialbin": {
+"0": 313
+},
+"interiorengine/blkplastic_textured_010.materialbin": {
+"0": 5
+},
+"interiorengine/blkplastic_textured_011.materialbin": {
+"0": 5
+},
+"interiorengine/blkplastic_textured_012.materialbin": {
+"0": 7
+},
+"interiorengine/blkplastic_textured_019.materialbin": {
+"0": 6
+},
+"interiorengine/blkweatherstrip_001.materialbin": {
+"0": 12
+},
+"interiorengine/bmw_m4_05.materialbin": {
+"0": 1
+},
+"interiorengine/bmw_speaker_001.materialbin": {
+"0": 5
+},
+"interiorengine/bmw_stich_custom_001.materialbin": {
+"0": 1
+},
+"interiorengine/bmw_symbols_001.materialbin": {
+"0": 38
+},
+"interiorengine/bmw_symbols_034.materialbin": {
+"0": 2
+},
+"interiorengine/brake_emblem.materialbin": {
+"0": 12
+},
+"interiorengine/brass_matte.materialbin": {
+"0": 122
+},
+"interiorengine/brass_satin.materialbin": {
+"0": 147
+},
+"interiorengine/brushed_rgh_lgl.materialbin": {
+"0": 72
+},
+"interiorengine/cad_stich_custom_001.materialbin": {
+"0": 1
+},
+"interiorengine/cadmium_tarnished_001.materialbin": {
+"0": 44
+},
+"interiorengine/carbonfiber_001.materialbin": {
+"0": 373
+},
+"interiorengine/carbonfiber_002.materialbin": {
+"0": 77
+},
+"interiorengine/carbonfiber_003.materialbin": {
+"0": 23
+},
+"interiorengine/carbonfiber_004.materialbin": {
+"0": 53
+},
+"interiorengine/carbonfiber_005.materialbin": {
+"0": 120
+},
+"interiorengine/carbonfiber_005_flip.materialbin": {
+"0": 77
+},
+"interiorengine/carbonfiber_006.materialbin": {
+"0": 14
+},
+"interiorengine/carbonfiber_007.materialbin": {
+"0": 41
+},
+"interiorengine/carbonfiber_012.materialbin": {
+"0": 1
+},
+"interiorengine/carbonfiber_alpha_001.materialbin": {
+"0": 2
+},
+"interiorengine/carbonfiber_colored_001.materialbin": {
+"0": 22
+},
+"interiorengine/carbonfiber_colored_002.materialbin": {
+"0": 1
+},
+"interiorengine/carbonfiber_grey_flat.materialbin": {
+"0": 32
+},
+"interiorengine/carbonfiber_metal.materialbin": {
+"0": 8
+},
+"interiorengine/carbonfiber_white_001.materialbin": {
+"0": 7
+},
+"interiorengine/carbonkevlar_001.materialbin": {
+"0": 15
+},
+"interiorengine/carbonkevlar_003.materialbin": {
+"0": 1
+},
+"interiorengine/carbonkevlar_004.materialbin": {
+"0": 7
+},
+"interiorengine/carbonkevlar_006.materialbin": {
+"0": 3
+},
+"interiorengine/carpaint.materialbin": {
+"-2": 1,
+"-1": 1,
+"0": 1425,
+"1": 1
+},
+"interiorengine/carpaint_livery.materialbin": {
+"0": 37
+},
+"interiorengine/carpaint_noscrape.materialbin": {
+"0": 19
+},
+"interiorengine/carpaint_secondary.materialbin": {
+"0": 3
+},
+"interiorengine/carpet_001.materialbin": {
+"0": 567
+},
+"interiorengine/carpet_002.materialbin": {
+"0": 39
+},
+"interiorengine/carpet_003.materialbin": {
+"0": 35
+},
+"interiorengine/carpet_004.materialbin": {
+"0": 44
+},
+"interiorengine/carpet_005.materialbin": {
+"0": 1
+},
+"interiorengine/carpet_007.materialbin": {
+"0": 36
+},
+"interiorengine/carpet_008.materialbin": {
+"0": 7
+},
+"interiorengine/caststeel.materialbin": {
+"0": 1
+},
+"interiorengine/centre_circular_glass.materialbin": {
+"0": 2
+},
+"interiorengine/ch1_nonmetallightbuckets.materialbin": {
+"0": 36
+},
+"interiorengine/chr_leather_001.materialbin": {
+"0": 1
+},
+"interiorengine/chrome.materialbin": {
+"-2": 10,
+"0": 1410
+},
+"interiorengine/chrome_alpha.materialbin": {
+"0": 784
+},
+"interiorengine/chrome_alpha_diffusecolor.materialbin": {
+"0": 128
+},
+"interiorengine/chrome_alpha_diffusecolor1.materialbin": {
+"0": 5
+},
+"interiorengine/chrome_alpha_diffusecolor_normaloff.materialbin": {
+"0": 2
+},
+"interiorengine/chrome_alpha_gloss.materialbin": {
+"0": 108
+},
+"interiorengine/chrome_brushed.materialbin": {
+"0": 195
+},
+"interiorengine/chrome_brushed_exposed.materialbin": {
+"0": 1
+},
+"interiorengine/chrome_divets_001.materialbin": {
+"0": 42
+},
+"interiorengine/chrome_divets_002.materialbin": {
+"0": 7
+},
+"interiorengine/chrome_divets_004.materialbin": {
+"0": 1
+},
+"interiorengine/chrome_divets_005.materialbin": {
+"0": 9
+},
+"interiorengine/chrome_divets_006.materialbin": {
+"0": 3
+},
+"interiorengine/chrome_embossed.materialbin": {
+"0": 29
+},
+"interiorengine/chrome_grill_001.materialbin": {
+"0": 18
+},
+"interiorengine/chrome_machined.materialbin": {
+"0": 68
+},
+"interiorengine/chrome_noise_001.materialbin": {
+"0": 81
+},
+"interiorengine/chrome_polished.materialbin": {
+"0": 252
+},
+"interiorengine/chrome_polishedsatin.materialbin": {
+"0": 384
+},
+"interiorengine/chrome_rgh.materialbin": {
+"0": 6
+},
+"interiorengine/chrome_ridgescapsulech1_001.materialbin": {
+"0": 77
+},
+"interiorengine/chrome_ridgesch1_001.materialbin": {
+"0": 28
+},
+"interiorengine/chrome_ridgesch1_002.materialbin": {
+"0": 5
+},
+"interiorengine/chrome_ridgesch1_005.materialbin": {
+"0": 5
+},
+"interiorengine/chrome_satin.materialbin": {
+"0": 671
+},
+"interiorengine/chrome_satin001.materialbin": {
+"0": 151
+},
+"interiorengine/chrome_satin_black.materialbin": {
+"0": 4
+},
+"interiorengine/chrome_satin_ch1nml.materialbin": {
+"0": 79
+},
+"interiorengine/chrome_textured_002.materialbin": {
+"0": 3
+},
+"interiorengine/chrome_textured_003.materialbin": {
+"0": 3
+},
+"interiorengine/chrome_textured_004.materialbin": {
+"0": 6
+},
+"interiorengine/chromebadge_gt.materialbin": {
+"0": 1
+},
+"interiorengine/chromehexpattern_001.materialbin": {
+"0": 3
+},
+"interiorengine/chromestripes_001.materialbin": {
+"0": 5
+},
+"interiorengine/coil_001.materialbin": {
+"0": 5
+},
+"interiorengine/coloredplastic_rgh_001.materialbin": {
+"0": 465
+},
+"interiorengine/copper_tarnished_001.materialbin": {
+"0": 34
+},
+"interiorengine/darkgreyplastic_rgh_mgl.materialbin": {
+"0": 1
+},
+"interiorengine/defrostlines_001.materialbin": {
+"-2": 3,
+"-1": 9,
+"0": 44
+},
+"interiorengine/defrostlines_003.materialbin": {
+"-5": 2,
+"-3": 1,
+"-2": 3,
+"-1": 1,
+"0": 3
+},
+"interiorengine/digitalgauge.materialbin": {
+"0": 254
+},
+"interiorengine/dod_challenger392_12_symbols_001.materialbin": {
+"0": 8
+},
+"interiorengine/dod_leather_001.materialbin": {
+"0": 1
+},
+"interiorengine/dod_lock_001.materialbin": {
+"0": 1
+},
+"interiorengine/dod_ramrunner_13_05.materialbin": {
+"0": 1
+},
+"interiorengine/dod_weave_001.materialbin": {
+"0": 1
+},
+"interiorengine/don_d8gto_copper_exhaust.materialbin": {
+"0": 6
+},
+"interiorengine/don_d8gto_copperbraid.materialbin": {
+"0": 5
+},
+"interiorengine/don_stich_quilted_001.materialbin": {
+"0": 2
+},
+"interiorengine/emissive_001.materialbin": {
+"0": 58
+},
+"interiorengine/eng_strdsymbols_001.materialbin": {
+"0": 5
+},
+"interiorengine/engine_fluid.materialbin": {
+"-1": 1,
+"0": 86,
+"10": 1
+},
+"interiorengine/engine_fluid_bmw_m5_95.materialbin": {
+"0": 2
+},
+"interiorengine/engine_fluid_container.materialbin": {
+"-2": 1,
+"-1": 1,
+"0": 114
+},
+"interiorengine/engine_sym.materialbin": {
+"0": 2
+},
+"interiorengine/enginelow.materialbin": {
+"0": 1182,
+"10": 6
+},
+"interiorengine/enginepaint_crimson.materialbin": {
+"0": 8
+},
+"interiorengine/exhausthole.materialbin": {
+"0": 144
+},
+"interiorengine/fabric_001.materialbin": {
+"0": 128
+},
+"interiorengine/fabric_002.materialbin": {
+"0": 24
+},
+"interiorengine/fabric_003.materialbin": {
+"0": 41
+},
+"interiorengine/fabric_005.materialbin": {
+"0": 21
+},
+"interiorengine/fabric_006.materialbin": {
+"0": 12
+},
+"interiorengine/fabric_007.materialbin": {
+"0": 68
+},
+"interiorengine/fabric_008.materialbin": {
+"0": 437
+},
+"interiorengine/fabric_009.materialbin": {
+"0": 31
+},
+"interiorengine/fabric_010.materialbin": {
+"0": 8
+},
+"interiorengine/fabric_014.materialbin": {
+"0": 5
+},
+"interiorengine/fabric_015.materialbin": {
+"0": 1
+},
+"interiorengine/fabric_016.materialbin": {
+"0": 19
+},
+"interiorengine/fabric_017.materialbin": {
+"0": 42
+},
+"interiorengine/fabric_020.materialbin": {
+"0": 111
+},
+"interiorengine/fabric_021.materialbin": {
+"0": 52
+},
+"interiorengine/fabric_022.materialbin": {
+"0": 22
+},
+"interiorengine/fabric_023.materialbin": {
+"0": 15
+},
+"interiorengine/fabric_024.materialbin": {
+"0": 11
+},
+"interiorengine/fabric_030.materialbin": {
+"0": 5
+},
+"interiorengine/fabric_040.materialbin": {
+"0": 3
+},
+"interiorengine/fabric_embossedch1_001.materialbin": {
+"-5": 1,
+"0": 646
+},
+"interiorengine/fabrichoodliner_001.materialbin": {
+"0": 137
+},
+"interiorengine/fer_chrome_tiling_001.materialbin": {
+"0": 1
+},
+"interiorengine/fer_symbols_071.materialbin": {
+"0": 1
+},
+"interiorengine/fia_symbols_012.materialbin": {
+"0": 1
+},
+"interiorengine/fiberglassraw_001.materialbin": {
+"0": 9
+},
+"interiorengine/floormatrubber_004.materialbin": {
+"0": 13
+},
+"interiorengine/for_badge_001.materialbin": {
+"0": 1
+},
+"interiorengine/for_emblem_70.materialbin": {
+"0": 3
+},
+"interiorengine/for_emblem_71.materialbin": {
+"0": 6
+},
+"interiorengine/for_emblem_72.materialbin": {
+"0": 2
+},
+"interiorengine/for_emblem_75.materialbin": {
+"0": 1
+},
+"interiorengine/for_emblem_77.materialbin": {
+"0": 1
+},
+"interiorengine/for_engineplaque_001.materialbin": {
+"0": 1
+},
+"interiorengine/for_fabric_002.materialbin": {
+"0": 1
+},
+"interiorengine/for_fabric_003.materialbin": {
+"0": 6
+},
+"interiorengine/for_fabric_004.materialbin": {
+"0": 3
+},
+"interiorengine/for_fabricnet_001.materialbin": {
+"0": 2
+},
+"interiorengine/for_ptn_leather_01.materialbin": {
+"0": 1
+},
+"interiorengine/for_symbols_070.materialbin": {
+"0": 1
+},
+"interiorengine/for_symbols_072.materialbin": {
+"0": 1
+},
+"interiorengine/for_symbols_080.materialbin": {
+"0": 1
+},
+"interiorengine/for_symbolscustom_001.materialbin": {
+"0": 19
+},
+"interiorengine/for_zipper_001.materialbin": {
+"0": 2
+},
+"interiorengine/frame.materialbin": {
+"0": 1855
+},
+"interiorengine/gascap_001.materialbin": {
+"0": 1
+},
+"interiorengine/gascap_002.materialbin": {
+"0": 1
+},
+"interiorengine/gascap_004.materialbin": {
+"0": 1
+},
+"interiorengine/gauge_001.materialbin": {
+"0": 56
+},
+"interiorengine/gauge_emissive.materialbin": {
+"0": 19
+},
+"interiorengine/gauge_needle_002.materialbin": {
+"-2": 4,
+"-1": 8,
+"0": 1304
+},
+"interiorengine/gauge_needle_tan_green.materialbin": {
+"0": 5
+},
+"interiorengine/gauge_normf0_001.materialbin": {
+"0": 2
+},
+"interiorengine/gauge_normf0_opacity_001.materialbin": {
+"0": 6
+},
+"interiorengine/gls_2patternch1.materialbin": {
+"0": 8
+},
+"interiorengine/gls_2patternch2_001.materialbin": {
+"0": 14
+},
+"interiorengine/gls_amber.materialbin": {
+"0": 15
+},
+"interiorengine/gls_bump_colored.materialbin": {
+"-1": 1,
+"0": 49
+},
+"interiorengine/gls_ch1custom_001.materialbin": {
+"0": 53
+},
+"interiorengine/gls_ch1custom_002.materialbin": {
+"0": 10
+},
+"interiorengine/gls_ch2custom_001.materialbin": {
+"0": 2
+},
+"interiorengine/gls_circlelitch1.materialbin": {
+"0": 5
+},
+"interiorengine/gls_circlesch1_002.materialbin": {
+"0": 2
+},
+"interiorengine/gls_clear.materialbin": {
+"-2": 2,
+"-1": 2,
+"0": 541
+},
+"interiorengine/gls_customlitch1_001.materialbin": {
+"0": 16
+},
+"interiorengine/gls_customlitnormopach1_001.materialbin": {
+"-1": 2,
+"0": 1
+},
+"interiorengine/gls_edge.materialbin": {
+"-10": 2,
+"-4": 1,
+"-3": 2,
+"-2": 1,
+"-1": 2,
+"0": 103
+},
+"interiorengine/gls_frosted.materialbin": {
+"0": 15
+},
+"interiorengine/gls_frosted_illuminated.materialbin": {
+"0": 1
+},
+"interiorengine/gls_ledbulb_square_002.materialbin": {
+"0": 7
+},
+"interiorengine/gls_lightbulb.materialbin": {
+"-1": 18,
+"0": 8
+},
+"interiorengine/gls_lightbulb_002.materialbin": {
+"0": 4
+},
+"interiorengine/gls_limotint.materialbin": {
+"0": 77
+},
+"interiorengine/gls_litridges_ch1_001.materialbin": {
+"0": 7
+},
+"interiorengine/gls_litsmooth_ch1_001.materialbin": {
+"0": 1
+},
+"interiorengine/gls_opaque.materialbin": {
+"0": 92
+},
+"interiorengine/gls_pattern_016.materialbin": {
+"0": 8
+},
+"interiorengine/gls_patternch1_003.materialbin": {
+"0": 8
+},
+"interiorengine/gls_patternch1_004.materialbin": {
+"0": 4
+},
+"interiorengine/gls_patternch1_005.materialbin": {
+"0": 26
+},
+"interiorengine/gls_patternch1_008.materialbin": {
+"0": 13
+},
+"interiorengine/gls_patternch1_009.materialbin": {
+"-3": 12,
+"-2": 2,
+"0": 113
+},
+"interiorengine/gls_patternch1_018.materialbin": {
+"0": 2
+},
+"interiorengine/gls_patternch1_023.materialbin": {
+"0": 25
+},
+"interiorengine/gls_patternch1_024.materialbin": {
+"0": 2
+},
+"interiorengine/gls_patternch1_035.materialbin": {
+"-3": 12,
+"0": 29
+},
+"interiorengine/gls_patternch1_lit_009.materialbin": {
+"0": 1
+},
+"interiorengine/gls_patternch2_001.materialbin": {
+"0": 35
+},
+"interiorengine/gls_patternch2_003.materialbin": {
+"0": 13
+},
+"interiorengine/gls_patternch2_007.materialbin": {
+"0": 6
+},
+"interiorengine/gls_patternch2_008.materialbin": {
+"0": 7
+},
+"interiorengine/gls_patternch2_011.materialbin": {
+"0": 4
+},
+"interiorengine/gls_patternch2_015.materialbin": {
+"0": 2
+},
+"interiorengine/gls_patternch2_020.materialbin": {
+"0": 1
+},
+"interiorengine/gls_patternch2_14.materialbin": {
+"0": 5
+},
+"interiorengine/gls_projector.materialbin": {
+"0": 7
+},
+"interiorengine/gls_projector_002.materialbin": {
+"0": 1
+},
+"interiorengine/gls_red.materialbin": {
+"0": 59
+},
+"interiorengine/gls_ridgesch1_002.materialbin": {
+"0": 10
+},
+"interiorengine/gls_ridgesch1_003.materialbin": {
+"-2": 5,
+"0": 30
+},
+"interiorengine/gls_ridgesch1_029.materialbin": {
+"0": 1
+},
+"interiorengine/gls_ridgesch2_001.materialbin": {
+"0": 1
+},
+"interiorengine/gls_smoked_001.materialbin": {
+"0": 4
+},
+"interiorengine/gls_tint_001.materialbin": {
+"0": 54
+},
+"interiorengine/gls_tintlit_001.materialbin": {
+"0": 12
+},
+"interiorengine/gls_twocolor_001.materialbin": {
+"0": 6
+},
+"interiorengine/gls_window.materialbin": {
+"0": 6
+},
+"interiorengine/gls_window_interior.materialbin": {
+"-5": 2,
+"-2": 7,
+"-1": 1243,
+"0": 554,
+"1": 2,
+"5": 2,
+"10": 1,
+"20": 1,
+"40": 1
+},
+"interiorengine/gls_windsheild.materialbin": {
+"0": 1
+},
+"interiorengine/gls_windsheild_interior.materialbin": {
+"-2": 8,
+"-1": 270,
+"0": 122,
+"1": 2,
+"20": 2
+},
+"interiorengine/gls_windsheildint_lod1.materialbin": {
+"-4": 1,
+"-3": 1,
+"-1": 20,
+"0": 81
+},
+"interiorengine/gls_windshield_int_lod1.materialbin": {
+"0": 5
+},
+"interiorengine/gls_windshield_interior_exposedf0.materialbin": {
+"0": 12
+},
+"interiorengine/gls_windshield_interior_opencockpit.materialbin": {
+"0": 3
+},
+"interiorengine/gls_windshieldint_lod1.materialbin": {
+"-1": 3,
+"0": 5
+},
+"interiorengine/greyfabric_carbonfibre_003.materialbin": {
+"0": 36
+},
+"interiorengine/greyplastic_rgh_mgl.materialbin": {
+"0": 157
+},
+"interiorengine/greyplastic_rgh_mgl_diff.materialbin": {
+"0": 1
+},
+"interiorengine/grill.materialbin": {
+"0": 1
+},
+"interiorengine/grillbackground_acradiator_001.materialbin": {
+"0": 47
+},
+"interiorengine/grillbackground_innercooler_001.materialbin": {
+"0": 62
+},
+"interiorengine/grillbackground_radiator_001.materialbin": {
+"0": 8
+},
+"interiorengine/grillbackground_radiator_003.materialbin": {
+"0": 6
+},
+"interiorengine/grillchromefilled_001.materialbin": {
+"0": 4
+},
+"interiorengine/grillchromefilled_002.materialbin": {
+"0": 7
+},
+"interiorengine/grillchromefilled_003.materialbin": {
+"0": 3
+},
+"interiorengine/grillchromefilled_005.materialbin": {
+"0": 2
+},
+"interiorengine/grille_plastic_a.materialbin": {
+"0": 8
+},
+"interiorengine/grillechrome_001.materialbin": {
+"0": 2
+},
+"interiorengine/grillechrome_002.materialbin": {
+"0": 3
+},
+"interiorengine/grillechrome_003.materialbin": {
+"0": 3
+},
+"interiorengine/grillechrome_005.materialbin": {
+"0": 2
+},
+"interiorengine/grillechrome_006.materialbin": {
+"0": 1
+},
+"interiorengine/grillechrome_007.materialbin": {
+"0": 1
+},
+"interiorengine/grilleplastic_001.materialbin": {
+"0": 26
+},
+"interiorengine/grilleplastic_002.materialbin": {
+"0": 24
+},
+"interiorengine/grilleplastic_004.materialbin": {
+"0": 1
+},
+"interiorengine/grilleplastic_005.materialbin": {
+"0": 15
+},
+"interiorengine/grilleplastic_006.materialbin": {
+"0": 4
+},
+"interiorengine/grilleplastic_008.materialbin": {
+"0": 4
+},
+"interiorengine/grilleplastic_010.materialbin": {
+"0": 9
+},
+"interiorengine/grilleplastic_016.materialbin": {
+"0": 9
+},
+"interiorengine/grilleplastic_017.materialbin": {
+"0": 4
+},
+"interiorengine/grilleplastic_018.materialbin": {
+"0": 1
+},
+"interiorengine/grilleplasticfilled_001.materialbin": {
+"0": 57
+},
+"interiorengine/grilleplasticfilled_002.materialbin": {
+"0": 7
+},
+"interiorengine/grilleplasticfilled_005.materialbin": {
+"0": 11
+},
+"interiorengine/grilleplasticfilled_010.materialbin": {
+"0": 34
+},
+"interiorengine/grilleplasticfilled_011.materialbin": {
+"0": 2
+},
+"interiorengine/grilleplasticfilled_012.materialbin": {
+"0": 2
+},
+"interiorengine/grilleplasticfilled_015.materialbin": {
+"0": 8
+},
+"interiorengine/grilleplasticfilled_016.materialbin": {
+"0": 4
+},
+"interiorengine/grilleplasticfilled_zeroblack_001.materialbin": {
+"0": 10
+},
+"interiorengine/grilleplasticfilled_zeroblack_010.materialbin": {
+"0": 5
+},
+"interiorengine/grillmetalfilled_001.materialbin": {
+"0": 5
+},
+"interiorengine/grillmetalfilled_005.materialbin": {
+"0": 8
+},
+"interiorengine/grillmetalpainted_013.materialbin": {
+"0": 55
+},
+"interiorengine/grillpasticfilled_005.materialbin": {
+"0": 3
+},
+"interiorengine/grillplastic_012.materialbin": {
+"0": 33
+},
+"interiorengine/grillplasticfilled_003.materialbin": {
+"0": 15
+},
+"interiorengine/grillplasticfilled_006.materialbin": {
+"0": 1
+},
+"interiorengine/grillplasticfilled_007.materialbin": {
+"0": 40
+},
+"interiorengine/grillplasticfilled_012.materialbin": {
+"0": 1
+},
+"interiorengine/gunmetal_rgh_001.materialbin": {
+"0": 107
+},
+"interiorengine/heatsheild_aluminum.materialbin": {
+"0": 7
+},
+"interiorengine/heatsheild_aluminum_intensity.materialbin": {
+"0": 3
+},
+"interiorengine/heatsheild_gold_001.materialbin": {
+"0": 5
+},
+"interiorengine/heatsheild_gold_002.materialbin": {
+"0": 1
+},
+"interiorengine/heatsheild_gold_ch2_002.materialbin": {
+"0": 5
+},
+"interiorengine/heatsheild_silver_001.materialbin": {
+"0": 21
+},
+"interiorengine/heatshield_gold_ch2_004.materialbin": {
+"0": 7
+},
+"interiorengine/hon_anisotropic_001.materialbin": {
+"0": 3
+},
+"interiorengine/hon_fabric_001.materialbin": {
+"0": 5
+},
+"interiorengine/hon_ridges_002.materialbin": {
+"0": 1
+},
+"interiorengine/hon_seatbelt_001.materialbin": {
+"0": 4
+},
+"interiorengine/hon_symbols_030.materialbin": {
+"0": 1
+},
+"interiorengine/houndstooth_001.materialbin": {
+"0": 7
+},
+"interiorengine/houndstoothplastic_001.materialbin": {
+"0": 3
+},
+"interiorengine/hyu_genesiscoupe_13_symbols_001.materialbin": {
+"0": 2
+},
+"interiorengine/int_doortags.materialbin": {
+"-1": 1,
+"0": 113
+},
+"interiorengine/int_gauges.materialbin": {
+"-1": 1,
+"0": 293,
+"10": 1
+},
+"interiorengine/int_gauges_01.materialbin": {
+"0": 5
+},
+"interiorengine/int_gauges_norm_001.materialbin": {
+"0": 1
+},
+"interiorengine/int_needles.materialbin": {
+"0": 8
+},
+"interiorengine/int_nis_fairladyz_03_symbols.materialbin": {
+"0": 1
+},
+"interiorengine/int_nis_fairladyzff_02_symbols.materialbin": {
+"0": 4
+},
+"interiorengine/int_strdsymbols_002.materialbin": {
+"0": 546
+},
+"interiorengine/int_strdsymbols_003.materialbin": {
+"0": 81
+},
+"interiorengine/int_strdsymbols_004.materialbin": {
+"0": 262
+},
+"interiorengine/int_strdsymbols_005.materialbin": {
+"0": 14
+},
+"interiorengine/int_strdsymbols_006.materialbin": {
+"0": 70
+},
+"interiorengine/int_strdsymbols_007.materialbin": {
+"0": 1327
+},
+"interiorengine/int_strdsymbols_022.materialbin": {
+"0": 1
+},
+"interiorengine/int_strdsymbolsembossed_001.materialbin": {
+"-1": 2,
+"0": 146
+},
+"interiorengine/int_strdsymbolsembossed_002.materialbin": {
+"0": 5
+},
+"interiorengine/int_strdsymbolsembossed_003.materialbin": {
+"0": 2
+},
+"interiorengine/int_symbols-emissive.materialbin": {
+"0": 12
+},
+"interiorengine/int_symbols_emissive.materialbin": {
+"0": 1569,
+"5": 1
+},
+"interiorengine/int_symbols_emissive_01.materialbin": {
+"0": 8
+},
+"interiorengine/int_symbols_emissive_gauges.materialbin": {
+"0": 3
+},
+"interiorengine/int_symbolscustom_001.materialbin": {
+"0": 934
+},
+"interiorengine/interior_lod1.materialbin": {
+"0": 3386
+},
+"interiorengine/interior_windscreen.materialbin": {
+"0": 1
+},
+"interiorengine/interiorpaint.materialbin": {
+"0": 3
+},
+"interiorengine/jag_seatbelt_001.materialbin": {
+"0": 1
+},
+"interiorengine/jag_xfrs_15_doorsillbadge_001.materialbin": {
+"0": 1
+},
+"interiorengine/jag_xfrs_15_symbols_embossed.materialbin": {
+"0": 1
+},
+"interiorengine/jag_xks_gls_windshield_int.materialbin": {
+"0": 1
+},
+"interiorengine/jee_stitch_test_001.materialbin": {
+"0": 2
+},
+"interiorengine/keyhole_001.materialbin": {
+"0": 31
+},
+"interiorengine/keyhole_002.materialbin": {
+"0": 59
+},
+"interiorengine/keyhole_003.materialbin": {
+"0": 4
+},
+"interiorengine/keyhole_005.materialbin": {
+"0": 6
+},
+"interiorengine/keyhole_006.materialbin": {
+"0": 1
+},
+"interiorengine/lam_diamondchrom_001.materialbin": {
+"0": 18
+},
+"interiorengine/lam_plastic_001.materialbin": {
+"0": 2
+},
+"interiorengine/lam_seatbelt.materialbin": {
+"0": 2
+},
+"interiorengine/lam_seatbelt_001.materialbin": {
+"0": 2
+},
+"interiorengine/lam_stitch_001.materialbin": {
+"0": 1
+},
+"interiorengine/lam_symbols_011.materialbin": {
+"0": 6
+},
+"interiorengine/lam_symbols_016.materialbin": {
+"0": 1
+},
+"interiorengine/lam_symbols_017.materialbin": {
+"-5": 1
+},
+"interiorengine/lan_plastic_001.materialbin": {
+"0": 1
+},
+"interiorengine/lbk_ch1_reflectmap_006.materialbin": {
+"0": 31
+},
+"interiorengine/lbk_custom_001.materialbin": {
+"-1": 2,
+"0": 43
+},
+"interiorengine/lbk_custom_002.materialbin": {
+"0": 2
+},
+"interiorengine/lbk_custom_ch1illuminationmap_ch1normal.materialbin": {
+"0": 20
+},
+"interiorengine/lbk_custom_ch1illuminationmap_ch2normal.materialbin": {
+"0": 8
+},
+"interiorengine/lbk_custom_ch3illuminationmap_ch1normal.materialbin": {
+"0": 4
+},
+"interiorengine/lbk_custom_ch3illuminationmap_ch2normal_002.materialbin": {
+"0": 1
+},
+"interiorengine/lbk_led_001.materialbin": {
+"0": 8
+},
+"interiorengine/lbk_led_001_sr13.materialbin": {
+"0": 12
+},
+"interiorengine/lbk_led_002.materialbin": {
+"0": 5
+},
+"interiorengine/lbk_projector_001.materialbin": {
+"0": 2
+},
+"interiorengine/lbk_smoothchrome.materialbin": {
+"0": 95
+},
+"interiorengine/lbk_standardch1_001.materialbin": {
+"0": 1
+},
+"interiorengine/lbk_standardch1_003.materialbin": {
+"0": 4
+},
+"interiorengine/lbk_standardch1_004.materialbin": {
+"0": 1
+},
+"interiorengine/lbk_standardch1_005.materialbin": {
+"0": 2
+},
+"interiorengine/lbk_standardch1_006.materialbin": {
+"0": 3
+},
+"interiorengine/lbk_standardch1_010.materialbin": {
+"0": 7
+},
+"interiorengine/lbk_standardch1_024.materialbin": {
+"0": 1
+},
+"interiorengine/lbk_standardch1_032.materialbin": {
+"0": 4
+},
+"interiorengine/lbk_standardch2_001.materialbin": {
+"0": 5
+},
+"interiorengine/lbk_standardch2_002.materialbin": {
+"0": 1
+},
+"interiorengine/leather_bluegrey_mgl.materialbin": {
+"0": 58
+},
+"interiorengine/leather_bump_003_glossexp.materialbin": {
+"0": 13
+},
+"interiorengine/leather_color.materialbin": {
+"0": 6
+},
+"interiorengine/leather_embossedch1_001.materialbin": {
+"-10": 2,
+"-2": 1,
+"0": 811
+},
+"interiorengine/leather_embossedch1_002.materialbin": {
+"0": 203
+},
+"interiorengine/leather_lgl.materialbin": {
+"0": 191
+},
+"interiorengine/leather_mgl.materialbin": {
+"0": 219
+},
+"interiorengine/leather_perforated.materialbin": {
+"0": 71
+},
+"interiorengine/leather_perforated_002.materialbin": {
+"0": 2
+},
+"interiorengine/leather_perforated_003.materialbin": {
+"0": 5
+},
+"interiorengine/leather_perforated_004.materialbin": {
+"0": 4
+},
+"interiorengine/leather_smooth_lgl.materialbin": {
+"0": 140
+},
+"interiorengine/leather_smooth_lgl_colorpicker.materialbin": {
+"0": 11
+},
+"interiorengine/leather_textured_002.materialbin": {
+"0": 7
+},
+"interiorengine/leather_textured_003.materialbin": {
+"0": 1
+},
+"interiorengine/leather_textured_005.materialbin": {
+"0": 4
+},
+"interiorengine/leatherrough_001.materialbin": {
+"0": 6
+},
+"interiorengine/lgt_led_005.materialbin": {
+"0": 4
+},
+"interiorengine/lot_seatbelt_001.materialbin": {
+"0": 7
+},
+"interiorengine/lot_symbols_006.materialbin": {
+"0": 1
+},
+"interiorengine/lr_defender_97_doortags_002.materialbin": {
+"0": 7
+},
+"interiorengine/lr_grillhexagon_001.materialbin": {
+"0": 1
+},
+"interiorengine/lr_symbols_002.materialbin": {
+"0": 2
+},
+"interiorengine/magnesium_rgh_001.materialbin": {
+"0": 153
+},
+"interiorengine/maz_diamondalum_001.materialbin": {
+"0": 1
+},
+"interiorengine/maz_fabric_010.materialbin": {
+"0": 2
+},
+"interiorengine/maz_miata_90_symbols_embossed_001.materialbin": {
+"0": 1
+},
+"interiorengine/maz_seatbelt_002.materialbin": {
+"0": 1
+},
+"interiorengine/maz_triangles_001.materialbin": {
+"0": 2
+},
+"interiorengine/mcl_embossed_symbols.materialbin": {
+"0": 7
+},
+"interiorengine/mcl_f1gt_97_symbols_01.materialbin": {
+"0": 4
+},
+"interiorengine/mcl_int_symbols_emissive.materialbin": {
+"0": 1
+},
+"interiorengine/metal_capsuleindent_001.materialbin": {
+"0": 2
+},
+"interiorengine/metal_circleindent.materialbin": {
+"0": 14
+},
+"interiorengine/metal_circleindent_002.materialbin": {
+"0": 13
+},
+"interiorengine/metal_circleindent_003.materialbin": {
+"0": 1
+},
+"interiorengine/metal_circleindent_006.materialbin": {
+"0": 6
+},
+"interiorengine/metal_circleindent_011.materialbin": {
+"0": 3
+},
+"interiorengine/metal_circleindent_012.materialbin": {
+"0": 1
+},
+"interiorengine/metal_diamondplate_001.materialbin": {
+"0": 1
+},
+"interiorengine/metal_perforated_001.materialbin": {
+"0": 5
+},
+"interiorengine/metal_rgh.materialbin": {
+"0": 22
+},
+"interiorengine/metal_rgh_embossed_lgl.materialbin": {
+"0": 16
+},
+"interiorengine/metal_rgh_lgl.materialbin": {
+"0": 71
+},
+"interiorengine/metal_rgh_mgl.materialbin": {
+"0": 26
+},
+"interiorengine/metalpainted_001.materialbin": {
+"-4": 1,
+"0": 2193
+},
+"interiorengine/metalpainted_001_colpicker.materialbin": {
+"0": 1
+},
+"interiorengine/metalpainted_alpha.materialbin": {
+"-6": 1,
+"0": 842
+},
+"interiorengine/metalpainted_metalic_001.materialbin": {
+"0": 148
+},
+"interiorengine/metalpainted_metalic_rgh_seam.materialbin": {
+"0": 3
+},
+"interiorengine/metalpainted_rgh_001.materialbin": {
+"0": 93
+},
+"interiorengine/metalpainted_rgh_seam.materialbin": {
+"0": 1
+},
+"interiorengine/mg_carbon_001.materialbin": {
+"0": 4
+},
+"interiorengine/mg_metro6r4_86_05.materialbin": {
+"0": 1
+},
+"interiorengine/mgplastic_capsule_001.materialbin": {
+"0": 24
+},
+"interiorengine/mirrorcenter.materialbin": {
+"0": 48
+},
+"interiorengine/nav_screen.materialbin": {
+"0": 75
+},
+"interiorengine/navscreen.materialbin": {
+"-1": 1
+},
+"interiorengine/nis_interiorplaque_001.materialbin": {
+"0": 1
+},
+"interiorengine/nismo_001.materialbin": {
+"0": 2
+},
+"interiorengine/paint_gold.materialbin": {
+"0": 4
+},
+"interiorengine/pedal_001.materialbin": {
+"0": 1
+},
+"interiorengine/pedal_003.materialbin": {
+"0": 1
+},
+"interiorengine/pedal_004.materialbin": {
+"0": 1
+},
+"interiorengine/pedal_005.materialbin": {
+"0": 2
+},
+"interiorengine/pedal_006.materialbin": {
+"0": 1
+},
+"interiorengine/pedal_007.materialbin": {
+"0": 1
+},
+"interiorengine/pedal_008.materialbin": {
+"0": 3
+},
+"interiorengine/pedal_009.materialbin": {
+"0": 1
+},
+"interiorengine/pedal_013.materialbin": {
+"0": 1
+},
+"interiorengine/pedal_014.materialbin": {
+"0": 4
+},
+"interiorengine/pedal_066.materialbin": {
+"0": 1
+},
+"interiorengine/pedal_067.materialbin": {
+"0": 1
+},
+"interiorengine/pedal_custom_001.materialbin": {
+"0": 4
+},
+"interiorengine/plastic_brushed_001.materialbin": {
+"0": 18
+},
+"interiorengine/plastic_clearcoat_textured_001.materialbin": {
+"0": 23
+},
+"interiorengine/plastic_diffusemap_clc.materialbin": {
+"0": 7
+},
+"interiorengine/plastic_embossed.materialbin": {
+"0": 490
+},
+"interiorengine/plastic_embossed_002.materialbin": {
+"0": 270
+},
+"interiorengine/plastic_embossed_alpha.materialbin": {
+"0": 1342,
+"5": 2
+},
+"interiorengine/plastic_embossedsym_001.materialbin": {
+"0": 34
+},
+"interiorengine/plastic_engine_001.materialbin": {
+"0": 1
+},
+"interiorengine/plastic_ridgescapsulech1_001.materialbin": {
+"0": 53
+},
+"interiorengine/plastic_ridgescapsulech1_002.materialbin": {
+"0": 42
+},
+"interiorengine/plastic_smooth_colored.materialbin": {
+"0": 3198
+},
+"interiorengine/plastic_smooth_colored_merc.materialbin": {
+"0": 1
+},
+"interiorengine/plastic_textured_004.materialbin": {
+"0": 8
+},
+"interiorengine/plastic_textured_005.materialbin": {
+"0": 1
+},
+"interiorengine/plastic_textured_006.materialbin": {
+"0": 5
+},
+"interiorengine/plastic_textured_007.materialbin": {
+"0": 20
+},
+"interiorengine/plastic_textured_008.materialbin": {
+"0": 87
+},
+"interiorengine/plastic_textured_009.materialbin": {
+"0": 16
+},
+"interiorengine/plastic_textured_010.materialbin": {
+"0": 4
+},
+"interiorengine/plastic_textured_011.materialbin": {
+"0": 3
+},
+"interiorengine/plastic_textured_015.materialbin": {
+"0": 2
+},
+"interiorengine/polystyrene.materialbin": {
+"0": 1
+},
+"interiorengine/por_engineplaque_001.materialbin": {
+"0": 2
+},
+"interiorengine/por_grillhexagon_008.materialbin": {
+"0": 4
+},
+"interiorengine/por_interiorplaque_001.materialbin": {
+"0": 2
+},
+"interiorengine/por_seatbelt_001.materialbin": {
+"0": 1
+},
+"interiorengine/ptn_leather_010.materialbin": {
+"0": 2
+},
+"interiorengine/ptn_net_001.materialbin": {
+"0": 29
+},
+"interiorengine/ptn_weave_008.materialbin": {
+"0": 3
+},
+"interiorengine/radiatorfan_01.materialbin": {
+"0": 1
+},
+"interiorengine/reflector_001.materialbin": {
+"0": 34
+},
+"interiorengine/reflector_002.materialbin": {
+"0": 11
+},
+"interiorengine/reflector_003.materialbin": {
+"0": 1
+},
+"interiorengine/reflector_004.materialbin": {
+"0": 4
+},
+"interiorengine/ren_emblem_023.materialbin": {
+"0": 1
+},
+"interiorengine/ren_emblem_024.materialbin": {
+"0": 3
+},
+"interiorengine/ren_emblem_025.materialbin": {
+"0": 1
+},
+"interiorengine/ren_emblem_026.materialbin": {
+"0": 6
+},
+"interiorengine/ren_fabric_001.materialbin": {
+"0": 6
+},
+"interiorengine/ren_fabric_002.materialbin": {
+"0": 3
+},
+"interiorengine/ren_grain_001.materialbin": {
+"0": 3
+},
+"interiorengine/ren_leather_001.materialbin": {
+"0": 1
+},
+"interiorengine/ren_pattern_001.materialbin": {
+"0": 5
+},
+"interiorengine/ren_seatbelt_001.materialbin": {
+"0": 3
+},
+"interiorengine/ren_shifter_002.materialbin": {
+"0": 1
+},
+"interiorengine/ren_symbols_008.materialbin": {
+"0": 1
+},
+"interiorengine/ren_symbols_014.materialbin": {
+"0": 2
+},
+"interiorengine/rivet_001.materialbin": {
+"0": 111
+},
+"interiorengine/rivet_002.materialbin": {
+"0": 59
+},
+"interiorengine/rivet_003.materialbin": {
+"0": 69
+},
+"interiorengine/rivet_004.materialbin": {
+"0": 40
+},
+"interiorengine/rivet_005.materialbin": {
+"0": 5
+},
+"interiorengine/rivetpainted_001.materialbin": {
+"0": 32
+},
+"interiorengine/rivetpainted_002.materialbin": {
+"0": 102
+},
+"interiorengine/rt_002.materialbin": {
+"0": 1
+},
+"interiorengine/rubber_painted_001.materialbin": {
+"0": 36
+},
+"interiorengine/rubber_pedal_001.materialbin": {
+"0": 8
+},
+"interiorengine/rubber_rgh.materialbin": {
+"0": 59
+},
+"interiorengine/rubber_ridgesch1_001.materialbin": {
+"0": 99
+},
+"interiorengine/rubber_smooth.materialbin": {
+"0": 547
+},
+"interiorengine/rubber_textured_001.materialbin": {
+"0": 8
+},
+"interiorengine/rubbernut_001.materialbin": {
+"0": 32
+},
+"interiorengine/rubberstriped_001.materialbin": {
+"0": 3
+},
+"interiorengine/rubberstriped_002.materialbin": {
+"0": 2
+},
+"interiorengine/rubbertrim.materialbin": {
+"0": 1428
+},
+"interiorengine/screw_001.materialbin": {
+"0": 77
+},
+"interiorengine/screw_002.materialbin": {
+"0": 223
+},
+"interiorengine/screw_003.materialbin": {
+"0": 200
+},
+"interiorengine/screw_010.materialbin": {
+"0": 137
+},
+"interiorengine/screw_015.materialbin": {
+"0": 81
+},
+"interiorengine/screw_017.materialbin": {
+"0": 88
+},
+"interiorengine/screw_018.materialbin": {
+"0": 21
+},
+"interiorengine/screw_020.materialbin": {
+"0": 2
+},
+"interiorengine/screw_021.materialbin": {
+"0": 6
+},
+"interiorengine/screw_024.materialbin": {
+"0": 45
+},
+"interiorengine/screw_025.materialbin": {
+"0": 78
+},
+"interiorengine/screw_026.materialbin": {
+"0": 11
+},
+"interiorengine/screw_cadmium_tarnished_001.materialbin": {
+"0": 4
+},
+"interiorengine/screwpainted_001.materialbin": {
+"0": 78
+},
+"interiorengine/screwpainted_002.materialbin": {
+"0": 49
+},
+"interiorengine/screwpainted_003.materialbin": {
+"0": 42
+},
+"interiorengine/screwpainted_011.materialbin": {
+"0": 17
+},
+"interiorengine/screwpainted_012.materialbin": {
+"0": 25
+},
+"interiorengine/seat_belt_001.materialbin": {
+"0": 311
+},
+"interiorengine/seat_belt_001_intensity.materialbin": {
+"0": 2
+},
+"interiorengine/seat_belt_001_por_911gt3rs_12.materialbin": {
+"0": 2
+},
+"interiorengine/seat_belt_002.materialbin": {
+"0": 77
+},
+"interiorengine/seat_belt_003.materialbin": {
+"0": 95
+},
+"interiorengine/seatbelt_003.materialbin": {
+"0": 6
+},
+"interiorengine/seatbelt_004.materialbin": {
+"0": 2
+},
+"interiorengine/sensor_plastic_001.materialbin": {
+"0": 5
+},
+"interiorengine/smoothplastic_colored_lit.materialbin": {
+"0": 1
+},
+"interiorengine/sparco_001.materialbin": {
+"0": 1
+},
+"interiorengine/speaker_001.materialbin": {
+"0": 9
+},
+"interiorengine/speaker_002.materialbin": {
+"0": 37
+},
+"interiorengine/speaker_metal_001.materialbin": {
+"0": 16
+},
+"interiorengine/speaker_plastic_001.materialbin": {
+"0": 224
+},
+"interiorengine/speaker_plastic_002.materialbin": {
+"0": 5
+},
+"interiorengine/speaker_plastic_003.materialbin": {
+"0": 11
+},
+"interiorengine/speaker_plastic_004.materialbin": {
+"0": 4
+},
+"interiorengine/speaker_plastic_005.materialbin": {
+"0": 21
+},
+"interiorengine/speaker_plastic_006.materialbin": {
+"0": 26
+},
+"interiorengine/steel.materialbin": {
+"0": 2202
+},
+"interiorengine/steel_brushed.materialbin": {
+"0": 67
+},
+"interiorengine/steel_brushed_003.materialbin": {
+"0": 8
+},
+"interiorengine/steel_clc_rough.materialbin": {
+"0": 10
+},
+"interiorengine/steel_embossed.materialbin": {
+"0": 46
+},
+"interiorengine/steel_polished.materialbin": {
+"0": 22
+},
+"interiorengine/steel_ridgesch1_001.materialbin": {
+"0": 13
+},
+"interiorengine/steel_tarnished_001.materialbin": {
+"0": 11
+},
+"interiorengine/steelbraided.materialbin": {
+"0": 48
+},
+"interiorengine/steelbraided_normal.materialbin": {
+"0": 1
+},
+"interiorengine/steelbraidedch1.materialbin": {
+"0": 17
+},
+"interiorengine/steelcast.materialbin": {
+"0": 143
+},
+"interiorengine/sticht_003.materialbin": {
+"0": 1
+},
+"interiorengine/stitch_001.materialbin": {
+"0": 597
+},
+"interiorengine/stitch_001_mip.materialbin": {
+"0": 1
+},
+"interiorengine/stitch_002.materialbin": {
+"0": 87
+},
+"interiorengine/stitch_003.materialbin": {
+"0": 339
+},
+"interiorengine/stitch_004.materialbin": {
+"0": 30
+},
+"interiorengine/stitch_005.materialbin": {
+"0": 102
+},
+"interiorengine/stitch_006.materialbin": {
+"0": 3
+},
+"interiorengine/stitch_007.materialbin": {
+"0": 16
+},
+"interiorengine/stitch_008.materialbin": {
+"0": 122
+},
+"interiorengine/stitch_009.materialbin": {
+"0": 191
+},
+"interiorengine/stitch_010.materialbin": {
+"0": 307
+},
+"interiorengine/stitch_011.materialbin": {
+"0": 1
+},
+"interiorengine/stitch_custom.materialbin": {
+"0": 10
+},
+"interiorengine/stitch_quilted.materialbin": {
+"0": 19
+},
+"interiorengine/sub_metal_001.materialbin": {
+"0": 2
+},
+"interiorengine/suede_001.materialbin": {
+"0": 110
+},
+"interiorengine/suede_002.materialbin": {
+"0": 216
+},
+"interiorengine/suede_003.materialbin": {
+"0": 5
+},
+"interiorengine/suede_039.materialbin": {
+"0": 1
+},
+"interiorengine/suedeperforated_001.materialbin": {
+"0": 19
+},
+"interiorengine/surgicaltubing_001.materialbin": {
+"0": 9
+},
+"interiorengine/symbols_emissive.materialbin": {
+"0": 105
+},
+"interiorengine/symbols_str_engine_001.materialbin": {
+"0": 2
+},
+"interiorengine/tailpipe_chrome_001.materialbin": {
+"0": 1
+},
+"interiorengine/tailpipe_steel_001.materialbin": {
+"0": 2
+},
+"interiorengine/tes_models_14_fabric.materialbin": {
+"0": 3
+},
+"interiorengine/tes_models_14_pedals.materialbin": {
+"0": 1
+},
+"interiorengine/tes_models_14_speaker.materialbin": {
+"0": 1
+},
+"interiorengine/tes_models_14_speaker_001.materialbin": {
+"0": 1
+},
+"interiorengine/tintplanehack.materialbin": {
+"0": 3
+},
+"interiorengine/titanium_001.materialbin": {
+"0": 36
+},
+"interiorengine/titanium_alpha.materialbin": {
+"0": 151
+},
+"interiorengine/titanium_brushed_001.materialbin": {
+"0": 21
+},
+"interiorengine/titanium_ch1alphach1normal.materialbin": {
+"0": 2
+},
+"interiorengine/titanium_rgh_001.materialbin": {
+"0": 55
+},
+"interiorengine/titanium_rgh_002.materialbin": {
+"0": 54
+},
+"interiorengine/titanium_satin.materialbin": {
+"0": 46
+},
+"interiorengine/titanium_tarnished_001.materialbin": {
+"0": 111
+},
+"interiorengine/velvet_001.materialbin": {
+"0": 3
+},
+"interiorengine/vents_001.materialbin": {
+"0": 32
+},
+"interiorengine/vents_002.materialbin": {
+"0": 5
+},
+"interiorengine/vents_005.materialbin": {
+"0": 2
+},
+"interiorengine/vw_fabric_001.materialbin": {
+"0": 5
+},
+"interiorengine/vw_scirocco16v_88_seatbelt.materialbin": {
+"0": 2
+},
+"interiorengine/vw_speaker_001.materialbin": {
+"0": 2
+},
+"interiorengine/vw_type2_63.materialbin": {
+"0": 1
+},
+"interiorengine/weldseam.materialbin": {
+"0": 49
+},
+"interiorengine/weldseamalpha.materialbin": {
+"0": 188
+},
+"interiorengine/weldseampaintedalpha.materialbin": {
+"0": 36
+},
+"interiorengine/wood_001.materialbin": {
+"0": 32
+},
+"interiorengine/wood_002.materialbin": {
+"0": 16
+},
+"interiorengine/wood_003.materialbin": {
+"0": 1
+},
+"interiorengine/wood_004.materialbin": {
+"0": 39
+},
+"interiorengine/wood_005.materialbin": {
+"0": 9
+},
+"interiorengine/wood_006.materialbin": {
+"0": 25
+},
+"interiorengine/wood_012.materialbin": {
+"0": 1
+},
+"interiorengine/wood_z.materialbin": {
+"0": 2
+},
+"interiorengine/woodgraindash.materialbin": {
+"0": 1
+},
+"interiorengine/zeroblack.materialbin": {
+"0": 399
+},
+"interiorengine/zipper_001.materialbin": {
+"0": 2
+},
+"lbk_ch1_reflectmap_for_mustanggt_15.materialbin": {
+"0": 7
+},
+"lbk_ch2_reflectmap_006_for_capri_74.materialbin": {
+"0": 58
+},
+"lbk_custom_001_darker.materialbin": {
+"0": 8
+},
+"lbk_custom_ch1illuminationmap_for_mustanggt_15.materialbin": {
+"0": 12
+},
+"lbk_plasticch1_001_custom.materialbin": {
+"0": 4
+},
+"lbk_tintmapch1_001_for_must13.materialbin": {
+"0": 20
+},
+"livery/xraid_livery.materialbin": {
+"0": 47
+},
+"magnesium_rgh_001.materialbin": {
+"0": 1
+},
+"mas_badge_011.materialbin": {
+"0": 6
+},
+"mfr/aud_badge_017.materialbin": {
+"0": 4
+},
+"midsilver_paint.materialbin": {
+"0": 3
+},
+"min_emblem_002.materialbin": {
+"0": 4
+},
+"paintedmetal.materialbin": {
+"0": 10
+},
+"plastic_normalhack.materialbin": {
+"0": 6
+},
+"plasticembossed_alpha_003.materialbin": {
+"0": 5
+},
+"rearchromeridges.materialbin": {
+"0": 1
+},
+"red_glass.materialbin": {
+"-3": 12,
+"0": 12
+},
+"ren_badge_002.materialbin": {
+"0": 5
+},
+"sdpmats/carbonkevlar_aluminum.materialbin": {
+"0": 9
+},
+"sdpmats/leather_chainmail.materialbin": {
+"0": 2
+},
+"sdpmats/suede_leather.materialbin": {
+"0": 2
+},
+"silver_paint.materialbin": {
+"0": 12
+},
+"specificuse/backfacinggeo.materialbin": {
+"-3": 1,
+"-1": 30,
+"0": 16289,
+"5": 25
+},
+"specificuse/blackglass.materialbin": {
+"-3": 15,
+"-2": 18,
+"-1": 60,
+"0": 3924,
+"1": 2
+},
+"specificuse/mirrorcenter.materialbin": {
+"0": 495
+},
+"specificuse/mirrorleft.materialbin": {
+"0": 1441
+},
+"specificuse/mirrorright.materialbin": {
+"0": 1189
+},
+"specificuse/undercarriage.materialbin": {
+"0": 5081
+},
+"specificuse/wheel_blur.materialbin": {
+"-10": 12,
+"-5": 6,
+"-2": 6,
+"-1": 6,
+"0": 1882
+},
+"specificuse/zeroblack.materialbin": {
+"-2": 1,
+"0": 1864,
+"10": 5
+},
+"stitch_custom.materialbin": {
+"0": 2
+},
+"sub_emblem_001.materialbin": {
+"0": 5
+},
+"tiling/lex_grillfilled_001.materialbin": {
+"0": 6
+},
+"tiling/nis_defrostlines_001.materialbin": {
+"0": 3
+},
+"tiresidewall_vintagerace.materialbin": {
+"0": 2
+},
+"tiretread_vintagerace.materialbin": {
+"0": 2
+},
+"trafficvehicle/blackpaint.materialbin": {
+"0": 20
+},
+"trafficvehicle/car_paint.materialbin": {
+"0": 700
+},
+"trafficvehicle/clear_glass.materialbin": {
+"-3": 6,
+"0": 122
+},
+"trafficvehicle/dark_glass.materialbin": {
+"0": 191
+},
+"trafficvehicle/detail_custom.materialbin": {
+"0": 82
+},
+"trafficvehicle/detail_opaque.materialbin": {
+"0": 2031
+},
+"trafficvehicle/detail_transparency.materialbin": {
+"-3": 36,
+"-1": 5,
+"0": 1132
+},
+"trafficvehicle/trafficlicenseplate.materialbin": {
+"0": 110
+},
+"wheelmaterials/aluminum_clearcoat_flake.materialbin": {
+"0": 528
+},
+"wheelmaterials/aluminum_machined_lowgloss.materialbin": {
+"0": 165
+},
+"wheelmaterials/aluminum_machined_matte.materialbin": {
+"0": 77
+},
+"wheelmaterials/aluminum_machined_satin.materialbin": {
+"0": 1130
+},
+"wheelmaterials/aluminum_machined_semigloss.materialbin": {
+"0": 178
+},
+"wheelmaterials/aluminum_polished.materialbin": {
+"0": 59
+},
+"wheelmaterials/brass_clearcoat_flake.materialbin": {
+"0": 114
+},
+"wheelmaterials/brass_machined_satin.materialbin": {
+"0": 44
+},
+"wheelmaterials/chrome.materialbin": {
+"0": 156
+},
+"wheelmaterials/chrome_machined_satin.materialbin": {
+"0": 314
+},
+"wheelmaterials/chrome_machined_semigloss.materialbin": {
+"0": 287
+},
+"wheelmaterials/chrome_satin.materialbin": {
+"0": 8
+},
+"wheelmaterials/metalicpaint_lightgrey.materialbin": {
+"0": 258
+},
+"wheelmaterials/metalicpaint_lightsilver.materialbin": {
+"0": 293
+},
+"wheelmaterials/metalicpaint_lightsilver_lg.materialbin": {
+"0": 199
+},
+"wheelmaterials/metalicpaint_midgrey.materialbin": {
+"0": 321
+},
+"wheelmaterials/metalicpaint_silver.materialbin": {
+"0": 222
+},
+"wheelmaterials/metalicplaint_flat_darkgrey.materialbin": {
+"0": 218
+},
+"wheelmaterials/metalpaint_lightsilver.materialbin": {
+"0": 4
+},
+"wheelmaterials/paint_glossblack.materialbin": {
+"0": 116
+},
+"wheelmaterials/paint_glossblack_bump.materialbin": {
+"0": 131
+},
+"wheelmaterials/paint_glossblack_bump_less.materialbin": {
+"0": 4
+},
+"wheelmaterials/paint_matteblack.materialbin": {
+"0": 797
+},
+"wheelmaterials/paint_orange.materialbin": {
+"0": 1
+},
+"wheelmaterials/paint_white.materialbin": {
+"0": 85
+}
+}

@@ -31,6 +31,8 @@ Double-click **Convert FH6 Cars.cmd**: pick a Forza Horizon 6 car, check its bas
   copy of a stock car as a new car, with its own name, price and thumbnail.
 - `tools/swatchbin.py` reads and writes FH2 car thumbnails (BC7, tiled as the game's).
 - `tools/make_probe_pack.py` builds the first test pack: a stock car zip with its directory moved.
+- `tools/material_map_all.py` and `tools/material_map_fh5.py` make the material maps in `maps\` (which FH2
+  material stands in for each FH6 or FH5 one) from the cars both games have; `tools/material_map.py` does one car.
 
 ## Packs
 

@@ -12,7 +12,11 @@ For how the formats work and why each step is there, see [fh6-to-fh2.md](fh6-to-
 - FH2 with the FH2 Mod Platform's car packs (2.9.0 or the car-packs preview) in an Azimuth 1.0 folder.
 - FH6 installed (its `Content` folder).
 - FH2's game files: the folder with `media\cars`.
-- The material map, `FH6-to-FH2-material-map.csv`, which says which FH2 material stands in for each FH6 one.
+- The material maps, which come with the tools in `maps\`: `FH6-to-FH2-material-map.csv` says which FH2 material
+  stands in for each FH6 one (Motorsport cars use it too), and `FH5-to-FH2-material-map.csv` the same for FH5's.
+  Leave **Material map** empty in Settings to use them. They were made by pairing the materials of the cars both
+  games have (`tools/material_map_all.py` and `tools/material_map_fh5.py`); run those again after a game update
+  changes its cars.
 - Python 3.11 or newer, with numpy and Pillow (`pip install numpy pillow`).
 - For engine sounds: SynthWrapper (the engine sound mod), and FH6's sound files decrypted and decoded with tools
   of your own (below). For a Forza Motorsport car's own sound: vgmstream and a key file of your own (below).

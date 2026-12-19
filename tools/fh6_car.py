@@ -195,6 +195,7 @@ import zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CONFIG = os.path.join(ROOT, 'converter.ini')
+MAPS_FH6 = os.path.join(ROOT, 'maps', 'FH6-to-FH2-material-map.csv')  # FH5-to-FH2-material-map.csv beside it
 sys.path.insert(0, HERE)
 
 LEVELS = ['Stock', 'Street', 'Sport', 'Race']
@@ -204,7 +205,8 @@ SETTINGS = [
     ('fh5', 'FH5 Content folder', "FH5's install, its Content folder: to convert FH5's cars (may be empty)"),
     ('fm', 'Forza Motorsport Content folder', "Forza Motorsport (2023)'s install, its Content folder: to convert its "
                                               "cars (may be empty)"),
-    ('map', 'Material map', 'FH6-to-FH2-material-map.csv (which FH2 material stands in for each FH6 one)'),
+    ('map', 'Material map', 'FH6-to-FH2-material-map.csv (which FH2 material stands in for each FH6 one; may be '
+                            'empty: the one in maps\\)'),
     ('map5', 'FH5 material map', "FH5-to-FH2-material-map.csv, for an FH5 car (may be empty: the one beside the FH6 map)"),
     ('work', 'Work folder', 'where the converter puts what it makes (the FH6 car unpacked, builds, backups)'),
     ('azimuth', 'Azimuth folder', 'the Azimuth install to put packs in (its fh2-cars folder)'),
@@ -235,12 +237,16 @@ def load_config():
     cfg.setdefault('author', '')
     for k, _, _ in SETTINGS:
         cfg.setdefault(k, '')
+    if not cfg['map']:  # the maps that come with the tools (maps\), made by tools/material_map_all.py and _fh5.py
+        cfg['map'] = MAPS_FH6
     return cfg
 
 
 def save_config(cfg):
     cp = configparser.ConfigParser(interpolation=None)
     cp['converter'] = {k: cfg.get(k, '') for k, _, _ in SETTINGS}
+    if os.path.normcase(os.path.abspath(cp['converter']['map'] or MAPS_FH6)) == os.path.normcase(MAPS_FH6):
+        cp['converter']['map'] = ''  # the tools' own map stays unnamed, so it follows the folder
     with open(CONFIG, 'w', encoding='utf-8', newline='\n') as f:
         f.write('; The FH6 car converter\'s folders (tools/fh6_car.py, the page). Yours only: not committed.\n')
         cp.write(f)

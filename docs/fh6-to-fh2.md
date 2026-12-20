@@ -170,7 +170,7 @@ output is byte for byte the same as ForzaTech Studio's.
 | Materials | MATL 1.0 + MTPR 2.0, FM5-era library (3,493) | `_fmnext` PBR library |
 | Animations | Granny `.gr2`, `.gsf` | `.skeld`, `.clipd` |
 | Lights.bin, LightPresets.bin | `DEADBEEF` (9 groups), `LDFB` 1 | 8 groups, `LDFB` 3 |
-| Engine audio | FMOD Studio 1.x banks (0x2E), FSB5 MPEG loops | granular grain sets; FMOD 2.x banks (0x92) |
+| Engine audio | FMOD Studio 1.x banks (0x2E), FSB5 XMA2 loops | granular grain sets; FMOD 2.x banks (0x92) |
 | Database | SQLite `gamedbRC.slt` | SQLite `gamedbRC.sqlite` (`gamedbRC.slt` is encrypted) |
 
 FH2 and FM5 car files are the same format, every block at the same version. FM5's 3,258 library materials are all
@@ -2511,7 +2511,7 @@ Murray's 218, FH6's up to 262) is taken as readily as one below.
 ### 8.1 FH2's engine sound
 
 - One FMOD Studio bank per car: `media\audio\fmodanthem\durango\PG_<name>.bank`. The bank's FMT version is 0x2E
-  (early FMOD Studio 1.x); its FSB5 uses mode 10 (MPEG). The game loads `PG_<Data_Engine.MediaName>.bank`, and only if
+  (early FMOD Studio 1.x); its FSB5 uses mode 10 (XMA2). The game loads `PG_<Data_Engine.MediaName>.bank`, and only if
   the file exists.
 - Samples are fixed-RPM loops named for their RPM (`Engine_05357`, `Exhaust_...`, `Intake_...`), plus backfire,
   burble, blow-off and shifter one-shots. Events are under `/Master/PG_Cars/`. (The GT500 '13's bank has 34 Exhaust

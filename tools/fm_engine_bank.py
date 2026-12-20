@@ -693,7 +693,7 @@ def build(fm, fh2, engine, template, name, out, work, vgmstream, key, log=print,
                 raise ValueError(f'{wavs[idx]}: {rate} Hz, not {RATE}')
             c = classify(s.name)
             s.pcm = grit(repitch_loop(pcm, ratio), grit_amount) if c and c[0] == 'loop' else pcm
-        # a slot kept as it was is decoded from the template (vgmstream reads FH2's MPEG FSBs too)
+        # a slot kept as it was is decoded from the template (vgmstream reads FH2's XMA2 FSBs too)
         kept = [k for k, s in enumerate(template_samples) if s.pcm is None]
         if kept:
             tw = decode_all(snd.data[i:], os.path.join(work, f'FH2_{template}'), vgmstream)

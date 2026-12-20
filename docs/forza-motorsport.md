@@ -2630,7 +2630,7 @@ they are, and only the samples change:
   M4 GT3, 6 Dec 2026). The table is there for the platform: from 2.9.2 as released it adds the paths in every pack's `PG_*.bank` to a copy of the game's
   `MasterBank.strings.bank`, laid out as FMOD's own tool lays it out, and the game reads that copy first. With it
   the M4 GT3 was heard in game, with its own recordings.
-- **Samples are 16-bit PCM**, not FH2's MPEG, which any FMOD plays. A bank is 5 to 10 MB.
+- **Samples are 16-bit PCM**, not FH2's XMA2, which any FMOD plays. A bank is 5 to 10 MB.
 
 `fh6_car.py make` does this for a Motorsport car FH6 hasn't got, when `vgmstream` and `fmkey` are set. The bank
 goes into the pack source as `engine-bank\PG_<car>_FM.bank`, with `<car>_FM.bankmap.txt` beside it saying which

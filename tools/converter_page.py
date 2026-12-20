@@ -652,18 +652,33 @@ def stdin_closed():
         time.sleep(0.5)
 
 
+def open_server(port):
+    """The page's server on 127.0.0.1 at `port`, or at a free port Windows picks where that one can't be had: in use
+    (the page already open in another window), or reserved (WinError 10013: Hyper-V and WSL reserve ranges of ports,
+    which can move at each restart; one with 8766 in it stopped the page on 2026-12-19)."""
+    try:
+        return ThreadingHTTPServer(('127.0.0.1', port), Handler)
+    except OSError as e:
+        if not port:
+            raise
+        server = ThreadingHTTPServer(('127.0.0.1', 0), Handler)
+        if '--game' not in sys.argv:
+            print(f'Port {port} can\'t be used ({e.strerror or e}); using port {server.server_address[1]} instead.')
+        return server
+
+
 def main():
     port = int(sys.argv[sys.argv.index('--port') + 1]) if '--port' in sys.argv else 8766
     if '--game' in sys.argv:
         # a worker: another game's cars, for the page's own process (worker()). It says its port, and stops when
         # that process does (its stdin closes)
         GAME[0] = sys.argv[sys.argv.index('--game') + 1]
-        server = ThreadingHTTPServer(('127.0.0.1', port), Handler)
+        server = open_server(port)
         print(f'port {server.server_address[1]}', flush=True)
         threading.Thread(target=lambda: stdin_closed() and os._exit(0), daemon=True).start()
         return server.serve_forever()
-    server = ThreadingHTTPServer(('127.0.0.1', port), Handler)
-    url = f'http://127.0.0.1:{port}/'
+    server = open_server(port)
+    url = f'http://127.0.0.1:{server.server_address[1]}/'
     print(f'Car converter: {url}  (close this window to stop it)')
     if '--no-browser' not in sys.argv:
         webbrowser.open(url)
